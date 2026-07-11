@@ -1,4 +1,4 @@
-code,type,title,bondType,jailTime,bondAmount
+code,type,Violation ,bondType,jailTime,bondAmount
 (CO)18-3-102,Felony,Murder in the First Degree,Federal Bail Bond,Life Imprisonment,500000
 (CO)18-3-103,Felony,Murder in the Second Degree,Federal Bail Bond,16-48 Years,400000
 (CO)18-3-104,Felony,Manslaughter,State Bail Bond,2-6 Years,250000
