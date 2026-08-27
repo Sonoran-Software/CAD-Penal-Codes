@@ -1,52 +1,98 @@
 code,type,title,bondType,jailTime,bondAmount
-11-23-1,Felony,Murder,Federal Bail Bond,Life Imprisonment,1000000
-11-23-3,Felony,Manslaughter,Federal Bail Bond,Up to 30 Years,500000
-11-5-1,Felony,Assault with Intent to Commit Specified Felonies,Federal Bail Bond,Up to 20 Years,250000
-11-5-2,Felony,Assault with Dangerous Weapon,Federal Bail Bond,Up to 6 Years,150000
-11-5-3,Misdemeanor,Simple Assault or Battery,State Bail Bond,Up to 1 Year,10000
-11-5-5,Felony,Assault on Police Officers and Other Officials,Federal Bail Bond,Up to 3 Years,150000
-11-26-1,Felony,Kidnapping,Federal Bail Bond,Up to 20 Years,500000
-11-26-1.4,Felony,Child Snatching,Federal Bail Bond,Up to 20 Years,500000
-11-37-2,Felony,First Degree Sexual Assault,Federal Bail Bond,Up to Life Imprisonment,1000000
-11-37-4,Felony,Second Degree Sexual Assault,Federal Bail Bond,Up to 15 Years,300000
-11-37-6,Felony,Third Degree Sexual Assault,Federal Bail Bond,Up to 5 Years,100000
-11-8-1,Felony,Burglary,Federal Bail Bond,5 Years to Life,500000
-11-8-2,Felony,Breaking and Entering Dwelling House,Federal Bail Bond,Up to 10 Years,200000
-11-39-1,Felony,Robbery,Federal Bail Bond,Up to Life Imprisonment,750000
-11-41-1,Felony,Larceny,Federal Bail Bond,Up to 10 Years,200000
-11-41-2,Misdemeanor,Shoplifting,State Bail Bond,Up to 1 Year,10000
-11-41-11,Felony,Embezzlement,Federal Bail Bond,Up to 20 Years,400000
-11-41-12,Felony,Obtaining Property by False Pretenses,Federal Bail Bond,Up to 10 Years,200000
-11-18-1,Misdemeanor,False Personation,State Bail Bond,Up to 1 Year,10000
-11-18-2,Felony,Impersonation of Public Officer,Federal Bail Bond,Up to 5 Years,100000
-11-25-2,Felony,Escape from Correctional Institutions,Federal Bail Bond,Up to 3 Years,75000
-11-32-1,Felony,Perjury,Federal Bail Bond,Up to 20 Years,400000
-11-33-1,Felony,Bribery,Federal Bail Bond,Up to 7 Years,150000
-11-34.1-2,Misdemeanor,Prostitution,State Bail Bond,Up to 1 Year,10000
-11-34.1-7,Felony,Pandering,Federal Bail Bond,Up to 5 Years,100000
-11-35-1,Misdemeanor,Willful Trespass,State Bail Bond,Up to 1 Year,10000
-11-36-5,Felony,Throwing Missiles at Moving Vehicles,Federal Bail Bond,Up to 3 Years,75000
-11-37.1-10,Felony,Failure to Register as Sex Offender,Federal Bail Bond,Up to 10 Years,200000
-11-44-1,Misdemeanor,Vandalism,State Bail Bond,Up to 1 Year,10000
-11-45-1,Misdemeanor,Disorderly Conduct,State Bail Bond,Up to 6 Months,5000
-11-47-3,Felony,Carrying Pistol or Revolver without License,Federal Bail Bond,Up to 10 Years,200000
-11-47-8,Felony,License or Permit Required for Carrying Firearm,Federal Bail Bond,Up to 10 Years,200000
-11-47-20,Felony,Possession of Firearm by Convicted Felon,Federal Bail Bond,2 to 10 Years,250000
-11-49-2,Felony,Unauthorized Use of Credit Cards,Federal Bail Bond,Up to 3 Years,75000
-11-49.1-3,Felony,Identity Fraud,Federal Bail Bond,Up to 3 Years,75000
-11-52-2,Felony,Access to Computer for Fraudulent Purposes,Federal Bail Bond,Up to 5 Years,100000
-11-52-4,Felony,Computer Trespass,Federal Bail Bond,Up to 5 Years,100000
-11-67-3,Felony,Human Trafficking,Federal Bail Bond,Up to 20 Years,500000
-11-69-1,Felony,Electronic Tracking of Motor Vehicles,Federal Bail Bond,Up to 5 Years,100000
-11-5-10,Felony,Domestic Assault,Federal Bail Bond,Up to 10 Years,200000
-11-9-5,Felony,Child Abuse,Federal Bail Bond,Up to 20 Years,400000
-11-23-2,Felony,Second Degree Murder,Federal Bail Bond,Up to Life Imprisonment,750000
-11-29-1,Felony,Mayhem,Federal Bail Bond,Up to 10 Years,200000
-11-5-16,Felony,Strangulation,Federal Bail Bond,Up to 10 Years,200000
-11-37.3-2,Felony,Child Pornography,Federal Bail Bond,Up to 15 Years,300000
-11-42-2,Felony,Extortion,Federal Bail Bond,Up to 15 Years,300000
-11-47-24,Felony,Sale or Possession of Silencers,Federal Bail Bond,Up to 10 Years,200000
-11-47-42,Felony,Weapons Other than Firearms Prohibited,Federal Bail Bond,Up to 1 Year,50000
-11-5-14,Felony,Assault on Elderly Person,Federal Bail Bond,Up to 5 Years,100000
-11-37-8.1,Felony,First Degree Child Molestation,Federal Bail Bond,Up to Life Imprisonment,1000000
-11-37-8.3,Felony,Second Degree Child Molestation,Federal Bail Bond,Up to 30 Years,500000
+R.I. Gen. Laws § 11-23-1,Infraction,Murder,Personal Recognizance,Varies by Classification,0
+R.I. Gen. Laws § 11-23-3,Infraction,Manslaughter,Personal Recognizance,Varies by Classification,0
+R.I. Gen. Laws § 11-5-1,Misdemeanor,Assault with intent to commit specified felonies,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-5-3,Infraction,Simple assault or battery,Personal Recognizance,Varies by Classification,0
+R.I. Gen. Laws § 11-5-5,Misdemeanor,Assault of police officers and other officials,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-26-1,Felony,Kidnapping,State Bail Bond,Up to 20 Years,500000
+R.I. Gen. Laws § 11-37-2,Felony,First degree sexual assault,State Bail Bond,Up to Life Imprisonment,1000000
+R.I. Gen. Laws § 11-37-4,Felony,Second degree sexual assault,State Bail Bond,Up to 15 Years,300000
+R.I. Gen. Laws § 11-37-6,Infraction,Third degree sexual assault,Personal Recognizance,Varies by Classification,0
+R.I. Gen. Laws § 11-8-1,Felony,Burglary,State Bail Bond,5 Years to Life,500000
+R.I. Gen. Laws § 11-8-2,Misdemeanor,Unlawful breaking and entering of dwelling house,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-39-1,Felony,Penalty for robbery,State Bail Bond,Up to Life Imprisonment,750000
+R.I. Gen. Laws § 11-41-1,Misdemeanor,Stealing as larceny,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-41-11,Misdemeanor,Embezzlement by bank officer or employee,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-25-2,Misdemeanor,Assault or escape by a custodial unit inmate,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-44-1,Misdemeanor,Vandalism  Obstruction of lawful pursuits,Personal Recognizance,Up to 1 Year,10000
+R.I. Gen. Laws § 11-45-1,Infraction,Disorderly conduct,Personal Recognizance,Varies by Classification,0
+R.I. Gen. Laws § 11-47-8,Infraction,License or permit required for carrying pistol  Other weapons prohibited,Personal Recognizance,Varies by Classification,0
+R.I. Gen. Laws § 11-52-2,Felony,Access to computer for fraudulent purposes,State Bail Bond,Up to 5 Years,100000
+R.I. Gen. Laws § 11-52-4,Felony/Misdemeanor,Computer theft,State Bail Bond,Varies by Classification,25000
+R.I. Gen. Laws § 11-5-10,Misdemeanor,Assault on persons 60 years of age or older causing bodily injury,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-23-2,Felony,Penalties for murder,State Bail Bond,Up to Life Imprisonment,750000
+R.I. Gen. Laws § 11-42-2,Misdemeanor,Extortion and blackmail,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-5-14,Misdemeanor,"Assault on child in care of department of children, youth and families",Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-37-8.1,Felony,First degree child molestation sexual assault,State Bail Bond,Up to Life Imprisonment,1000000
+R.I. Gen. Laws § 11-37-8.3,Felony,Second degree child molestation sexual assault,State Bail Bond,Up to 30 Years,500000
+R.I. Gen. Laws § 11-23-2.1,Infraction,Penalty for murder of a kidnapped person under the age of eighteen (18),Personal Recognizance,Varies by Classification,0
+R.I. Gen. Laws § 11-5-2.3,Infraction,Domestic assault by strangulation,Personal Recognizance,Varies by Classification,0
+R.I. Gen. Laws § 11-5-14.1,Misdemeanor,"Assault on child in care of department of children, youth and families causing serious bodily injury",Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-5-2,Felony,Felony assault,State Bail Bond,Varies by Classification,100000
+R.I. Gen. Laws § 11-5-2.1,Misdemeanor,Felony assault by use of devices similar in appearance to a firearm,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-5-3.1,Misdemeanor,Assault or battery upon delivery person,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-41-19,Misdemeanor,Refusal to return rental battery,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-5-14.2,Misdemeanor,Battery by an adult upon child ten (10) years of age or younger causing serious bodily injury,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-5-2.2,Felony,Battery  Criminal negligence,State Bail Bond,Varies by Classification,100000
+R.I. Gen. Laws § 11-26-1.4,Felony,Kidnapping of a minor,State Bail Bond,Varies by Classification,500000
+R.I. Gen. Laws § 11-26-2,Felony,Kidnapping with intent to extort,State Bail Bond,Varies by Classification,500000
+R.I. Gen. Laws § 11-26-4,Felony,Attempted kidnapping of a minor,State Bail Bond,Varies by Classification,500000
+R.I. Gen. Laws § 11-26-1.2,Felony,Abduction of child prior to court order,State Bail Bond,Varies by Classification,100000
+R.I. Gen. Laws § 11-52-4.2,Misdemeanor,Cyberstalking and cyberharassment prohibited,Personal Recognizance,Up to 1 Year,5000
+R.I. Gen. Laws § 11-59-2,Misdemeanor,Stalking prohibited,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-9-5.3,Misdemeanor,Child abuse  Brendans Law,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-37-8.2.1,Misdemeanor,Penalty for first degree child molestation sexual assault  Jessica Lunsford Child Predator Act of 2006,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-39-2,Infraction,"Robbery of the owner, lessor, or occupant of a motor vehicle",Personal Recognizance,Varies by Classification,0
+R.I. Gen. Laws § 11-8-2.1,Misdemeanor,Unlawful breaking and entering of dwelling with possession of instruments relating to wrongful setting of fires,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-41-25.1,Misdemeanor,Theft of motor fuel,Personal Recognizance,Up to 1 Year,5000
+R.I. Gen. Laws § 11-41-9,Misdemeanor,Theft of poultry  Receiving stolen poultry,Personal Recognizance,Up to 1 Year,5000
+R.I. Gen. Laws § 11-49-3,Infraction,Theft  Obtaining credit card through fraudulent means,Personal Recognizance,Varies by Classification,0
+R.I. Gen. Laws § 11-41-23,Misdemeanor,Larceny of marine equipment,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-41-33,Felony/Misdemeanor,Larceny of farm products,State Bail Bond,Varies by Classification,25000
+R.I. Gen. Laws § 11-41-5,Infraction,Penalties for larceny,Personal Recognizance,Up to 1 Year,0
+R.I. Gen. Laws § 11-47-5.1,Misdemeanor,Larceny of a firearm,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-41-20,Felony/Misdemeanor,Shoplifting,State Bail Bond,Up to 1 Year,25000
+R.I. Gen. Laws § 11-41-20.1,Felony,Shoplifting  Use of implements in concealment,State Bail Bond,Varies by Classification,100000
+R.I. Gen. Laws § 11-4-2.1,Felony,Arson  Custody,State Bail Bond,Varies by Classification,100000
+R.I. Gen. Laws § 11-44-26,Infraction,Willful trespass  Remaining on land after warning  Exemption for tenants holding over,Personal Recognizance,Varies by Classification,0
+R.I. Gen. Laws § 11-44-28,Misdemeanor,Trespass upon premises of private recreational facilities,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-52-4.1,Felony/Misdemeanor,Computer trespass,State Bail Bond,Varies by Classification,25000
+R.I. Gen. Laws § 11-17-1,Misdemeanor,Forgery and counterfeiting in general,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-17-1.1,Felony/Misdemeanor,Forgery  Public assistance check or authorization,State Bail Bond,Up to 1 Year,25000
+R.I. Gen. Laws § 11-17-13,Felony/Misdemeanor,"Forgery, counterfeiting, or alteration of trademark, service mark, or identification mark",State Bail Bond,Up to 1 Year,25000
+R.I. Gen. Laws § 11-41-29,Misdemeanor,Insurance fraud  Prohibited activities,Personal Recognizance,Up to 1 Year,5000
+R.I. Gen. Laws § 11-23-6,Misdemeanor,Controlled substance transaction resulting in death of minor,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-23-7,Infraction,Controlled substance delivery resulting in death,Personal Recognizance,Varies by Classification,0
+R.I. Gen. Laws § 11-25-23,Misdemeanor,Allowing prisoners to have controlled substances,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-47-5.2,Felony,Possession of a stolen firearm,State Bail Bond,Varies by Classification,100000
+R.I. Gen. Laws § 11-47-3,Misdemeanor,Carrying dangerous weapons or substances when committing crime of violence,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-47-52,Misdemeanor,Carrying of weapon while under the influence of liquor or drugs,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-47-3.1,Misdemeanor,Carrying a stolen firearm when committing a crime of violence,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-47-3.2,Felony,Using a firearm when committing a crime of violence,State Bail Bond,Varies by Classification,100000
+R.I. Gen. Laws § 11-47-51.1,Infraction,Discharge of firearm or incendiary or explosive substance or device from motor vehicle,Personal Recognizance,Varies by Classification,0
+R.I. Gen. Laws § 11-47-60.1,Infraction,Safe storage  Unsafe storage of a firearm,Personal Recognizance,Varies by Classification,0
+R.I. Gen. Laws § 11-13-9,Misdemeanor,Placing of explosive devices  Threats  Possession of readily convertible components,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-47-21,Infraction,Restrictions on possession or carrying of explosives or noxious substances,Personal Recognizance,Varies by Classification,0
+R.I. Gen. Laws § 11-32-5,Felony/Misdemeanor,Intimidation of witnesses and victims of crimes,State Bail Bond,Up to 1 Year,25000
+R.I. Gen. Laws § 11-25-5,Misdemeanor,Officer voluntarily allowing prisoner to escape,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-25-6,Misdemeanor,Officer negligently allowing escape,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-25-8,Misdemeanor,Conveyance to prisoner of instruments for escape,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-1-8,Felony,Bail jumping,State Bail Bond,Varies by Classification,100000
+R.I. Gen. Laws § 11-33-2,Misdemeanor,Penalty for perjury,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-33-7,Felony,Perjury or false swearing  Child support,State Bail Bond,Varies by Classification,100000
+R.I. Gen. Laws § 11-22-16,Misdemeanor,Motorist aid call system  False reports  Damage to equipment,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-35-18,Felony,Bomb threats and similar false reports,State Bail Bond,Varies by Classification,100000
+R.I. Gen. Laws § 11-18-2,Misdemeanor,False information to registrar of vital statistics,Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 11-52-7,Felony,Use of false information,State Bail Bond,Varies by Classification,100000
+R.I. Gen. Laws § 11-7-11,Felony,Bribery of witness,State Bail Bond,Varies by Classification,100000
+R.I. Gen. Laws § 11-45-2,Infraction,Indecent exposure  Disorderly conduct,Personal Recognizance,Up to 1 Year,0
+R.I. Gen. Laws § 11-34-11,Misdemeanor,Loitering for indecent purposes in or near schools,Personal Recognizance,Up to 1 Year,5000
+R.I. Gen. Laws § 11-20-2,Felony,Desecration of grave,State Bail Bond,Varies by Classification,100000
+R.I. Gen. Laws § 11-44-31,Felony,Desecration of places of public assemblage,State Bail Bond,Varies by Classification,100000
+R.I. Gen. Laws § 11-19-18,Misdemeanor,"Keeping of gambling places or devices  Acting as dealer, banker, or lookout",Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 31-27-2,Felony/Misdemeanor,Driving under influence of liquor or drugs,State Bail Bond,Up to 1 Year,25000
+R.I. Gen. Laws § 31-27-2.2,Infraction,"Driving under the influence of liquor or drugs, resulting in death",Personal Recognizance,Varies by Classification,0
+R.I. Gen. Laws § 31-27-2.6,Misdemeanor,"Driving under the influence of liquor or drugs, resulting in serious bodily injury",Personal Recognizance,Varies by Classification,5000
+R.I. Gen. Laws § 31-27-4,Felony/Misdemeanor,Reckless driving and other offenses against public safety,State Bail Bond,Varies by Classification,25000
+R.I. Gen. Laws § 31-27-22,Felony/Misdemeanor,Street racing  Justin Nunes Law,State Bail Bond,Up to 1 Year,25000
+R.I. Gen. Laws § 31-23-39,Misdemeanor,Safety seat belts in new vehicles,Personal Recognizance,Varies by Classification,5000

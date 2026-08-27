@@ -1,53 +1,101 @@
 code,type,title,bondType,jailTime,bondAmount
-39-13-202,Felony,First Degree Murder,Federal Bail Bond,Life Imprisonment or Death,1000000
-39-13-210,Felony,Second Degree Murder,Federal Bail Bond,15-60 Years,750000
-39-13-211,Felony,Voluntary Manslaughter,Federal Bail Bond,3-15 Years,500000
-39-13-212,Felony,Criminally Negligent Homicide,Federal Bail Bond,1-6 Years,250000
-39-13-102,Felony,Aggravated Assault,Federal Bail Bond,3-15 Years,500000
-39-13-101,Misdemeanor,Assault,State Bail Bond,Up to 1 Year,5000
-39-13-103,Felony,Reckless Endangerment,Federal Bail Bond,1-6 Years,250000
-39-13-305,Felony,Especially Aggravated Kidnapping,Federal Bail Bond,15-60 Years,750000
-39-13-304,Felony,Aggravated Kidnapping,Federal Bail Bond,8-30 Years,500000
-39-13-303,Felony,Kidnapping,Federal Bail Bond,3-15 Years,250000
-39-13-302,Felony,False Imprisonment,Federal Bail Bond,1-6 Years,100000
-39-13-502,Felony,Aggravated Rape,Federal Bail Bond,15-60 Years,750000
-39-13-503,Felony,Rape,Federal Bail Bond,8-30 Years,500000
-39-13-504,Felony,Aggravated Sexual Battery,Federal Bail Bond,8-30 Years,500000
-39-13-505,Felony,Sexual Battery,Federal Bail Bond,3-15 Years,250000
-39-13-506,Felony,Statutory Rape,Federal Bail Bond,1-6 Years,100000
-39-13-401,Felony,Robbery,Federal Bail Bond,3-15 Years,250000
-39-13-402,Felony,Aggravated Robbery,Federal Bail Bond,8-30 Years,500000
-39-13-403,Felony,Especially Aggravated Robbery,Federal Bail Bond,15-60 Years,750000
-39-14-103,Felony,Theft of Property,Federal Bail Bond,1-12 Years,100000
-39-14-104,Felony,Theft of Services,Federal Bail Bond,1-12 Years,100000
-39-14-114,Felony,Forgery,Federal Bail Bond,1-12 Years,100000
-39-14-115,Felony,Criminal Simulation,Federal Bail Bond,1-6 Years,100000
-39-14-118,Felony,Illegal Possession or Fraudulent Use of Credit or Debit Card,Federal Bail Bond,1-6 Years,100000
-39-14-121,Misdemeanor,Shoplifting,State Bail Bond,Up to 1 Year,5000
-39-14-203,Felony,Arson,Federal Bail Bond,3-15 Years,250000
-39-14-208,Felony,Aggravated Arson,Federal Bail Bond,15-60 Years,750000
-39-14-301,Felony,Burglary,Federal Bail Bond,3-15 Years,250000
-39-14-403,Felony,Aggravated Burglary,Federal Bail Bond,3-15 Years,250000
-39-14-405,Felony,Especially Aggravated Burglary,Federal Bail Bond,8-30 Years,500000
-39-14-405,Felony,Especially Aggravated Burglary,Federal Bail Bond,8-30 Years,500000
-39-14-406,Felony,Possession of Burglary Tools,Federal Bail Bond,1-6 Years,100000
-39-14-602,Misdemeanor,Criminal Trespass,State Bail Bond,Up to 1 Year,5000
-39-14-603,Felony,Aggravated Criminal Trespass,Federal Bail Bond,1-6 Years,100000
-39-14-408,Felony,Vandalism,Federal Bail Bond,1-12 Years,100000
-39-17-417,Felony,"Manufacture, Delivery, Sale, or Possession of Controlled Substance",Federal Bail Bond,1-30 Years,500000
-39-17-418,Misdemeanor,Simple Possession or Casual Exchange,State Bail Bond,Up to 1 Year,5000
-39-17-422,Misdemeanor,Possession of Drug Paraphernalia,State Bail Bond,Up to 1 Year,5000
-39-17-1307,Felony,Unlawful Carrying or Possession of a Weapon,Federal Bail Bond,1-6 Years,100000
-39-17-1324,Felony,Possession of a Firearm During Commission of a Dangerous Felony,Federal Bail Bond,3-15 Years,250000
-39-17-1352,Felony,Carrying Weapon on School Property,Federal Bail Bond,1-6 Years,100000
-39-16-502,Felony,False Reports,Federal Bail Bond,1-6 Years,100000
-39-16-603,Misdemeanor,Evading Arrest,State Bail Bond,Up to 1 Year,5000
-39-16-605,Misdemeanor,Resisting Arrest,State Bail Bond,Up to 1 Year,5000
-39-16-703,Felony,Bribery of Public Servant,Federal Bail Bond,3-15 Years,250000
-39-16-705,Felony,Coercion of Public Servant,Federal Bail Bond,1-6 Years,100000
-39-16-201,Felony,Perjury,Federal Bail Bond,1-6 Years,100000
-39-16-507,Felony,Tampering with or Fabricating Evidence,Federal Bail Bond,1-6 Years,100000
-39-13-113,Misdemeanor,Violation of Order of Protection or Restraining Order,State Bail Bond,Up to 1 Year,5000
-39-13-111,Misdemeanor,Domestic Assault,State Bail Bond,Up to 1 Year,5000
-39-17-305,Felony,Inciting to Riot,Federal Bail Bond,1-6 Years,100000
-39-17-309,Felony,Civil Rights Intimidation,Federal Bail Bond,1-6 Years,100000
+Tenn. Code Ann. § 39-13-202,Infraction,First degree murder,Personal Recognizance,Varies by Classification,0
+Tenn. Code Ann. § 39-13-210,Felony,Second degree murder,State Bail Bond,15-60 Years,750000
+Tenn. Code Ann. § 39-13-211,Felony,Voluntary manslaughter,State Bail Bond,3-15 Years,500000
+Tenn. Code Ann. § 39-13-212,Felony,Criminally negligent homicide,State Bail Bond,1-6 Years,250000
+Tenn. Code Ann. § 39-13-102,Felony,Aggravated assault,State Bail Bond,3-15 Years,500000
+Tenn. Code Ann. § 39-13-101,Misdemeanor,Assault,Personal Recognizance,Up to 1 Year,5000
+Tenn. Code Ann. § 39-13-103,Felony/Misdemeanor,Reckless endangerment,State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-13-305,Felony,Especially aggravated kidnapping,State Bail Bond,15-60 Years,750000
+Tenn. Code Ann. § 39-13-304,Felony,Aggravated kidnapping,State Bail Bond,8-30 Years,500000
+Tenn. Code Ann. § 39-13-303,Felony,Kidnapping,State Bail Bond,3-15 Years,250000
+Tenn. Code Ann. § 39-13-302,Misdemeanor,False imprisonment,Personal Recognizance,Varies by Classification,5000
+Tenn. Code Ann. § 39-13-502,Felony,Aggravated rape,State Bail Bond,15-60 Years,750000
+Tenn. Code Ann. § 39-13-503,Felony,Rape,State Bail Bond,8-30 Years,500000
+Tenn. Code Ann. § 39-13-504,Felony,Aggravated sexual battery,State Bail Bond,8-30 Years,500000
+Tenn. Code Ann. § 39-13-505,Felony,Sexual battery,State Bail Bond,3-15 Years,250000
+Tenn. Code Ann. § 39-13-506,Felony,Mitigated statutory rape - Statutory rape - Aggravated statutory rape,State Bail Bond,1-6 Years,100000
+Tenn. Code Ann. § 39-13-401,Felony,Robbery,State Bail Bond,3-15 Years,250000
+Tenn. Code Ann. § 39-13-402,Felony,Aggravated robbery,State Bail Bond,8-30 Years,500000
+Tenn. Code Ann. § 39-13-403,Felony,Especially aggravated robbery,State Bail Bond,15-60 Years,750000
+Tenn. Code Ann. § 39-14-103,Infraction,Theft of property,Personal Recognizance,Varies by Classification,0
+Tenn. Code Ann. § 39-14-104,Infraction,Theft of services,Personal Recognizance,Varies by Classification,0
+Tenn. Code Ann. § 39-14-114,Felony,Forgery,State Bail Bond,1-12 Years,100000
+Tenn. Code Ann. § 39-14-118,Misdemeanor,Illegal possession or fraudulent use of credit or debit card,Personal Recognizance,Varies by Classification,5000
+Tenn. Code Ann. § 39-14-408,Felony/Misdemeanor,Vandalism,State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-17-1307,Felony/Misdemeanor,Unlawful carrying or possession of a weapon,State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-17-1324,Felony,Offense of possessing firearm or antique firearm during commission or attempt to commit dangerous felony,State Bail Bond,3-15 Years,250000
+Tenn. Code Ann. § 39-16-502,Felony,False reports,State Bail Bond,1-6 Years,100000
+Tenn. Code Ann. § 39-13-111,Felony,Domestic assault,State Bail Bond,Varies by Classification,100000
+Tenn. Code Ann. § 39-11-117,Felony,Classification of first degree murder,State Bail Bond,Varies by Classification,500000
+Tenn. Code Ann. § 39-13-205,Felony,Waiver of jury trials of first degree murder,State Bail Bond,Varies by Classification,500000
+Tenn. Code Ann. § 39-13-213,Felony,Vehicular homicide,State Bail Bond,Varies by Classification,250000
+Tenn. Code Ann. § 39-13-218,Felony,Aggravated vehicular homicide,State Bail Bond,Varies by Classification,250000
+Tenn. Code Ann. § 39-13-106,Felony,Vehicular assault,State Bail Bond,Varies by Classification,100000
+Tenn. Code Ann. § 39-13-115,Felony,Aggravated vehicular assault,State Bail Bond,Varies by Classification,250000
+Tenn. Code Ann. § 39-13-116,Felony/Misdemeanor,"Assault against law enforcement officer, first responder or nurse - ""Law enforcement officer"", ""first responder"" and ""nurse"" defined - Penalties",State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-13-118,Felony/Misdemeanor,Assault within a healthcare facility - Penalties,State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-13-119,Felony,Assault against a participant in judicial proceeding - Section definitions - Penalty,State Bail Bond,Varies by Classification,100000
+Tenn. Code Ann. § 39-13-316,Felony,Aggravated human trafficking,State Bail Bond,Varies by Classification,500000
+Tenn. Code Ann. § 39-17-315,Felony/Misdemeanor,"Stalking, aggravated stalking, and especially aggravated stalking",State Bail Bond,Varies by Classification,250000
+Tenn. Code Ann. § 39-17-308,Felony/Misdemeanor,Harassment,State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-15-401,Felony/Misdemeanor,Child abuse and child neglect or endangerment,State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-15-402,Felony,Haley's Law - Aggravated child abuse and aggravated child neglect or endangerment - Definitions,State Bail Bond,Varies by Classification,250000
+Tenn. Code Ann. § 39-13-527,Felony,Sexual battery by an authority figure,State Bail Bond,Varies by Classification,250000
+Tenn. Code Ann. § 39-13-522,Felony,Rape of a child,State Bail Bond,Varies by Classification,500000
+Tenn. Code Ann. § 39-13-531,Felony,Aggravated rape of a child,State Bail Bond,Varies by Classification,500000
+Tenn. Code Ann. § 39-13-532,Felony,Statutory rape by an authority figure,State Bail Bond,Varies by Classification,500000
+Tenn. Code Ann. § 39-13-534,Felony,Especially aggravated rape,State Bail Bond,Varies by Classification,500000
+Tenn. Code Ann. § 39-13-1002,Felony,Burglary,State Bail Bond,Varies by Classification,100000
+Tenn. Code Ann. § 39-13-1003,Felony,Aggravated burglary,State Bail Bond,Varies by Classification,250000
+Tenn. Code Ann. § 39-13-1004,Felony,Especially aggravated burglary,State Bail Bond,Varies by Classification,250000
+Tenn. Code Ann. § 39-14-701,Misdemeanor,Possession of burglary tools,Personal Recognizance,Varies by Classification,5000
+Tenn. Code Ann. § 39-14-105,Felony/Misdemeanor,Grading of theft,State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-14-138,Misdemeanor,Theft of trade secrets,Personal Recognizance,Varies by Classification,5000
+Tenn. Code Ann. § 39-14-149,Infraction,Communication theft - Sale of illegal devices - Penalties - Mitigating factors - Aggravating factors - Multipurpose devices,Personal Recognizance,Varies by Classification,0
+Tenn. Code Ann. § 39-14-150,Felony/Misdemeanor,Identity theft victims' rights,State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-14-703,Misdemeanor,Possession of tools to interfere with anti-theft security devices,Personal Recognizance,Varies by Classification,5000
+Tenn. Code Ann. § 39-14-301,Felony,Arson,State Bail Bond,Varies by Classification,100000
+Tenn. Code Ann. § 39-14-302,Felony,Aggravated arson,State Bail Bond,Varies by Classification,250000
+Tenn. Code Ann. § 39-14-405,Misdemeanor,Criminal trespass,Personal Recognizance,Varies by Classification,5000
+Tenn. Code Ann. § 39-14-406,Felony/Misdemeanor,Aggravated criminal trespass,State Bail Bond,Up to 1 Year,250000
+Tenn. Code Ann. § 39-14-407,Misdemeanor,Trespass by motor vehicle,Personal Recognizance,Varies by Classification,5000
+Tenn. Code Ann. § 39-14-152,Felony,Use of a counterfeit mark or logo,State Bail Bond,Varies by Classification,100000
+Tenn. Code Ann. § 39-17-656,Felony/Misdemeanor,"Offense of falsely making, altering, forging, passing or counterfeiting a ticket, share, chance or similar record for an annual event",State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-14-111,Misdemeanor,Parentage fraud,Personal Recognizance,Varies by Classification,5000
+Tenn. Code Ann. § 39-14-117,Felony,Fraud in insolvency,State Bail Bond,Varies by Classification,100000
+Tenn. Code Ann. § 39-16-201,Felony,"Introduction or possession of weapons, ammunition, explosives, intoxicants, legend drugs, controlled substances, controlled substance analogues, or telecommunication devices into penal institution",State Bail Bond,Varies by Classification,100000
+Tenn. Code Ann. § 39-17-423,Felony/Misdemeanor,Counterfeit controlled substances,State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-17-453,Felony/Misdemeanor,Imitation controlled substances,State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-17-454,Felony/Misdemeanor,Controlled substance analogues,State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-17-425,Felony/Misdemeanor,Unlawful drug paraphernalia uses and activities,State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-17-455,Felony/Misdemeanor,Manufacture of marijuana concentrate by process which includes use of inherently hazardous substance - Use of premises,State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-17-1302,Felony/Misdemeanor,Prohibited weapons,State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-17-1306,Felony,Carrying weapons during judicial proceedings,State Bail Bond,Varies by Classification,100000
+Tenn. Code Ann. § 39-17-1309,Felony/Misdemeanor,Carrying weapons on school property,State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-17-1311,Misdemeanor,"Carrying weapons on public parks, playgrounds, civic centers and other public recreational buildings and grounds",Personal Recognizance,Varies by Classification,5000
+Tenn. Code Ann. § 39-17-1303,Misdemeanor,"Unlawful sale, loan or gift of firearm",Personal Recognizance,Varies by Classification,5000
+Tenn. Code Ann. § 39-17-1304,Felony,Restrictions on firearm ammunition,State Bail Bond,Varies by Classification,100000
+Tenn. Code Ann. § 39-17-1305,Felony,Prohibited firearm registries,State Bail Bond,Varies by Classification,100000
+Tenn. Code Ann. § 39-17-1327,Felony,Unlawful disclosure of information regarding firearms by government personnel,State Bail Bond,Varies by Classification,100000
+Tenn. Code Ann. § 39-16-503,Felony,Tampering with or fabricating evidence,State Bail Bond,Varies by Classification,100000
+Tenn. Code Ann. § 39-16-605,Felony/Misdemeanor,Escape,State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-16-607,Felony,Permitting or facilitating escape,State Bail Bond,Varies by Classification,100000
+Tenn. Code Ann. § 39-16-608,Felony,Implements for escape,State Bail Bond,Varies by Classification,100000
+Tenn. Code Ann. § 39-16-609,Misdemeanor,Failure to appear,Personal Recognizance,Varies by Classification,5000
+Tenn. Code Ann. § 39-16-702,Felony/Misdemeanor,Perjury,State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-16-703,Felony,Aggravated perjury,State Bail Bond,Varies by Classification,250000
+Tenn. Code Ann. § 39-16-705,Felony/Misdemeanor,Subornation of perjury,State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 39-14-153,Misdemeanor,False information or concealment of information in applying for or receiving dwelling accommodations in housing project,Personal Recognizance,Varies by Classification,5000
+Tenn. Code Ann. § 39-16-102,Felony,Bribery of public servant,State Bail Bond,Varies by Classification,100000
+Tenn. Code Ann. § 39-16-103,Infraction,Public servant guilty of bribery offense disqualified from holding office,Personal Recognizance,Varies by Classification,0
+Tenn. Code Ann. § 39-17-305,Misdemeanor,Disorderly conduct,Personal Recognizance,Varies by Classification,5000
+Tenn. Code Ann. § 39-17-317,Misdemeanor,Disorderly conduct at funerals,Personal Recognizance,Varies by Classification,5000
+Tenn. Code Ann. § 39-17-310,Misdemeanor,Public intoxication,Personal Recognizance,Varies by Classification,5000
+Tenn. Code Ann. § 39-17-302,Misdemeanor,Riot,Personal Recognizance,Varies by Classification,5000
+Tenn. Code Ann. § 39-17-303,Felony,Aggravated riot,State Bail Bond,Varies by Classification,250000
+Tenn. Code Ann. § 39-17-304,Misdemeanor,Inciting to riot,Personal Recognizance,Varies by Classification,5000
+Tenn. Code Ann. § 39-17-312,Felony,Abuse of corpse,State Bail Bond,Varies by Classification,100000
+Tenn. Code Ann. § 39-17-311,Felony/Misdemeanor,Desecration of venerated object,State Bail Bond,Varies by Classification,25000
+Tenn. Code Ann. § 55-10-401,Misdemeanor,Driving under the influence prohibited - Alcohol concentration in blood or breath,Personal Recognizance,Varies by Classification,5000
+Tenn. Code Ann. § 55-10-415,Misdemeanor,Underage driving while impaired - Penalties,Personal Recognizance,Varies by Classification,5000

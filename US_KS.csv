@@ -1,45 +1,78 @@
 code,type,title,bondType,jailTime,bondAmount
-K.S.A. 21-5401,Felony,Capital Murder,No Bail,Life Imprisonment,0
-K.S.A. 21-5402,Felony,Murder in the First Degree,Federal Bail Bond,25 Years to Life,1000000
-K.S.A. 21-5403,Felony,Murder in the Second Degree,Federal Bail Bond,15-40 Years,750000
-K.S.A. 21-5404,Felony,Voluntary Manslaughter,Federal Bail Bond,5-20 Years,500000
-K.S.A. 21-5405,Felony,Involuntary Manslaughter,Federal Bail Bond,3-10 Years,250000
-K.S.A. 21-5406,Felony,Vehicular Homicide,Federal Bail Bond,1-5 Years,100000
-K.S.A. 21-5408,Felony,Kidnapping,Federal Bail Bond,5-20 Years,500000
-K.S.A. 21-5408(b),Felony,Aggravated Kidnapping,Federal Bail Bond,10-30 Years,750000
-K.S.A. 21-5412,Misdemeanor,Assault,Personal Recognizance,Up to 6 Months,2500
-K.S.A. 21-5412(b),Felony,Aggravated Assault,Federal Bail Bond,1-5 Years,100000
-K.S.A. 21-5413,Misdemeanor,Battery,Personal Recognizance,Up to 6 Months,2500
-K.S.A. 21-5413(b),Felony,Aggravated Battery,Federal Bail Bond,1-5 Years,100000
-K.S.A. 21-5503,Felony,Rape,Federal Bail Bond,10-30 Years,750000
-K.S.A. 21-5504,Felony,Criminal Sodomy,Federal Bail Bond,5-20 Years,500000
-K.S.A. 21-5506,Felony,Indecent Liberties with a Child,Federal Bail Bond,5-20 Years,500000
-K.S.A. 21-5602,Misdemeanor,Endangering a Child,Personal Recognizance,Up to 1 Year,2500
-K.S.A. 21-5601,Felony,Abuse of a Child,Federal Bail Bond,5-20 Years,500000
-K.S.A. 21-5705,Felony,Possession of Controlled Substance,Federal Bail Bond,1-5 Years,100000
-K.S.A. 21-5706,Felony,Distribution of Controlled Substance,Federal Bail Bond,5-20 Years,500000
-K.S.A. 21-5801,Misdemeanor,"Theft (Under $1,Personal Recognizance",Up to 1 Year,2500,
-K.S.A. 21-5801(b),Felony,"Theft (Over $1,Federal Bail Bond",1-5 Years,100000,
-K.S.A. 21-5807,Felony,Burglary,Federal Bail Bond,5-20 Years,500000
-K.S.A. 21-5807(b),Felony,Aggravated Burglary,Federal Bail Bond,10-30 Years,750000
-K.S.A. 21-5812,Felony,Arson,Federal Bail Bond,5-20 Years,500000
-K.S.A. 21-5812(b),Felony,Aggravated Arson,Federal Bail Bond,10-30 Years,750000
-K.S.A. 21-5821,Felony,Criminal Damage to Property,Federal Bail Bond,1-5 Years,100000
-K.S.A. 21-5904,Misdemeanor,Interference with Law Enforcement,Personal Recognizance,Up to 1 Year,2500
-K.S.A. 21-5909,Felony,Intimidation of a Witness,Federal Bail Bond,1-5 Years,100000
-K.S.A. 21-5911,Felony,Escape from Custody,Federal Bail Bond,1-5 Years,100000
-K.S.A. 21-6101,Misdemeanor,Breach of Privacy,Personal Recognizance,Up to 1 Year,2500
-K.S.A. 21-6203,Misdemeanor,Disorderly Conduct,Personal Recognizance,Up to 6 Months,2500
-K.S.A. 21-6206,Misdemeanor,Harassment by Telecommunication Device,Personal Recognizance,Up to 6 Months,2500
-K.S.A. 21-6301,Felony,Criminal Use of Weapons,Federal Bail Bond,1-5 Years,100000
-K.S.A. 21-6304,Felony,Criminal Possession of Firearm by Felon,Federal Bail Bond,5-20 Years,500000
-K.S.A. 8-1567,Misdemeanor,Driving Under the Influence (First Offense),Personal Recognizance,Up to 1 Year,2500
-K.S.A. 8-1568,Felony,Fleeing or Attempting to Elude a Police Officer,Federal Bail Bond,1-5 Years,100000
-K.S.A. 8-262,Misdemeanor,Driving While License Suspended or Revoked,Personal Recognizance,Up to 1 Year,2500
-K.S.A. 8-1602,Misdemeanor,Leaving the Scene of an Accident,Personal Recognizance,Up to 1 Year,2500
-K.S.A. 8-1599,Misdemeanor,Transporting an Open Container,Personal Recognizance,Up to 6 Months,2500
-K.S.A. 32-1002,Misdemeanor,"Illegal Hunting, Fishing or Trapping",Personal Recognizance,Up to 6 Months,2500
-K.S.A. 41-727,Misdemeanor,Minor in Possession of Alcohol,Personal Recognizance,Up to 1 Year,2500
-K.S.A. 65-4162,Misdemeanor,Possession of Marijuana,Personal Recognizance,Up to 1 Year,2500
-K.S.A. 65-4160,Felony,Possession of Narcotic Drugs,Federal Bail Bond,1-5 Years,100000
-K.S.A. 65-4159,Felony,Unlawful Manufacture of Controlled Substance,Federal Bail Bond,5-20 Years,500000
+K.S.A. § 21-5401,Felony,Capital murder,State Bail Bond,Life Imprisonment,0
+K.S.A. § 21-5402,Felony,Murder in the first degree,State Bail Bond,25 Years to Life,1000000
+K.S.A. § 21-5403,Felony,Murder in the second degree,State Bail Bond,15-40 Years,750000
+K.S.A. § 21-5404,Felony,Voluntary manslaughter,State Bail Bond,5-20 Years,500000
+K.S.A. § 21-5405,Felony,Involuntary manslaughter,State Bail Bond,3-10 Years,250000
+K.S.A. § 21-5406,Misdemeanor,Vehicular homicide,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 21-5408,Felony,Kidnapping,State Bail Bond,5-20 Years,500000
+K.S.A. § 21-5412,Felony/Misdemeanor,Assault,State Bail Bond,Varies by Classification,25000
+K.S.A. § 21-5413,Felony/Misdemeanor,Battery,State Bail Bond,Varies by Classification,25000
+K.S.A. § 21-5503,Felony,Rape,State Bail Bond,10-30 Years,750000
+K.S.A. § 21-5705,Misdemeanor,Unlawful cultivation or distribution of controlled substances,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 21-5706,Felony/Misdemeanor,Unlawful possession of controlled substances,State Bail Bond,Varies by Classification,25000
+K.S.A. § 21-5807,Felony,Burglary,State Bail Bond,5-20 Years,500000
+K.S.A. § 21-5812,Felony,Arson,State Bail Bond,5-20 Years,500000
+K.S.A. § 21-5909,Felony/Misdemeanor,Intimidation of a witness or victim,State Bail Bond,Varies by Classification,25000
+K.S.A. § 21-5911,Felony/Misdemeanor,Escape from custody,State Bail Bond,Varies by Classification,25000
+K.S.A. § 21-6203,Misdemeanor,Disorderly conduct,Personal Recognizance,Up to 6 Months,2500
+K.S.A. § 21-6206,Misdemeanor,Harassment by telecommunication device,Personal Recognizance,Up to 6 Months,2500
+K.S.A. § 21-6304,Felony,Criminal possession of a firearm by a convicted felon,State Bail Bond,5-20 Years,500000
+K.S.A. § 8-1567,Misdemeanor,Driving under the influence,Personal Recognizance,Up to 1 Year,2500
+K.S.A. § 8-1568,Felony/Misdemeanor,Fleeing or attempting to elude a police officer,State Bail Bond,Varies by Classification,25000
+K.S.A. § 8-262,Misdemeanor,"Driving while license canceled, suspended or revoked",Personal Recognizance,Up to 1 Year,2500
+K.S.A. § 48-3057,Misdemeanor,(KCMJ Art. 128a) Domestic violence,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 48-3056,Misdemeanor,(KCMJ Art. 128) Simple assault,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 48-3046,Misdemeanor,(KCMJ Art. 93b) Sexual harassment,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 21-5505,Felony/Misdemeanor,Sexual battery,State Bail Bond,Varies by Classification,250000
+K.S.A. § 21-5801,Felony/Misdemeanor,Theft,State Bail Bond,Varies by Classification,25000
+K.S.A. § 21-5802,Felony/Misdemeanor,"Theft of property lost, mislaid or delivered by mistake",State Bail Bond,Varies by Classification,25000
+K.S.A. § 48-3042,Misdemeanor,(KCMJ Art. 121) Larceny and wrongful appropriation,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 21-5813,Felony/Misdemeanor,Criminal damage to property,State Bail Bond,Varies by Classification,250000
+K.S.A. § 21-5818,Felony/Misdemeanor,Trespassing on a critical infrastructure facility,State Bail Bond,Varies by Classification,250000
+K.S.A. § 21-5808,Misdemeanor,Criminal trespass,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 2-140,Misdemeanor,Trespassing on fairgrounds,Personal Recognizance,Up to 30 Days,5000
+K.S.A. § 65-2859,Misdemeanor,Filing false documents with board,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 74-8717,Felony,Forgery of lottery ticket,State Bail Bond,Varies by Classification,100000
+K.S.A. § 65-4167,Felony/Misdemeanor,Trafficking in counterfeit drugs,State Bail Bond,Varies by Classification,25000
+K.S.A. § 19-3519,Felony/Misdemeanor,"Payment of claims, accounts and necessary expenses",State Bail Bond,Varies by Classification,25000
+K.S.A. § 2-1112,Misdemeanor,Fraudulent examination of records,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 34-295,Felony,Negotiation of receipt for grain not owned or encumbered grain with intent to defraud,State Bail Bond,Varies by Classification,100000
+K.S.A. § 39-720,Misdemeanor,Penalty relating to fraudulent acts,Personal Recognizance,Varies by Classification,5000
+"K.S.A. § 44-5,125",Felony/Misdemeanor,Workers compensation fraud and other acts or practices constituting crimes,State Bail Bond,Varies by Classification,25000
+"K.S.A. § 44-5,127",Misdemeanor,Affidavit of exempt status,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 58-206,Misdemeanor,"Selling, disposing or secreting grain with intent to defraud",Personal Recognizance,Up to 1 Year,5000
+K.S.A. § 65-2860,Felony,False impersonation,State Bail Bond,Varies by Classification,100000
+K.S.A. § 79-1420,Misdemeanor,Fraudulent listing or evasion by taxpayer,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 79-1625,Misdemeanor,Excessive claims,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 79-333,Misdemeanor,Listing of oil and gas property,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 21-5713,Misdemeanor,Unlawful distribution or possession of a simulated controlled substance,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 21-5714,Misdemeanor,Unlawful representation that noncontrolled substance is controlled substance,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 21-5709,Felony/Misdemeanor,Unlawful possession of certain drug precursors and drug paraphernalia,State Bail Bond,Varies by Classification,25000
+K.S.A. § 21-6309,Misdemeanor,Unlawful possession of firearms on certain government property,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 21-6332,Misdemeanor,Possession of a firearm under the influence,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 21-6302,Felony/Misdemeanor,Criminal carrying of a weapon,State Bail Bond,Varies by Classification,25000
+K.S.A. § 21-6303,Felony/Misdemeanor,Criminal distribution of firearms to a felon,State Bail Bond,Varies by Classification,25000
+K.S.A. § 21-6308,Felony/Misdemeanor,Criminal discharge of a firearm,State Bail Bond,Varies by Classification,25000
+K.S.A. § 21-5814,Felony,Criminal use of an explosive,State Bail Bond,Varies by Classification,100000
+K.S.A. § 21-6311,Misdemeanor,Failure to register explosives,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 21-6312,Felony/Misdemeanor,Criminal possession of explosives,State Bail Bond,Varies by Classification,25000
+K.S.A. § 9-2002,Felony,"Making false report, statement or entry in the books",State Bail Bond,Varies by Classification,100000
+K.S.A. § 21-5229,Misdemeanor,Resisting arrest,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 21-5915,Felony/Misdemeanor,Failure to appear,State Bail Bond,Varies by Classification,250000
+K.S.A. § 8-2107,Misdemeanor,Offenses that may require an appearance bond,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 19-521,Misdemeanor,Verification of statement,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 40-417,Misdemeanor,Fraud and perjury,Personal Recognizance,Up to 1 Year,5000
+K.S.A. § 48-3040,Misdemeanor,(KCMJ Art. 131) Perjury,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 72-2644,Misdemeanor,Perjury,Personal Recognizance,1-5 Year,5000
+K.S.A. § 79-1403,Misdemeanor,Investigations,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 79-3125,Misdemeanor,"Perjury, penalty",Personal Recognizance,Varies by Classification,5000
+K.S.A. § 21-6202,Misdemeanor,Unlawful assembly,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 21-6326,Misdemeanor,Unlawful interference with an emergency medical service provider,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 21-6205,Felony/Misdemeanor,Criminal desecration,State Bail Bond,Varies by Classification,25000
+K.S.A. § 21-6403,Misdemeanor,Gambling,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 21-6404,Misdemeanor,Gambling,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 21-6406,Felony/Misdemeanor,Commercial gambling,State Bail Bond,Varies by Classification,25000
+K.S.A. § 21-6408,Misdemeanor,Unlawful possession of a gambling device,Personal Recognizance,Varies by Classification,5000
+"K.S.A. § 8-2,144",Misdemeanor,Driving a commercial motor vehicle under the influence,Personal Recognizance,Varies by Classification,5000
+K.S.A. § 8-1566,Misdemeanor,"Reckless driving, penalties",Personal Recognizance,Varies by Classification,5000

@@ -1,55 +1,95 @@
 code,type,title,bondType,jailTime,bondAmount
-(ID)18-4001,Felony,Murder,No Bail,25-Life,0
-(ID)18-4006,Felony,Manslaughter,Cash Bond,1-15 Years,500000
-(ID)18-4501,Felony,Kidnapping,Cash Bond,5-Life,750000
-(ID)18-6101,Felony,Rape,No Bail,1-Life,0
-(ID)18-1508,Felony,Lewd Conduct with a Minor,Cash Bond,5-Life,750000
-(ID)18-1506,Felony,Sexual Abuse of a Child,Cash Bond,1-25 Years,500000
-(ID)18-1401,Felony,Burglary,Cash Bond,1-10 Years,250000
-(ID)18-2407,Felony,Grand Theft,Cash Bond,1-14 Years,250000
-(ID)18-2408,Misdemeanor,Petty Theft,Recognizance,Up to 1 Year,5000
-(ID)18-1401,Felony,Robbery,Cash Bond,5-Life,500000
-(ID)18-903,Misdemeanor,Assault,Recognizance,Up to 6 Months,2500
-(ID)18-907,Felony,Aggravated Assault,Cash Bond,Up to 5 Years,100000
-(ID)18-901,Misdemeanor,Battery,Recognizance,Up to 6 Months,2500
-(ID)18-905,Felony,Aggravated Battery,Cash Bond,Up to 15 Years,250000
-(ID)18-8004,Misdemeanor,Driving Under the Influence (DUI),Recognizance,Up to 6 Months,1000
-(ID)18-8001,Felony,Aggravated DUI,Cash Bond,Up to 15 Years,250000
-(ID)49-1401,Misdemeanor,Reckless Driving,Recognizance,Up to 6 Months,1000
-(ID)18-705,Misdemeanor,Resisting Arrest,Recognizance,Up to 1 Year,1000
-(ID)18-5413,Misdemeanor,False Reporting,Recognizance,Up to 1 Year,1000
-(ID)18-8001,Felony,Hit and Run (Injury),Cash Bond,Up to 5 Years,100000
-(ID)18-8007,Misdemeanor,Hit and Run (Property Damage),Recognizance,Up to 6 Months,1000
-(ID)18-3101,Felony,Possession of a Controlled Substance,Cash Bond,1-7 Years,250000
-(ID)37-2732,Misdemeanor,Possession of Drug Paraphernalia,Recognizance,Up to 1 Year,1000
-(ID)18-1502,Misdemeanor,Contributing to the Delinquency of a Minor,Recognizance,Up to 1 Year,1000
-(ID)18-3302,Misdemeanor,Carrying Concealed Weapon Without Permit,Recognizance,Up to 6 Months,1000
-(ID)18-3316,Felony,Unlawful Discharge of a Firearm,Cash Bond,Up to 5 Years,100000
-(ID)18-4626,Misdemeanor,Vandalism,Recognizance,Up to 1 Year,1000
-(ID)18-6409,Misdemeanor,Disturbing the Peace,Recognizance,Up to 6 Months,1000
-(ID)18-1501,Misdemeanor,Child Endangerment,Recognizance,Up to 1 Year,1000
-(ID)18-918,Misdemeanor,Domestic Battery,Recognizance,Up to 6 Months,1000
-(ID)18-4506,Felony,False Imprisonment,Cash Bond,1-5 Years,100000
-(ID)18-3125,Felony,Identity Theft,Cash Bond,1-5 Years,100000
-(ID)18-3106,Misdemeanor,Theft of Services,Recognizance,Up to 1 Year,1000
-(ID)18-6710,Misdemeanor,Harassment,Recognizance,Up to 1 Year,1000
-(ID)18-7906,Misdemeanor,Stalking in the Second Degree,Recognizance,Up to 1 Year,1000
-(ID)18-7905,Felony,Stalking in the First Degree,Cash Bond,1-5 Years,100000
-(ID)18-1509,Misdemeanor,Enticing a Child,Recognizance,Up to 6 Months,1000
-(ID)18-3126,Felony,Computer Fraud,Cash Bond,1-5 Years,100000
-(ID)18-6711,Misdemeanor,Telephone Harassment,Recognizance,Up to 1 Year,1000
-(ID)18-3317,Felony,Possession of a Bomb or Destructive Device,Cash Bond,1-5 Years,100000
-(ID)18-2501,Felony,Escape,Cash Bond,1-5 Years,100000
-(ID)18-2505,Misdemeanor,Aiding and Abetting Escape,Recognizance,Up to 1 Year,1000
-(ID)18-3124,Felony,Forgery,Cash Bond,1-14 Years,250000
-(ID)18-3105,Misdemeanor,Issuing a Bad Check,Recognizance,Up to 1 Year,1000
-(ID)18-1401,Felony,Possession of Burglary Tools,Cash Bond,1-3 Years,50000
-(ID)18-3318,Misdemeanor,Discharging Firearm in City Limits,Recognizance,Up to 6 Months,1000
-(ID)18-4629,Misdemeanor,Trespassing,Recognizance,Up to 6 Months,1000
-(ID)18-7001,Misdemeanor,Malicious Injury to Property,Recognizance,Up to 1 Year,1000
-(ID)18-3128,Felony,Embezzlement,Cash Bond,1-14 Years,250000
-(ID)18-2407,Misdemeanor,Shoplifting,Recognizance,Up to 1 Year,1000
-(ID)18-1505,Felony,Exploitation of a Child,Cash Bond,1-10 Years,250000
-(ID)18-1507,Misdemeanor,Possession of Child Pornography,Recognizance,Up to 1 Year,1000
-(ID)18-3312,Felony,Unlawful Possession of a Firearm,Cash Bond,1-5 Years,100000
-(ID)18-8004,Felony,Felony DUI (3rd Offense),Cash Bond,1-5 Years,100000
+Idaho Code § 18-4001,Felony,MURDER DEFINED,State Bail Bond,25-Life,0
+Idaho Code § 18-4006,Infraction,MANSLAUGHTER DEFINED,Personal Recognizance,Varies by Classification,0
+Idaho Code § 18-4501,Felony,KIDNAPPING DEFINED,State Bail Bond,5-Life,750000
+Idaho Code § 18-6101,Felony,RAPE DEFINED,State Bail Bond,1-Life,0
+Idaho Code § 18-1506,Felony,SEXUAL ABUSE OF A CHILD UNDER THE AGE OF SIXTEEN YEARS,State Bail Bond,1-25 Years,500000
+Idaho Code § 18-1401,Felony,BURGLARY DEFINED,State Bail Bond,1-10 Years,250000
+Idaho Code § 18-2407,Misdemeanor,GRADING OF THEFT,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-2408,Felony/Misdemeanor,PUNISHMENT FOR THEFT,State Bail Bond,Varies by Classification,25000
+Idaho Code § 18-907,Misdemeanor,AGGRAVATED BATTERY DEFINED,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-905,Misdemeanor,AGGRAVATED ASSAULT DEFINED,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 49-1401,Misdemeanor,RECKLESS DRIVING,Personal Recognizance,Up to 6 Months,1000
+Idaho Code § 18-705,Misdemeanor,RESISTING AND OBSTRUCTING OFFICERS,Personal Recognizance,Up to 1 Year,1000
+Idaho Code § 18-5413,Misdemeanor,"PROVIDING FALSE INFORMATION TO LAW ENFORCEMENT OFFICERS, GOVERNMENT AGENCIES, OR SPECIFIED PROFESSIONALS",Personal Recognizance,Up to 1 Year,1000
+Idaho Code § 18-3302,Misdemeanor,CONCEALED WEAPONS,Personal Recognizance,Up to 6 Months,1000
+Idaho Code § 18-3316,Felony,UNLAWFUL POSSESSION OF A FIREARM,State Bail Bond,Up to 5 Years,100000
+Idaho Code § 18-6409,Misdemeanor,DISTURBING THE PEACE,Personal Recognizance,Up to 6 Months,1000
+Idaho Code § 18-918,Felony/Misdemeanor,DOMESTIC VIOLENCE,State Bail Bond,Varies by Classification,25000
+Idaho Code § 18-7906,Misdemeanor,STALKING IN THE SECOND DEGREE,Personal Recognizance,Up to 1 Year,1000
+Idaho Code § 18-7905,Felony,STALKING IN THE FIRST DEGREE,State Bail Bond,1-5 Years,100000
+Idaho Code § 18-4004,Felony,PUNISHMENT FOR MURDER,State Bail Bond,Varies by Classification,500000
+Idaho Code § 18-6007,Felony,THEFT OF CAR PARTS — MURDER BY WRECKING,State Bail Bond,Varies by Classification,500000
+Idaho Code § 18-4009,Felony,JUSTIFIABLE HOMICIDE BY ANY PERSON,State Bail Bond,Varies by Classification,250000
+Idaho Code § 18-906,Misdemeanor,AGGRAVATED ASSAULT — PUNISHMENT,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-4015,Felony,ASSAULT WITH INTENT TO MURDER,State Bail Bond,Varies by Classification,500000
+Idaho Code § 18-706,Misdemeanor,UNNECESSARY ASSAULTS BY OFFICERS,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-901,Misdemeanor,ASSAULT DEFINED,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-902,Misdemeanor,ASSAULT — PUNISHMENT,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-909,Felony,ASSAULT WITH INTENT TO COMMIT A SERIOUS FELONY DEFINED,State Bail Bond,Varies by Classification,100000
+Idaho Code § 18-910,Misdemeanor,ASSAULT WITH THE INTENT TO COMMIT A SERIOUS FELONY — PUNISHMENT,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-915,Infraction,ASSAULT OR BATTERY UPON CERTAIN PERSONNEL — PUNISHMENT,Personal Recognizance,Varies by Classification,0
+Idaho Code § 18-908,Misdemeanor,AGGRAVATED BATTERY — PUNISHMENT,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-5812,Misdemeanor,"BATTERY TO ASSISTANCE ANIMALS, SERVICE DOGS, AND DOGS-IN-TRAINING — PENALTIES",Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-904,Misdemeanor,BATTERY — PUNISHMENT,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-911,Felony,BATTERY WITH THE INTENT TO COMMIT A SERIOUS FELONY DEFINED,State Bail Bond,Varies by Classification,100000
+Idaho Code § 18-912,Misdemeanor,BATTERY WITH THE INTENT TO COMMIT A SERIOUS FELONY — PUNISHMENT,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-2901,Infraction,FALSE IMPRISONMENT DEFINED,Personal Recognizance,Varies by Classification,0
+Idaho Code § 18-6104,Felony,PUNISHMENT FOR RAPE,State Bail Bond,Varies by Classification,500000
+Idaho Code § 18-1507C,Felony,VISUAL REPRESENTATIONS OF THE SEXUAL ABUSE OF CHILDREN,State Bail Bond,Varies by Classification,250000
+Idaho Code § 18-6602,Felony,SEXUAL ABUSE OF AN ANIMAL,State Bail Bond,Varies by Classification,250000
+Idaho Code § 18-6603,Felony,SEXUAL ABUSE OF HUMAN REMAINS,State Bail Bond,Varies by Classification,250000
+Idaho Code § 18-4116,Felony/Misdemeanor,INDECENT EXPOSURE,State Bail Bond,Varies by Classification,250000
+Idaho Code § 18-5605,Felony,DETENTION FOR COMMERCIAL SEXUAL ACTIVITY,State Bail Bond,Varies by Classification,250000
+Idaho Code § 18-5607,Felony,INTERSTATE TRAFFICKING IN COMMERCIAL SEXUAL ACTIVITY,State Bail Bond,Varies by Classification,250000
+Idaho Code § 18-5608,Felony,PLACE OF COMMERCIAL SEXUAL ACTIVITY,State Bail Bond,Varies by Classification,250000
+Idaho Code § 18-5609,Felony,INDUCING A CHILD INTO COMMERCIAL SEXUAL ACTIVITY — PENALTIES,State Bail Bond,Varies by Classification,250000
+Idaho Code § 18-5610,Felony,UTILIZING A CHILD FOR COMMERCIAL SEXUAL ACTIVITY — PENALTIES,State Bail Bond,Varies by Classification,250000
+Idaho Code § 18-6503,Felony,PUNISHMENT FOR ROBBERY,State Bail Bond,Varies by Classification,100000
+Idaho Code § 18-1401A,Felony/Misdemeanor,COMMERCIAL BURGLARY DEFINED,State Bail Bond,Varies by Classification,25000
+Idaho Code § 18-1403,Felony,PUNISHMENT FOR BURGLARY,State Bail Bond,Varies by Classification,100000
+Idaho Code § 18-2411,Felony/Misdemeanor,UNLAWFUL USE OF THEFT DETECTION SHIELDING DEVICES,State Bail Bond,Varies by Classification,25000
+Idaho Code § 18-6713,Infraction,THEFT OF TELECOMMUNICATION SERVICES,Personal Recognizance,Varies by Classification,0
+Idaho Code § 18-6008,Felony,RECEIVING STOLEN CAR PARTS,State Bail Bond,Varies by Classification,100000
+Idaho Code § 18-802,Felony,ARSON IN FIRST DEGREE — BURNING OF DWELLING OR OTHER STRUCTURES WHERE PERSONS ARE NORMALLY PRESENT — PENALTIES,State Bail Bond,Varies by Classification,100000
+Idaho Code § 18-803,Felony,ARSON IN THE SECOND DEGREE — BURNING OF A STRUCTURE — PENALTIES,State Bail Bond,Varies by Classification,100000
+Idaho Code § 18-804,Felony,ARSON IN THE THIRD DEGREE — BURNING OF REAL OR PERSONAL PROPERTY OR FOREST LAND — PENALTIES,State Bail Bond,Varies by Classification,100000
+Idaho Code § 18-7008,Felony/Misdemeanor,CRIMINAL TRESPASS — DEFINITIONS AND ACTS CONSTITUTING,State Bail Bond,Varies by Classification,25000
+Idaho Code § 18-7006,Misdemeanor,TRESPASS OF PRIVACY,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-3123,Misdemeanor,FORGERY OF A FINANCIAL TRANSACTION CARD,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-3601,Misdemeanor,FORGERY DEFINED,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-3604,Misdemeanor,PUNISHMENT FOR FORGERY,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-6715,Misdemeanor,FORGERY OF TELEGRAPHIC MESSAGES,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-2310,Felony,FORGING OR COUNTERFEITING RETURNS,State Bail Bond,Varies by Classification,100000
+Idaho Code § 18-3603,Misdemeanor,PUBLIC SEALS — FORGING OR COUNTERFEITING,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-3607,Misdemeanor,COUNTERFEITING COIN OR BULLION,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-3608,Misdemeanor,PUNISHMENT FOR COUNTERFEITING,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-3609,Misdemeanor,POSSESSION OF COUNTERFEIT COIN,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-3302K,Misdemeanor,ISSUANCE OF ENHANCED LICENSES TO CARRY CONCEALED WEAPONS,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-3301,Misdemeanor,DEADLY WEAPON — POSSESSION WITH INTENT TO ASSAULT,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-3303,Misdemeanor,EXHIBITION OR USE OF DEADLY WEAPON,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-3302I,Felony/Misdemeanor,THREATENING VIOLENCE UPON SCHOOL GROUNDS — FIREARMS AND OTHER DEADLY OR DANGEROUS WEAPONS,State Bail Bond,Varies by Classification,25000
+Idaho Code § 18-3304,Misdemeanor,AIMING FIREARMS AT OTHERS,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-3306,Misdemeanor,INJURING ANOTHER BY DISCHARGE OF AIMED FIREARMS,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-3310,Misdemeanor,SHIPPING LOADED FIREARMS,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-3312,Misdemeanor,INJURING ANOTHER BY CARELESS HANDLING AND DISCHARGE OF FIREARMS,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-5415,Misdemeanor,"FALSE REPORT OF CHILD ABUSE, ABANDONMENT, OR NEGLECT",Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-2604,Felony/Misdemeanor,INTIMIDATING A WITNESS,State Bail Bond,Varies by Classification,25000
+Idaho Code § 18-2502,Misdemeanor,OFFICERS ASSISTING IN ESCAPE,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-2504,Felony,PRIVATE PERSONS ASSISTING IN ESCAPE,State Bail Bond,Varies by Classification,100000
+Idaho Code § 18-2505,Felony,"ESCAPE BY ONE CHARGED WITH, CONVICTED OF, OR ON PROBATION FOR A FELONY — ESCAPE BY A JUVENILE FROM CUSTODY",State Bail Bond,Varies by Classification,100000
+Idaho Code § 18-2506,Felony/Misdemeanor,ESCAPE BY ONE CHARGED WITH OR CONVICTED OF A MISDEMEANOR — ESCAPE BY A JUVENILE FROM CUSTODY,State Bail Bond,Varies by Classification,25000
+Idaho Code § 18-2508,Misdemeanor,PERSONS COMMITTED TO PUBLIC INSTITUTIONS — ENTICING TO ESCAPE OR HARBORING UNLAWFUL,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-7401,Felony,BAIL JUMPING — DEFAULT IN REQUIRED APPEARANCE,State Bail Bond,Varies by Classification,100000
+Idaho Code § 18-5401,Misdemeanor,PERJURY DEFINED,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-5409,Misdemeanor,PUNISHMENT FOR PERJURY,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-5410,Misdemeanor,SUBORNATION OF PERJURY,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-6405,Misdemeanor,PUNISHMENT FOR UNLAWFUL ASSEMBLY,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-2313,Misdemeanor,RIOTOUS CONDUCT AND INTERFERENCE WITH ELECTION,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-6402,Felony/Misdemeanor,RIOT — FELONY — MISDEMEANOR — PUNISHMENT,State Bail Bond,Varies by Classification,25000
+Idaho Code § 18-6710,Felony/Misdemeanor,"USE OF TELECOMMUNICATION TO ANNOY, TERRIFY, THREATEN, INTIMIDATE, HARASS, OR OFFEND BY LEWD OR PROFANE LANGUAGE, REQUESTS, SUGGESTIONS, OR PROPOSALS — THREATS OF PHYSICAL HARM — DISTURBING THE PEACE BY REPEATED TELECOMMUNICATION — PENALTIES",State Bail Bond,Varies by Classification,25000
+Idaho Code § 18-7027,Misdemeanor,"DESECRATION OF GRAVE, CEMETERY, HEADSTONE OR PLACE OF BURIAL PROHIBITED",Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-3802,Misdemeanor,GAMBLING PROHIBITED,Personal Recognizance,Varies by Classification,5000
+Idaho Code § 18-8006,Felony,"AGGRAVATED DRIVING WHILE UNDER THE INFLUENCE OF ALCOHOL, DRUGS OR ANY OTHER INTOXICATING SUBSTANCES",State Bail Bond,Varies by Classification,250000
+Idaho Code § 18-8007,Infraction,LEAVING SCENE OF ACCIDENT RESULTING IN INJURY OR DEATH,Personal Recognizance,Varies by Classification,0
+Idaho Code § 49-1404,Felony/Misdemeanor,FLEEING OR ATTEMPTING TO ELUDE A PEACE OFFICER — PENALTY,State Bail Bond,Varies by Classification,25000

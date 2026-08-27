@@ -1,50 +1,77 @@
 code,type,title,bondType,jailTime,bondAmount
-12.1-16-01,Felony,Murder,Federal Bail Bond,Life Imprisonment,1000000
-12.1-16-02,Felony,Manslaughter,Federal Bail Bond,Up to 10 Years,500000
-12.1-17-02,Felony,Aggravated Assault,Federal Bail Bond,Up to 5 Years,250000
-12.1-17-01.2,Misdemeanor,Domestic Violence,State Bail Bond,Up to 1 Year,10000
-12.1-17-03,Felony,Reckless Endangerment,Federal Bail Bond,Up to 5 Years,250000
-12.1-18-01,Felony,Kidnapping,Federal Bail Bond,Up to 20 Years,500000
-12.1-20-03,Felony,Sexual Assault,Federal Bail Bond,Up to 20 Years,500000
-12.1-22-01,Felony,Robbery,Federal Bail Bond,Up to 10 Years,250000
-12.1-22-02,Felony,Burglary,Federal Bail Bond,Up to 10 Years,250000
-12.1-23-02,Felony,Theft of Property,Federal Bail Bond,Up to 10 Years,250000
-12.1-23-04,Misdemeanor,Theft of Services,State Bail Bond,Up to 1 Year,10000
-12.1-24-01,Felony,Forgery,Federal Bail Bond,Up to 5 Years,250000
-12.1-25-01,Felony,Riot,Federal Bail Bond,Up to 5 Years,250000
-12.1-29-02,Misdemeanor,Prostitution,State Bail Bond,Up to 1 Year,10000
-12.1-31-01,Misdemeanor,Disorderly Conduct,State Bail Bond,Up to 30 Days,5000
-12.1-31-05,Misdemeanor,Harassment,State Bail Bond,Up to 1 Year,10000
-12.1-32-07,Felony,Failure to Appear After Release,Federal Bail Bond,Up to 5 Years,250000
-12.1-32-09,Felony,Escape,Federal Bail Bond,Up to 5 Years,250000
-12.1-32-10,Misdemeanor,Resisting Arrest,State Bail Bond,Up to 1 Year,10000
-12.1-32-11,Misdemeanor,Obstructing Governmental Function,State Bail Bond,Up to 1 Year,10000
-12.1-32-12,Felony,Perjury,Federal Bail Bond,Up to 5 Years,250000
-12.1-32-13,Felony,Bribery,Federal Bail Bond,Up to 10 Years,500000
-12.1-32-14,Felony,Tampering with Witnesses,Federal Bail Bond,Up to 5 Years,250000
-12.1-32-15,Felony,Retaliation Against a Witness,Federal Bail Bond,Up to 10 Years,500000
-12.1-32-16,Felony,Criminal Conspiracy,Federal Bail Bond,Up to 10 Years,500000
-12.1-32-17,Felony,Criminal Facilitation,Federal Bail Bond,Up to 5 Years,250000
-12.1-32-18,Felony,Money Laundering,Federal Bail Bond,Up to 10 Years,500000
-12.1-32-19,Felony,Identity Theft,Federal Bail Bond,Up to 5 Years,250000
-12.1-32-20,Felony,Computer Fraud,Federal Bail Bond,Up to 5 Years,250000
-12.1-32-21,Felony,Unauthorized Use of Personal Identifying Information,Federal Bail Bond,Up to 5 Years,250000
-12.1-32-22,Felony,Possession of Controlled Substance,Federal Bail Bond,Up to 5 Years,250000
-12.1-32-23,Felony,Manufacture or Delivery of Controlled Substance,Federal Bail Bond,Up to 10 Years,500000
-12.1-32-24,Misdemeanor,Possession of Drug Paraphernalia,State Bail Bond,Up to 1 Year,10000
-12.1-32-25,Misdemeanor,Driving Under the Influence (DUI),State Bail Bond,Up to 1 Year,10000
-12.1-32-26,Misdemeanor,Open Container Violation,State Bail Bond,Up to 30 Days,5000
-12.1-32-27,Misdemeanor,Minor in Possession of Alcohol,State Bail Bond,Up to 30 Days,5000
-12.1-32-28,Misdemeanor,Public Intoxication,State Bail Bond,Up to 30 Days,5000
-12.1-32-29,Misdemeanor,Indecent Exposure,State Bail Bond,Up to 1 Year,10000
-12.1-32-30,Felony,Child Abuse,Federal Bail Bond,Up to 10 Years,500000
-12.1-32-31,Felony,Child Neglect,Federal Bail Bond,Up to 5 Years,250000
-12.1-32-32,Felony,Endangering the Welfare of a Child,Federal Bail Bond,Up to 5 Years,250000
-12.1-32-33,Felony,Possession of Child Pornography,Federal Bail Bond,Up to 10 Years,500000
-12.1-32-34,Felony,Distribution of Child Pornography,Federal Bail Bond,Up to 20 Years,1000000
-12.1-32-35,Felony,Failure to Register as a Sex Offender,Federal Bail Bond,Up to 5 Years,250000
-12.1-32-36,Felony,Arson,Federal Bail Bond,Up to 10 Years,500000
-12.1-32-37,Felony,Terrorizing,Federal Bail Bond,Up to 5 Years,250000
-12.1-32-38,Felony,Criminal Mischief,Federal Bail Bond,Up to 5 Years,250000
-12.1-32-39,Misdemeanor,Trespassing,State Bail Bond,Up to 1 Year,10000
-12.1-32-40,Felony,Stalking,Federal Bail Bond,Up to 5 Years,250000
+N.D. Cent. Code § 12.1-16-01,Felony,Murder,State Bail Bond,Life Imprisonment,1000000
+N.D. Cent. Code § 12.1-16-02,Felony,Manslaughter,State Bail Bond,Up to 10 Years,500000
+N.D. Cent. Code § 12.1-17-02,Felony,Aggravated assault,State Bail Bond,Up to 5 Years,250000
+N.D. Cent. Code § 12.1-17-01.2,Felony/Misdemeanor,Domestic violence,State Bail Bond,Varies by Classification,25000
+N.D. Cent. Code § 12.1-17-03,Felony/Misdemeanor,Reckless endangerment,State Bail Bond,Varies by Classification,25000
+N.D. Cent. Code § 12.1-18-01,Felony,Kidnapping,State Bail Bond,Up to 20 Years,500000
+N.D. Cent. Code § 12.1-22-01,Felony,Robbery,State Bail Bond,Up to 10 Years,250000
+N.D. Cent. Code § 12.1-22-02,Felony,Burglary,State Bail Bond,Up to 10 Years,250000
+N.D. Cent. Code § 12.1-23-02,Misdemeanor,Theft of property,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 12.1-23-04,Misdemeanor,"Theft of property lost, mislaid, or delivered by mistake",Personal Recognizance,Up to 1 Year,10000
+N.D. Cent. Code § 12.1-24-01,Felony/Misdemeanor,Forgery or counterfeiting,State Bail Bond,Varies by Classification,25000
+N.D. Cent. Code § 12.1-25-01,Felony,Inciting riot,State Bail Bond,Up to 5 Years,250000
+N.D. Cent. Code § 12.1-29-02,Felony,Facilitating prostitution,State Bail Bond,Varies by Classification,250000
+N.D. Cent. Code § 12.1-31-01,Misdemeanor,Disorderly conduct,Personal Recognizance,Up to 30 Days,5000
+N.D. Cent. Code § 12.1-17.1-02,Felony,Murder of an unborn child,State Bail Bond,Varies by Classification,500000
+N.D. Cent. Code § 12.1-17.1-03,Felony,Manslaughter of an unborn child,State Bail Bond,Varies by Classification,250000
+N.D. Cent. Code § 12.1-16-03,Felony,Negligent homicide,State Bail Bond,Varies by Classification,250000
+N.D. Cent. Code § 12.1-17.1-04,Felony,Negligent homicide of an unborn child,State Bail Bond,Varies by Classification,250000
+N.D. Cent. Code § 12.1-17.1-05,Felony,Aggravated assault of an unborn child,State Bail Bond,Varies by Classification,250000
+N.D. Cent. Code § 12.1-17-01,Felony/Misdemeanor,Simple assault,State Bail Bond,Varies by Classification,25000
+N.D. Cent. Code § 12.1-17-01.1,Felony/Misdemeanor,Assault,State Bail Bond,Varies by Classification,25000
+N.D. Cent. Code § 12.1-17.1-06,Misdemeanor,Assault of an unborn child,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 12.1-18-03,Misdemeanor,Unlawful imprisonment,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 12.1-17-07.1,Felony/Misdemeanor,Stalking,State Bail Bond,Varies by Classification,25000
+N.D. Cent. Code § 12.1-09-04,Misdemeanor,Harassment of and communication with jurors,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 12.1-17-07,Misdemeanor,Harassment,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 12.1-20-07,Felony/Misdemeanor,Sexual assault,State Bail Bond,Varies by Classification,500000
+N.D. Cent. Code § 12.1-20-03.1,Felony,Continuous sexual abuse of a child,State Bail Bond,Varies by Classification,250000
+N.D. Cent. Code § 12.1-20-06,Felony,Sexual abuse of wards,State Bail Bond,Varies by Classification,250000
+N.D. Cent. Code § 12.1-20-12.1,Felony/Misdemeanor,Indecent exposure,State Bail Bond,Varies by Classification,250000
+N.D. Cent. Code § 12.1-29-01,Felony,Promoting prostitution,State Bail Bond,Varies by Classification,250000
+N.D. Cent. Code § 12.1-29-03,Misdemeanor,Prostitution,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 12.1-41-06,Felony,Patronizing a minor for commercial sexual activity,State Bail Bond,Varies by Classification,250000
+N.D. Cent. Code § 12.1-23-03,Misdemeanor,Theft of services,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 12.1-23-05,Misdemeanor,Grading of theft offenses,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 12.1-23-13,Felony/Misdemeanor,Distribution and use of theft detection shielding devices,State Bail Bond,Varies by Classification,25000
+N.D. Cent. Code § 12.1-23.1-01,Misdemeanor,Theft of cable television services - Penalty,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 12.1-23.1-02,Misdemeanor,Civil penalties for theft of cable television services,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 12.1-21-01,Felony,Arson,State Bail Bond,Varies by Classification,100000
+N.D. Cent. Code § 12.1-21-05,Felony/Misdemeanor,Criminal mischief,State Bail Bond,Varies by Classification,25000
+N.D. Cent. Code § 12.1-22-03,Felony/Misdemeanor,Criminal trespass - Noncriminal offense on posted property,State Bail Bond,Varies by Classification,25000
+N.D. Cent. Code § 12.1-24-02,Felony,Facilitation of counterfeiting,State Bail Bond,Varies by Classification,100000
+N.D. Cent. Code § 12.1-06.1-08,Felony/Misdemeanor,Computer fraud - Computer crime - Classification - Penalty,State Bail Bond,Varies by Classification,25000
+N.D. Cent. Code § 12.1-11-07,Misdemeanor,Fraudulent practice in urine testing,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 12.1-23-08,Felony,Defrauding secured creditors,State Bail Bond,Varies by Classification,100000
+N.D. Cent. Code § 12.1-31-09,Felony/Misdemeanor,Fraudulent use of receipts and universal product code labels prohibited - Penalty,State Bail Bond,Varies by Classification,25000
+N.D. Cent. Code § 19-02.1-15.1,Felony,Requirements for dispensing controlled substances and specified drugs - Penalty,State Bail Bond,Varies by Classification,100000
+N.D. Cent. Code § 19-03.1-22.3,Misdemeanor,Ingesting a controlled substance - Venue for violation - Penalty,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 19-03.1-22.5,Felony,Controlled substance analog use - Venue for violation - Penalty,State Bail Bond,Varies by Classification,100000
+N.D. Cent. Code § 19-03.4-03,Felony/Misdemeanor,Unlawful possession of drug paraphernalia - Penalty,State Bail Bond,Varies by Classification,25000
+N.D. Cent. Code § 19-03.4-05,Felony,Unlawful delivery of drug paraphernalia to a minor - Penalty,State Bail Bond,Varies by Classification,100000
+N.D. Cent. Code § 19-03.4-06,Misdemeanor,Unlawful advertisement of drug paraphernalia - Penalty,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 12.1-09-01,Felony,Tampering with witnesses and informants in proceedings,State Bail Bond,Varies by Classification,100000
+N.D. Cent. Code § 12.1-09-03,Felony/Misdemeanor,Tampering with physical evidence,State Bail Bond,Varies by Classification,25000
+N.D. Cent. Code § 12.1-08-06,Felony/Misdemeanor,Escape,State Bail Bond,Varies by Classification,25000
+N.D. Cent. Code § 12.1-08-07,Misdemeanor,Public servants permitting escape,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 12.1-08-09,Felony,Introducing or possessing contraband useful for escape,State Bail Bond,Varies by Classification,100000
+N.D. Cent. Code § 12.1-08-05,Felony/Misdemeanor,Failure to appear after release - Bail jumping,State Bail Bond,Varies by Classification,25000
+N.D. Cent. Code § 12.1-10-02,Misdemeanor,"Failure to appear as witness, to produce information, or to be sworn",Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 12.1-11-01,Felony,Perjury,State Bail Bond,Varies by Classification,100000
+N.D. Cent. Code § 12.1-11-03,Misdemeanor,False information or report to law enforcement officers or security officials,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 12.1-12-01,Felony,Bribery,State Bail Bond,Varies by Classification,100000
+N.D. Cent. Code § 12.1-12-07,Felony,Sports bribery,State Bail Bond,Varies by Classification,100000
+N.D. Cent. Code § 12.1-12-08,Felony,Commercial bribery,State Bail Bond,Varies by Classification,100000
+N.D. Cent. Code § 12.1-10-04,Misdemeanor,Hindering proceedings by disorderly conduct,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 12.1-31-01.1,Misdemeanor,Disorderly conduct at a funeral - Penalty,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 12.1-08-08,Felony,Inciting or leading riot in detention facilities,State Bail Bond,Varies by Classification,100000
+N.D. Cent. Code § 12.1-25-02,Felony,Arming rioters,State Bail Bond,Varies by Classification,100000
+N.D. Cent. Code § 12.1-25-03,Misdemeanor,Engaging in a riot,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 12.1-25-04,Misdemeanor,Disobedience of public safety orders under riot conditions,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 39-08-01.4,Felony/Misdemeanor,Driving while under the influence of alcohol or any other drugs or substances while being accompanied by a minor - Penalty,State Bail Bond,Varies by Classification,25000
+N.D. Cent. Code § 39-08-03,Misdemeanor,Reckless driving - Aggravated reckless driving - Penalty,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 12.1-17-12,Felony,Assault or homicide while fleeing peace officer,State Bail Bond,Varies by Classification,100000
+N.D. Cent. Code § 39-10-71,Felony/Misdemeanor,Fleeing or attempting to elude a peace officer - Penalty,State Bail Bond,Varies by Classification,25000
+N.D. Cent. Code § 39-24.1-13,Misdemeanor,Fleeing or attempting to elude a peace officer,Personal Recognizance,Varies by Classification,5000
+N.D. Cent. Code § 39-06-42,Misdemeanor,Penalty for driving while license suspended or revoked - Impoundment of vehicle number plates - Authority of cities,Personal Recognizance,Varies by Classification,5000

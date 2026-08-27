@@ -1,49 +1,101 @@
 code,type,title,bondType,jailTime,bondAmount
-(CT)53a-54a,Felony,Murder,Federal Bail Bond,25 to 60 Years,500000
-(CT)53a-54b,Felony,Murder with Special Circumstances,Federal Bail Bond,Life Without Parole,500000
-(CT)53a-55,Felony,Manslaughter in the First Degree,State Bail Bond,1 to 20 Years,250000
-(CT)53a-56,Felony,Manslaughter in the Second Degree,State Bail Bond,Up to 10 Years,150000
-(CT)53a-59,Felony,Assault in the First Degree,State Bail Bond,5 to 20 Years,200000
-(CT)53a-60,Felony,Assault in the Second Degree,State Bail Bond,Up to 5 Years,100000
-(CT)53a-61,Misdemeanor,Assault in the Third Degree,Personal Recognizance,Up to 1 Year,5000
-(CT)53a-62,Misdemeanor,Threatening in the Second Degree,Personal Recognizance,Up to 1 Year,5000
-(CT)53a-63,Felony,Reckless Endangerment in the First Degree,State Bail Bond,Up to 5 Years,100000
-(CT)53a-64,Misdemeanor,Reckless Endangerment in the Second Degree,Personal Recognizance,Up to 6 Months,2500
-(CT)53a-70,Felony,Sexual Assault in the First Degree,Federal Bail Bond,10 to 25 Years,300000
-(CT)53a-71,Felony,Sexual Assault in the Second Degree,State Bail Bond,Up to 10 Years,150000
-(CT)53a-72a,Felony,Sexual Assault in the Third Degree,State Bail Bond,Up to 5 Years,100000
-(CT)53a-73a,Misdemeanor,Sexual Assault in the Fourth Degree,Personal Recognizance,Up to 1 Year,5000
-(CT)53a-80,Felony,Kidnapping in the First Degree,Federal Bail Bond,10 to 25 Years,300000
-(CT)53a-81,Felony,Kidnapping in the Second Degree,State Bail Bond,Up to 10 Years,150000
-(CT)53a-86,Felony,Promoting Prostitution in the First Degree,State Bail Bond,5 to 20 Years,200000
-(CT)53a-87,Felony,Promoting Prostitution in the Second Degree,State Bail Bond,Up to 10 Years,150000
-(CT)53a-88,Misdemeanor,Promoting Prostitution in the Third Degree,Personal Recognizance,Up to 1 Year,5000
-(CT)53a-101,Felony,Burglary in the First Degree,State Bail Bond,5 to 20 Years,200000
-(CT)53a-102,Felony,Burglary in the Second Degree,State Bail Bond,Up to 10 Years,150000
-(CT)53a-103,Felony,Burglary in the Third Degree,State Bail Bond,Up to 5 Years,100000
-(CT)53a-111,Felony,Arson in the First Degree,Federal Bail Bond,10 to 25 Years,300000
-(CT)53a-112,Felony,Arson in the Second Degree,State Bail Bond,Up to 10 Years,150000
-(CT)53a-113,Felony,Arson in the Third Degree,State Bail Bond,Up to 5 Years,100000
-(CT)53a-122,Felony,Larceny in the First Degree,State Bail Bond,5 to 20 Years,200000
-(CT)53a-123,Felony,Larceny in the Second Degree,State Bail Bond,Up to 10 Years,150000
-(CT)53a-124,Felony,Larceny in the Third Degree,State Bail Bond,Up to 5 Years,100000
-(CT)53a-125,Misdemeanor,Larceny in the Fourth Degree,Personal Recognizance,Up to 1 Year,5000
-(CT)53a-125a,Misdemeanor,Larceny in the Fifth Degree,Personal Recognizance,Up to 6 Months,2500
-(CT)53a-125b,Misdemeanor,Larceny in the Sixth Degree,Personal Recognizance,Up to 3 Months,1000
-(CT)53a-129b,Felony,Identity Theft in the First Degree,State Bail Bond,5 to 20 Years,200000
-(CT)53a-129c,Felony,Identity Theft in the Second Degree,State Bail Bond,Up to 10 Years,150000
-(CT)53a-129d,Felony,Identity Theft in the Third Degree,State Bail Bond,Up to 5 Years,100000
-(CT)53a-134,Felony,Robbery in the First Degree,Federal Bail Bond,10 to 25 Years,300000
-(CT)53a-135,Felony,Robbery in the Second Degree,State Bail Bond,Up to 10 Years,150000
-(CT)53a-136,Felony,Robbery in the Third Degree,State Bail Bond,Up to 5 Years,100000
-(CT)53a-167a,Misdemeanor,Interfering with an Officer,Personal Recognizance,Up to 1 Year,5000
-(CT)53a-167c,Felony,Assault of Public Safety Personnel,State Bail Bond,Up to 10 Years,150000
-(CT)53a-181,Misdemeanor,Breach of Peace in the Second Degree,Personal Recognizance,Up to 6 Months,2500
-(CT)53a-182,Misdemeanor,Disorderly Conduct,Personal Recognizance,Up to 3 Months,1000
-(CT)53a-223,Felony,Criminal Violation of a Protective Order,State Bail Bond,Up to 5 Years,100000
-(CT)53a-223a,Felony,Criminal Violation of a Restraining Order,State Bail Bond,Up to 5 Years,100000
-(CT)53a-223b,Felony,Criminal Violation of a Standing Criminal Protective Order,State Bail Bond,Up to 10 Years,150000
-(CT)53a-223c,Felony,Criminal Violation of a Civil Protective Order,State Bail Bond,Up to 5 Years,100000
-(CT)53a-223d,Felony,Criminal Violation of a Foreign Protective Order,State Bail Bond,Up to 5 Years,100000
-(CT)53a-223e,Felony,Criminal Violation of a Foreign Restraining Order,State Bail Bond,Up to 5 Years,100000
-(CT)53a-223f,Felony,Criminal Violation of a Foreign Standing Criminal Protective Order,State Bail Bond,Up to 5 Years,100000
+Conn. Gen. Stat. § 53a-54a,Felony,Murder,State Bail Bond,25 to 60 Years,500000
+Conn. Gen. Stat. § 53a-54b,Felony,Murder with special circumstances,State Bail Bond,Life Without Parole,500000
+Conn. Gen. Stat. § 53a-55,Felony,Manslaughter in the first degree: Class B felony,State Bail Bond,1 to 20 Years,250000
+Conn. Gen. Stat. § 53a-56,Felony,Manslaughter in the second degree: Class C felony,State Bail Bond,Up to 10 Years,150000
+Conn. Gen. Stat. § 53a-59,Felony,Assault in the first degree: Class B felony: Nonsuspendable sentences,State Bail Bond,5 to 20 Years,200000
+Conn. Gen. Stat. § 53a-60,Felony,Assault in the second degree: Class D or C felony,State Bail Bond,Up to 5 Years,100000
+Conn. Gen. Stat. § 53a-61,Misdemeanor,Assault in the third degree: Class A misdemeanor,Personal Recognizance,Up to 1 Year,5000
+Conn. Gen. Stat. § 53a-63,Misdemeanor,Reckless endangerment in the first degree: Class A misdemeanor,Personal Recognizance,Varies by Classification,5000
+Conn. Gen. Stat. § 53a-64,Misdemeanor,Reckless endangerment in the second degree: Class B misdemeanor,Personal Recognizance,Up to 6 Months,2500
+Conn. Gen. Stat. § 53a-70,Felony,Sexual assault in the first degree: Class B or A felony,State Bail Bond,10 to 25 Years,300000
+Conn. Gen. Stat. § 53a-71,Felony,Sexual assault in the second degree: Class C or B felony,State Bail Bond,Up to 10 Years,150000
+Conn. Gen. Stat. § 53a-72a,Felony,Sexual assault in the third degree: Class D or C felony,State Bail Bond,Up to 5 Years,100000
+Conn. Gen. Stat. § 53a-73a,Felony/Misdemeanor,Sexual assault in the fourth degree: Class A misdemeanor or class D felony,State Bail Bond,Varies by Classification,500000
+Conn. Gen. Stat. § 53a-86,Felony,Promoting prostitution in the first degree: Class B felony,State Bail Bond,5 to 20 Years,200000
+Conn. Gen. Stat. § 53a-87,Felony,Promoting prostitution in the second degree: Class C felony,State Bail Bond,Up to 10 Years,150000
+Conn. Gen. Stat. § 53a-88,Felony,Promoting prostitution in the third degree: Class D felony,State Bail Bond,Varies by Classification,250000
+Conn. Gen. Stat. § 53a-101,Felony,Burglary in the first degree: Class B felony,State Bail Bond,5 to 20 Years,200000
+Conn. Gen. Stat. § 53a-102,Felony,Burglary in the second degree: Class C felony,State Bail Bond,Up to 10 Years,150000
+Conn. Gen. Stat. § 53a-103,Felony,Burglary in the third degree: Class D felony,State Bail Bond,Up to 5 Years,100000
+Conn. Gen. Stat. § 53a-111,Felony,Arson in the first degree: Class A felony,State Bail Bond,10 to 25 Years,300000
+Conn. Gen. Stat. § 53a-112,Felony,Arson in the second degree: Class B felony,State Bail Bond,Up to 10 Years,150000
+Conn. Gen. Stat. § 53a-113,Felony,Arson in the third degree: Class C felony,State Bail Bond,Up to 5 Years,100000
+Conn. Gen. Stat. § 53a-122,Felony,Larceny in the first degree: Class B felony,State Bail Bond,5 to 20 Years,200000
+Conn. Gen. Stat. § 53a-123,Felony,Larceny in the second degree: Class C felony,State Bail Bond,Up to 10 Years,150000
+Conn. Gen. Stat. § 53a-124,Felony,Larceny in the third degree: Class D felony,State Bail Bond,Up to 5 Years,100000
+Conn. Gen. Stat. § 53a-125,Misdemeanor,Larceny in the fourth degree: Class A misdemeanor,Personal Recognizance,Up to 1 Year,5000
+Conn. Gen. Stat. § 53a-125a,Misdemeanor,Larceny in the fifth degree: Class B misdemeanor,Personal Recognizance,Up to 6 Months,2500
+Conn. Gen. Stat. § 53a-125b,Misdemeanor,Larceny in the sixth degree: Class C misdemeanor,Personal Recognizance,Up to 3 Months,1000
+Conn. Gen. Stat. § 53a-129b,Felony,Identity theft in the first degree: Class B felony,State Bail Bond,5 to 20 Years,200000
+Conn. Gen. Stat. § 53a-129c,Felony,Identity theft in the second degree: Class C felony,State Bail Bond,Up to 10 Years,150000
+Conn. Gen. Stat. § 53a-129d,Felony,Identity theft in the third degree: Class D felony,State Bail Bond,Up to 5 Years,100000
+Conn. Gen. Stat. § 53a-134,Felony,Robbery in the first degree: Class B felony,State Bail Bond,10 to 25 Years,300000
+Conn. Gen. Stat. § 53a-135,Felony,Robbery in the second degree: Class C felony,State Bail Bond,Up to 10 Years,150000
+Conn. Gen. Stat. § 53a-136,Felony,Robbery in the third degree: Class D felony,State Bail Bond,Up to 5 Years,100000
+Conn. Gen. Stat. § 53a-167c,Felony,"Assault of public safety, emergency medical, public transit or health care personnel: Class C felony",State Bail Bond,Up to 10 Years,150000
+Conn. Gen. Stat. § 53a-182,Misdemeanor,Disorderly conduct: Class C misdemeanor,Personal Recognizance,Up to 3 Months,1000
+Conn. Gen. Stat. § 53a-54c,Felony,Felony murder,State Bail Bond,Varies by Classification,500000
+Conn. Gen. Stat. § 53a-55a,Felony,Manslaughter in the first degree with a firearm: Class B felony: Five years not suspendable,State Bail Bond,Varies by Classification,250000
+Conn. Gen. Stat. § 53a-56a,Felony,Manslaughter in the second degree with a firearm: Class C felony: One year not suspendable,State Bail Bond,Varies by Classification,250000
+Conn. Gen. Stat. § 53a-56b,Felony,Manslaughter in the second degree with a motor vehicle: Class C felony,State Bail Bond,Varies by Classification,250000
+Conn. Gen. Stat. § 53a-58,Misdemeanor,Criminally negligent homicide: Class A misdemeanor,Personal Recognizance,Varies by Classification,5000
+Conn. Gen. Stat. § 53a-167e,Felony,Aggravated assault of a public transit employee: Class C felony,State Bail Bond,Varies by Classification,250000
+Conn. Gen. Stat. § 53-202d,Misdemeanor,Certificate of possession of assault weapon. Certificate of transfer of assault weapon to gun dealer. Circumstances where possession of assault weapon authorized,Personal Recognizance,Varies by Classification,5000
+Conn. Gen. Stat. § 53-202g,Felony/Misdemeanor,Report of loss or theft of assault weapon or other firearm. Penalty,State Bail Bond,Varies by Classification,25000
+Conn. Gen. Stat. § 53a-167d,Felony,Assault of a prosecutor: Class C felony,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-59a,Felony,"Assault of an elderly, blind, disabled or pregnant person or a person with intellectual disability in the first degree: Class B felony: Five years not suspendable",State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-59b,Felony,Assault of an employee of the Department of Correction in the first degree: Class B felony,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-59c,Felony,Assault of a pregnant woman resulting in termination of pregnancy: Class A felony,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-60b,Felony,"Assault of an elderly, blind, disabled or pregnant person or a person with intellectual disability in the second degree: Class D felony: Two years not suspendable",State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-60c,Felony,"Assault of an elderly, blind, disabled or pregnant person or a person with intellectual disability in the second degree with a firearm: Class D felony: Three years not suspendable",State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-60d,Felony,Assault in the second degree with a motor vehicle: Class D felony,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-61a,Misdemeanor,"Assault of an elderly, blind, disabled or pregnant person or a person with intellectual disability in the third degree: Class A misdemeanor: One year not suspendable",Personal Recognizance,Varies by Classification,5000
+Conn. Gen. Stat. § 53a-92,Felony,Kidnapping in the first degree: Class A felony,State Bail Bond,Varies by Classification,500000
+Conn. Gen. Stat. § 53a-92a,Felony,Kidnapping in the first degree with a firearm: Class A felony,State Bail Bond,Varies by Classification,500000
+Conn. Gen. Stat. § 53a-94,Felony,Kidnapping in the second degree: Class B felony: Three years not suspendable,State Bail Bond,Varies by Classification,500000
+Conn. Gen. Stat. § 53a-70a,Felony,Aggravated sexual assault in the first degree: Class B or A felony,State Bail Bond,Varies by Classification,500000
+Conn. Gen. Stat. § 53a-70c,Felony,Aggravated sexual assault of a minor: Class A felony,State Bail Bond,Varies by Classification,500000
+Conn. Gen. Stat. § 53a-72b,Felony,Sexual assault in the third degree with a firearm: Class C or B felony,State Bail Bond,Varies by Classification,500000
+Conn. Gen. Stat. § 53a-73b,Misdemeanor,Sexual assault of an animal: Class A misdemeanor. Additional sentence,Personal Recognizance,Varies by Classification,5000
+Conn. Gen. Stat. § 53a-196c,Felony,Importing child sexual abuse material: Class B felony,State Bail Bond,Varies by Classification,250000
+Conn. Gen. Stat. § 53a-196d,Felony,Possessing child sexual abuse material in the first degree: Class B felony,State Bail Bond,Varies by Classification,250000
+Conn. Gen. Stat. § 53a-100aa,Felony,Home invasion: Class A felony,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-102a,Felony,Burglary in the second degree with a firearm: Class C felony: One year not suspendable,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-103a,Felony,Burglary in the third degree with a firearm: Class D felony: One year not suspendable,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53-142k,Felony,Organized retail theft,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-127c,Felony,"Theft of electric, gas, water, steam, telecommunications, wireless radio communications or community antenna television service for profit or economic gain: Class D felony",State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-128c,Infraction,Payment card theft. Illegal transfer. Fraud. Forgery,Personal Recognizance,Varies by Classification,0
+Conn. Gen. Stat. § 53a-119,Infraction,Larceny defined,Personal Recognizance,Varies by Classification,0
+Conn. Gen. Stat. § 21a-267,Misdemeanor,"(Formerly Sec. 19-472a). Penalty for use, possession or delivery of drug paraphernalia associated with a controlled substance other than cannabis. Immunity",Personal Recognizance,Varies by Classification,5000
+Conn. Gen. Stat. § 21a-279,Misdemeanor,(Formerly Sec. 19-481). Penalty for illegal possession of a controlled substance other than cannabis. Alternative sentences. Immunity,Personal Recognizance,Varies by Classification,5000
+Conn. Gen. Stat. § 21a-408g,Misdemeanor,Fraudulent representation to law enforcement official re palliative use of marijuana or written certification. Penalty,Personal Recognizance,Varies by Classification,5000
+Conn. Gen. Stat. § 21a-278b,Misdemeanor,"Penalty for illegal manufacture, distribution, sale, prescription administration or growing of cannabis or cannabis products",Personal Recognizance,Varies by Classification,5000
+Conn. Gen. Stat. § 21a-420b,Infraction,Enforcement of violations of federal law related to cannabis,Personal Recognizance,Varies by Classification,0
+Conn. Gen. Stat. § 21a-421ccc,Misdemeanor,Possession of cannabis in dwelling unit or private property by person under twenty-one,Personal Recognizance,Varies by Classification,5000
+Conn. Gen. Stat. § 53a-213a,Misdemeanor,"Smoking, otherwise inhaling or ingesting cannabis while operating a motor vehicle: Class C misdemeanor",Personal Recognizance,Varies by Classification,5000
+Conn. Gen. Stat. § 53a-213b,Misdemeanor,"Smoking, otherwise inhaling or ingesting cannabis as a passenger in a motor vehicle: Class D misdemeanor",Personal Recognizance,Varies by Classification,5000
+Conn. Gen. Stat. § 21a-257,Misdemeanor,(Formerly Sec. 19-464). Person receiving narcotic drug to keep it in original container. Exceptions. Class D misdemeanor,Personal Recognizance,Varies by Classification,5000
+Conn. Gen. Stat. § 53a-217,Felony,"Criminal possession of a firearm, ammunition or an electronic defense weapon: Class C felony",State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53-206,Infraction,Carrying of dangerous weapons prohibited,Personal Recognizance,Varies by Classification,0
+Conn. Gen. Stat. § 53-202aa,Felony,Firearms trafficking: Class C or B felony,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53-205,Misdemeanor,Loaded firearms prohibited in vehicles and snowmobiles. Exceptions,Personal Recognizance,Varies by Classification,5000
+Conn. Gen. Stat. § 53-206c,Misdemeanor,"Sale, carrying and brandishing of facsimile firearms prohibited. Class B misdemeanor",Personal Recognizance,Varies by Classification,5000
+Conn. Gen. Stat. § 53-206d,Misdemeanor,Carrying a firearm or hunting while under the influence of intoxicating liquor or drug prohibited,Personal Recognizance,Varies by Classification,5000
+Conn. Gen. Stat. § 53-206i,Felony,Manufacture of firearm from polymer plastic without detectable security exemplar. Prohibited. Penalty,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-212,Felony,Stealing a firearm: Class C felony,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-216,Felony,Criminal use of firearm or electronic defense weapon: Class D felony,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-217a,Felony,Criminally negligent storage of a firearm: Class D felony,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-151,Felony,Tampering with a witness: Class C felony,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-151a,Felony,Intimidating a witness: Class B felony,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-155,Felony,Tampering with or fabricating physical evidence: Class D felony,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-169,Felony,Escape in the first degree: Class C felony,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-170,Felony,Escape in the second degree: Class D felony,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-171,Felony/Misdemeanor,Escape from custody: Class C felony or class A misdemeanor,State Bail Bond,Varies by Classification,25000
+Conn. Gen. Stat. § 53a-171a,Misdemeanor,Aiding escape from hospital or sanatorium: Class A misdemeanor,Personal Recognizance,Varies by Classification,5000
+Conn. Gen. Stat. § 53a-22,Infraction,Use of physical force in making arrest or preventing escape,Personal Recognizance,Varies by Classification,0
+Conn. Gen. Stat. § 53a-172,Felony,Failure to appear in the first degree: Class D felony,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-173,Misdemeanor,Failure to appear in the second degree: Class A misdemeanor,Personal Recognizance,Varies by Classification,5000
+Conn. Gen. Stat. § 53a-156,Felony,Perjury: Class D felony,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-130a,Felony,Impersonation of a police officer: Class D felony,State Bail Bond,Varies by Classification,100000
+Conn. Gen. Stat. § 53a-177,Misdemeanor,Unlawful assembly: Class B misdemeanor,Personal Recognizance,Varies by Classification,5000

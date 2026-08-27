@@ -1,47 +1,101 @@
 code,type,title,bondType,jailTime,bondAmount
-SDCL 22-16-4,Felony,First Degree Murder,No Bail,Life Without Parole or Death,0
-SDCL 22-16-7,Felony,Second Degree Murder,Cash Bail,Up to Life,1000000
-SDCL 22-16-15,Felony,Manslaughter in the First Degree,Cash Bail,Up to Life,750000
-SDCL 22-16-20,Felony,Manslaughter in the Second Degree,Cash Bail,Up to 10 Years,500000
-SDCL 22-18-1.1,Felony,Aggravated Assault,Cash or Surety,Up to 15 Years,250000
-SDCL 22-18-1,Misdemeanor,Simple Assault,Recognizance,Up to 1 Year,2000
-SDCL 22-19-1,Felony,First Degree Kidnapping,Cash Bail,Up to Life,500000
-SDCL 22-19-5,Felony,Second Degree Kidnapping,Cash Bail,Up to 15 Years,250000
-SDCL 22-22-1,Felony,Rape in the First Degree,Cash Bail,Up to Life,750000
-SDCL 22-22-7,Felony,Sexual Contact with a Child Under 16,Cash Bail,Up to 15 Years,250000
-SDCL 22-22-24.3,Misdemeanor,Sexual Contact Without Consent,Recognizance,Up to 1 Year,2000
-SDCL 22-30-1,Felony,"Theft Over $1,000",Cash Bail,Up to 10 Years,200000
-SDCL 22-30-1,Misdemeanor,"Theft Under $1,000",Recognizance,Up to 1 Year,2000
-SDCL 22-32-1,Felony,First Degree Burglary,Cash Bail,Up to 25 Years,500000
-SDCL 22-32-3,Felony,Second Degree Burglary,Cash Bail,Up to 15 Years,250000
-SDCL 22-33-1,Felony,First Degree Arson,Cash Bail,Up to 25 Years,500000
-SDCL 22-33-3,Felony,Second Degree Arson,Cash Bail,Up to 10 Years,200000
-SDCL 22-33-9,Misdemeanor,Reckless Burning,Recognizance,Up to 1 Year,2000
-SDCL 22-11-4,Felony,Resisting Arrest with Violence,Cash Bail,Up to 2 Years,4000
-SDCL 22-11-6,Misdemeanor,Resisting Arrest Without Violence,Recognizance,Up to 1 Year,2000
-SDCL 22-18-35,Misdemeanor,Disorderly Conduct,Recognizance,Up to 30 Days,500
-SDCL 22-18-31,Misdemeanor,Harassment,Recognizance,Up to 1 Year,2000
-SDCL 22-19A-1,Misdemeanor,Stalking,Recognizance,Up to 1 Year,2000
-SDCL 22-42-5,Felony,Possession of Controlled Substance,Cash Bail,Up to 10 Years,200000
-SDCL 22-42-7,Misdemeanor,Possession of Marijuana (2 oz or less),Recognizance,Up to 1 Year,2000
-SDCL 22-42-3,Felony,Distribution of Controlled Substance,Cash Bail,Up to 15 Years,250000
-SDCL 22-42A-3,Misdemeanor,Possession of Drug Paraphernalia,Recognizance,Up to 30 Days,500
-SDCL 22-14-12,Felony,Possession of Firearm by Felon,Cash Bail,Up to 5 Years,100000
-SDCL 22-14-9,Misdemeanor,Carrying Concealed Weapon Without Permit,Recognizance,Up to 1 Year,2000
-SDCL 22-14-15,Felony,Possession of Firearm with Altered Serial Number,Cash Bail,Up to 5 Years,100000
-SDCL 32-23-1,Misdemeanor,Driving Under Influence (First Offense),Recognizance,Up to 1 Year,2000
-SDCL 32-23-4,Felony,Driving Under Influence (Third Offense),Cash Bail,Up to 2 Years,4000
-SDCL 32-33-9,Felony,Hit and Run Resulting in Injury,Cash Bail,Up to 2 Years,4000
-SDCL 32-33-10,Misdemeanor,Hit and Run Resulting in Property Damage,Recognizance,Up to 1 Year,2000
-SDCL 32-12-65,Misdemeanor,Driving While Suspended License,Recognizance,Up to 30 Days,500
-SDCL 32-12-39,Misdemeanor,Driving Without Valid License,Recognizance,Up to 30 Days,500
-SDCL 32-25-9.1,Misdemeanor,Reckless Driving,Recognizance,Up to 1 Year,2000
-SDCL 22-30A-17,Felony,Robbery in the First Degree,Cash Bail,Up to 25 Years,500000
-SDCL 22-30A-17.1,Felony,Robbery in the Second Degree,Cash Bail,Up to 15 Years,250000
-SDCL 22-30A-8,Felony,Embezzlement,Cash Bail,Up to 10 Years,200000
-SDCL 22-39-36,Felony,Forgery,Cash Bail,Up to 10 Years,200000
-SDCL 22-39-28,Misdemeanor,Issuing Bad Checks,Recognizance,Up to 1 Year,2000
-SDCL 22-19-12,Felony,False Imprisonment,Cash Bail,Up to 10 Years,200000
-SDCL 22-11A-2,Felony,Escape from Custody,Cash Bail,Up to 5 Years,100000
-SDCL 22-11-12,Misdemeanor,Obstructing Justice,Recognizance,Up to 1 Year,2000
-SDCL 22-14A-24,Felony,Possession of Explosive Device,Cash Bail,Up to 10 Years,200000
+S.D. Codified Laws § 22-16-4,Felony,Homicide as murder in the first degree,State Bail Bond,Life Without Parole or Death,0
+S.D. Codified Laws § 22-16-7,Felony,Homicide as murder in the second degree,State Bail Bond,Up to Life,1000000
+S.D. Codified Laws § 22-16-15,Felony,Homicide as manslaughter in first degree--Felony,State Bail Bond,Up to Life,750000
+S.D. Codified Laws § 22-16-20,Felony,Manslaughter in the second degree,State Bail Bond,Up to 10 Years,500000
+S.D. Codified Laws § 22-18-1.1,Felony,Aggravated assault--Penalty,State Bail Bond,Up to 15 Years,250000
+S.D. Codified Laws § 22-18-1,Felony/Misdemeanor,Simple assault--Violation as misdemeanor--Third or subsequent offense a felony--Violation in other states,State Bail Bond,Varies by Classification,25000
+S.D. Codified Laws § 22-19-1,Felony,Kidnapping--Aggravated kidnapping in the first degree--Class of felony,State Bail Bond,Up to Life,500000
+S.D. Codified Laws § 22-32-1,Felony,First degree burglary--Felony,State Bail Bond,Up to 25 Years,500000
+S.D. Codified Laws § 22-32-3,Felony,Second degree burglary--Felony,State Bail Bond,Up to 15 Years,250000
+S.D. Codified Laws § 22-11-4,Misdemeanor,Resisting arrest--Misdemeanor,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-18-35,Misdemeanor,Disorderly conduct--Misdemeanor,Personal Recognizance,Up to 30 Days,500
+S.D. Codified Laws § 22-19A-1,Felony/Misdemeanor,Stalking--Violation as misdemeanor--Second or subsequent offense a felony,State Bail Bond,Varies by Classification,25000
+S.D. Codified Laws § 22-42-5,Felony,Unauthorized possession of controlled drug or substance as felony,State Bail Bond,Up to 10 Years,200000
+S.D. Codified Laws § 22-42-7,Felony/Misdemeanor,Distribution or possession with intent to distribute specified amounts of marijuana,State Bail Bond,Varies by Classification,25000
+S.D. Codified Laws § 22-42-3,Felony,"Unauthorized manufacture, distribution, counterfeiting or possession of Schedule III substances as felony--Mandatory sentences",State Bail Bond,Up to 15 Years,250000
+S.D. Codified Laws § 22-42A-3,Misdemeanor,Use or possession of drug paraphernalia as misdemeanor,Personal Recognizance,Up to 30 Days,500
+S.D. Codified Laws § 22-14-15,Felony,Possession of firearm by one with prior violent crime conviction or certain drug-related conviction--Felony--Fifteen-year period,State Bail Bond,Up to 5 Years,100000
+S.D. Codified Laws § 32-23-1,Misdemeanor,"Driving or control of vehicle prohibited with alcohol in blood or while under influence of alcohol, drug, or intoxicant",Personal Recognizance,Up to 1 Year,2000
+S.D. Codified Laws § 32-23-4,Felony,Punishment for third offense--Revocation of driving privilege--Jail sentence for driving while privilege revoked--Limited driving privilege,State Bail Bond,Up to 2 Years,4000
+S.D. Codified Laws § 32-12-65,Misdemeanor,"Driving while license is revoked, suspended, or canceled--Misdemeanors",Personal Recognizance,Up to 30 Days,500
+S.D. Codified Laws § 22-39-36,Felony,Forgery--Felony,State Bail Bond,Up to 10 Years,200000
+S.D. Codified Laws § 22-11A-2,Felony,First degree escape--Felony,State Bail Bond,Up to 5 Years,100000
+S.D. Codified Laws § 22-16-12,Felony,Classification of murder,State Bail Bond,Varies by Classification,500000
+S.D. Codified Laws § 22-4-3,Felony,Attempted first degree murder of a law enforcement officer,State Bail Bond,Varies by Classification,500000
+S.D. Codified Laws § 22-16-41,Felony,Vehicular homicide,State Bail Bond,Varies by Classification,250000
+S.D. Codified Laws § 22-16-1.1,Felony,Fetal homicide--Felony--Application,State Bail Bond,Varies by Classification,250000
+S.D. Codified Laws § 22-16-43,Felony,Watercraft homicide--Penalty,State Bail Bond,Varies by Classification,250000
+S.D. Codified Laws § 22-18-1.05,Felony,"Simple or aggravated assault against law enforcement officer, firefighter, ambulance personnel, Department of Corrections employee or contractor, health care personnel, or other public officer",State Bail Bond,Varies by Classification,250000
+S.D. Codified Laws § 22-18-1.5,Felony,Assaults with intent to cause serious permanent disfigurement--Felony,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-18-26.1,Misdemeanor,Intentionally causing contact with bodily fluids or human waste--Assault upon any other person--Misdemeanor,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-18-29,Felony,Assault by adult prisoner in county or municipal jail--Intentionally causing contact with bodily fluids or human waste--Felony,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-18-29.1,Felony,Assault by juvenile confined in detention facility or juvenile corrections facility--Intentionally causing contact with bodily fluids or human waste--Felony,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-18-1.4,Felony,Aggravated battery of an infant--Felony,State Bail Bond,Varies by Classification,250000
+S.D. Codified Laws § 22-18-1.2,Misdemeanor,Criminal battery of an unborn child--Misdemeanor,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-18-1.3,Felony,Aggravated criminal battery of an unborn child--Felony,State Bail Bond,Varies by Classification,250000
+S.D. Codified Laws § 22-18-36,Felony,Vehicular battery,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-18-42,Felony,Watercraft battery--Penalty,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-19-17,Misdemeanor,False imprisonment--Misdemeanor,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-49-2,Felony,First degree human trafficking--Penalty--Mandatory sentence--Subsequent offenses--Consent not a defense--Attempt against minor,State Bail Bond,Varies by Classification,500000
+S.D. Codified Laws § 22-49-3,Felony,Second degree human trafficking--Penalty--Mandatory sentence--Subsequent offenses,State Bail Bond,Varies by Classification,500000
+S.D. Codified Laws § 22-49-5,Felony,Torture of a human trafficking victim--Felony,State Bail Bond,Varies by Classification,500000
+S.D. Codified Laws § 22-19A-3,Felony,Stalking--Subsequent convictions--Violation as felony,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-22-1,Felony,Rape--Degrees--Penalty--Statute of limitations,State Bail Bond,Varies by Classification,500000
+S.D. Codified Laws § 22-22-7.7,Felony,Subsequent conviction of rape of or sexual contact with a child under sixteen as felony,State Bail Bond,Varies by Classification,500000
+S.D. Codified Laws § 22-24-1.2,Felony/Misdemeanor,Indecent exposure--Misdemeanor or felony,State Bail Bond,Varies by Classification,250000
+S.D. Codified Laws § 22-24-1.3,Felony,Indecent exposure involving a child--Felony,State Bail Bond,Varies by Classification,250000
+S.D. Codified Laws § 22-24-1.4,Misdemeanor,Private indecent exposure--Misdemeanor,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-24-1.1,Misdemeanor,Public indecency--Misdemeanor,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-23-1,Misdemeanor,Prostitution--Misdemeanor,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-24-29.1,Misdemeanor,Publications containing obscene material to be wrapped and sealed while on display--Misdemeanor,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-24A-1,Felony,Sale of child pornography--Felony,State Bail Bond,Varies by Classification,250000
+S.D. Codified Laws § 22-24A-16,Misdemeanor,Internet service providers to report suspected violations of child pornography laws--Permitting subscriber to use service for child pornography prohibited--Misdemeanor,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-30-7,Felony,Felony classes of robbery,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-32-17,Felony,Possession of weapon or tools with intent to commit burglary--Felony,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-32-8,Felony,Third degree burglary--Felony,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-30A-17,Felony,Grand theft--Penalty,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-30A-17.1,Felony,Aggravated grand theft--Felony,State Bail Bond,Varies by Classification,250000
+S.D. Codified Laws § 22-30A-17.2,Misdemeanor,Petty theft in the first degree--Misdemeanor,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-30A-17.3,Misdemeanor,Petty theft in the second degree--Misdemeanor,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-30A-1,Infraction,Theft--Violation,Personal Recognizance,Varies by Classification,0
+S.D. Codified Laws § 22-30A-2,Misdemeanor,Transfer of another's property as theft,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-30A-24,Misdemeanor,Theft by insufficient funds check--Degrees according to amount--Aggregation of checks,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-30A-25,Misdemeanor,Theft by no account check--Degrees according to amount--Aggregation of checks,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-30A-3,Misdemeanor,Theft by deception,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-30A-4,Misdemeanor,Theft by threat,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-30A-46,Infraction,Public official's use of public funds for official's financial benefit as theft,Personal Recognizance,Varies by Classification,0
+S.D. Codified Laws § 22-30A-6,Misdemeanor,Theft of lost or mislaid property,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-46-3,Misdemeanor,Theft by exploitation--Penalty,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-30A-7,Misdemeanor,Receiving stolen property,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-30A-10,Misdemeanor,Embezzlement of property received in trust,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-33-9.1,Felony,First degree arson--Felony,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-35-5,Misdemeanor,Criminal trespass--Violation as misdemeanor,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-42-16,Felony,Delivery or manufacture of noncontrolled substance represented to be controlled substance as felony,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-42-9,Felony,"Manufacture, distribution, or possession of equipment for making counterfeit controlled substance as felony",State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-14-6,Felony,Possession of controlled weapon--Penalty--Exceptions,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-42-8,Felony,"Obtaining possession of controlled substance by theft, misrepresentation, forgery, or fraud",State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 13-53-42,Infraction,Loss of eligibility for intercollegiate extracurricular competition upon controlled substance violation,Personal Recognizance,Varies by Classification,0
+S.D. Codified Laws § 13-55-29,Infraction,Loss of eligibility for state funded scholarships upon controlled substance violation,Personal Recognizance,Varies by Classification,0
+S.D. Codified Laws § 22-42-10,Felony,Keeping place for use or sale of controlled substances as felony,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-42-11,Misdemeanor,Inhabiting room where controlled substances illegally stored or used as misdemeanor,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-42-17,Misdemeanor,Controlled substances obtained concurrently from different medical practitioners--Misdemeanor,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-14-15.1,Felony,Possession of firearm by one with prior drug conviction--Felony--Exception,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-14-15.2,Misdemeanor,Possession of firearm by one convicted of misdemeanor crime involving domestic violence--Misdemeanor--Civil rights restored--Repeal of section--Order restoring rights,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-14-5,Felony,Possession of firearm with altered serial number--Felony--Exception,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-14-12,Felony,Commission of felony while armed with firearms--Felony--Minimum sentences--Consecutive sentencing--Execution of sentence,State Bail Bond,Varies by Classification,250000
+S.D. Codified Laws § 22-14-16,Felony,Providing firearm to person with known prior violent crime conviction--Felony,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-14-20,Felony,Discharge of firearm at occupied structure or motor vehicle--Felony,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-14-21,Felony,Discharge of firearm from moving motor vehicle within municipality--Felony,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-14A-11,Felony,Intentional use of device or explosive to cause serious bodily injury--Felony,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-14A-18,Felony,Use of explosive or device to destroy another's property--Felony,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-11-2,Misdemeanor,Obstructing officer in charge of personal property,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-11-3,Misdemeanor,Obstructing certain public officers or employees--Misdemeanor,Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-11-6,Misdemeanor,"Obstructing law enforcement officer, firefighter, or emergency management personnel--Misdemeanor",Personal Recognizance,Varies by Classification,5000
+S.D. Codified Laws § 22-11-19,Felony,Tampering with a witness--Felony,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-11A-2.1,Felony,Second degree escape--Felony,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-11A-5,Felony,Concealment of escaped prisoner--Felony,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-29-1,Infraction,Perjury--Violation,Personal Recognizance,Varies by Classification,0
+S.D. Codified Laws § 22-29-5,Felony,Felony classes of perjury,State Bail Bond,Varies by Classification,100000
+S.D. Codified Laws § 22-29-6,Infraction,Subornation of perjury--Violation--Punishment,Personal Recognizance,Varies by Classification,0
+S.D. Codified Laws § 22-29-9.1,Misdemeanor,Oath required on certain documents to obtain state benefits--Statement in lieu of oath--Perjury,Personal Recognizance,Varies by Classification,5000

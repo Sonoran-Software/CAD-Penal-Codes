@@ -1,58 +1,98 @@
 code,type,title,bondType,jailTime,bondAmount
-609.185,Felony,Murder in the First Degree,No Bail,Life,0
-609.19,Felony,Murder in the Second Degree,Cash Bond,Up to 40 Years,500000
-609.195,Felony,Murder in the Third Degree,Cash Bond,Up to 25 Years,250000
-609.20,Felony,Manslaughter in the First Degree,Cash Bond,Up to 15 Years,150000
-609.205,Felony,Manslaughter in the Second Degree,Cash Bond,Up to 10 Years,100000
-609.221,Felony,Assault in the First Degree,Cash Bond,Up to 20 Years,200000
-609.222,Felony,Assault in the Second Degree,Cash Bond,Up to 7 Years,70000
-609.223,Felony,Assault in the Third Degree,Cash Bond,Up to 5 Years,50000
-609.224,Misdemeanor,Assault in the Fifth Degree,Cash Bond,Up to 90 Days,10000
-609.2242,Misdemeanor,Domestic Assault,Cash Bond,Up to 90 Days,10000
-609.25,Felony,Kidnapping,Cash Bond,Up to 40 Years,400000
-609.342,Felony,Criminal Sexual Conduct in the First Degree,Cash Bond,Up to 30 Years,300000
-609.343,Felony,Criminal Sexual Conduct in the Second Degree,Cash Bond,Up to 25 Years,250000
-609.344,Felony,Criminal Sexual Conduct in the Third Degree,Cash Bond,Up to 15 Years,150000
-609.345,Felony,Criminal Sexual Conduct in the Fourth Degree,Cash Bond,Up to 10 Years,100000
-609.582,Felony,Burglary in the First Degree,Cash Bond,Up to 20 Years,200000
-609.582,Felony,Burglary in the Second Degree,Cash Bond,Up to 10 Years,100000
-609.582,Felony,Burglary in the Third Degree,Cash Bond,Up to 5 Years,50000
-609.52,Felony,"Theft (Over $35,000)",Cash Bond,Up to 20 Years,200000
-609.52,Felony,"Theft ($5,000 - $35,000)",Cash Bond,Up to 10 Years,100000
-609.52,Misdemeanor,"Theft (Under $500)",Cash Bond,Up to 90 Days,10000
-609.24,Felony,Simple Robbery,Cash Bond,Up to 10 Years,100000
-609.245,Felony,Aggravated Robbery in the First Degree,Cash Bond,Up to 20 Years,200000
-609.245,Felony,Aggravated Robbery in the Second Degree,Cash Bond,Up to 15 Years,150000
-609.595,Felony,Criminal Damage to Property in the First Degree,Cash Bond,Up to 5 Years,50000
-609.595,Misdemeanor,Criminal Damage to Property in the Fourth Degree,Cash Bond,Up to 90 Days,10000
-609.53,Felony,Receiving Stolen Property,Cash Bond,Up to 10 Years,100000
-609.582,Felony,Possession of Burglary Tools,Cash Bond,Up to 3 Years,30000
-609.713,Felony,Terroristic Threats,Cash Bond,Up to 5 Years,50000
-609.749,Felony,Stalking,Cash Bond,Up to 10 Years,100000
-609.2247,Felony,Domestic Assault by Strangulation,Cash Bond,Up to 3 Years,30000
-609.487,Felony,Fleeing a Peace Officer in a Motor Vehicle,Cash Bond,Up to 3 Years,30000
-609.50,Misdemeanor,Obstructing Legal Process,Cash Bond,Up to 1 Year,20000
-609.506,Misdemeanor,False Name to Police,Cash Bond,Up to 90 Days,10000
-609.78,Misdemeanor,False 911 Call,Cash Bond,Up to 1 Year,20000
-609.821,Felony,Financial Transaction Card Fraud,Cash Bond,Up to 10 Years,100000
-609.582,Felony,Arson in the First Degree,Cash Bond,Up to 20 Years,200000
-609.582,Felony,Arson in the Second Degree,Cash Bond,Up to 10 Years,100000
-609.582,Felony,Arson in the Third Degree,Cash Bond,Up to 5 Years,50000
-609.713,Felony,Bomb Threat,Cash Bond,Up to 5 Years,50000
-609.224,Misdemeanor,Disorderly Conduct,Cash Bond,Up to 90 Days,10000
-609.72,Misdemeanor,Public Nuisance,Cash Bond,Up to 90 Days,10000
-609.746,Misdemeanor,Interference with Privacy,Cash Bond,Up to 1 Year,20000
-609.79,Misdemeanor,Obscene or Harassing Phone Calls,Cash Bond,Up to 1 Year,20000
-609.27,Felony,Coercion,Cash Bond,Up to 5 Years,50000
-609.582,Felony,Computer Damage,Cash Bond,Up to 10 Years,100000
-609.582,Felony,Computer Theft,Cash Bond,Up to 10 Years,100000
-609.582,Felony,Identity Theft,Cash Bond,Up to 10 Years,100000
-609.582,Felony,Mail Theft,Cash Bond,Up to 3 Years,30000
-609.582,Felony,Check Forgery,Cash Bond,Up to 5 Years,50000
-609.582,Felony,Counterfeiting Currency,Cash Bond,Up to 20 Years,200000
-609.582,Felony,Insurance Fraud,Cash Bond,Up to 10 Years,100000
-609.582,Felony,Tax Evasion,Cash Bond,Up to 5 Years,50000
-609.582,Felony,Bribery,Cash Bond,Up to 10 Years,100000
-609.582,Felony,Perjury,Cash Bond,Up to 5 Years,50000
-609.582,Felony,Escape from Custody,Cash Bond,Up to 5 Years,50000
-609.582,Felony,Introducing Contraband into Jail,Cash Bond,Up to 5 Years,50000
+Minn. Stat. § 609.185,Infraction,185 MURDER IN THE FIRST DEGREE,Personal Recognizance,Varies by Classification,0
+Minn. Stat. § 609.19,Infraction,19 MURDER IN THE SECOND DEGREE,Personal Recognizance,Up to 40 Years,0
+Minn. Stat. § 609.195,Felony,195 MURDER IN THE THIRD DEGREE,State Bail Bond,Up to 25 Years,250000
+Minn. Stat. § 609.20,Infraction,20 MANSLAUGHTER IN THE FIRST DEGREE,Personal Recognizance,Up to 15 Years,0
+Minn. Stat. § 609.205,Infraction,205 MANSLAUGHTER IN THE SECOND DEGREE,Personal Recognizance,Up to 10 Years,0
+Minn. Stat. § 609.221,Infraction,221 ASSAULT IN THE FIRST DEGREE,Personal Recognizance,Up to 20 Years,0
+Minn. Stat. § 609.222,Misdemeanor,222 ASSAULT IN THE SECOND DEGREE,Personal Recognizance,Up to 7 Years,5000
+Minn. Stat. § 609.223,Felony,223 ASSAULT IN THE THIRD DEGREE,State Bail Bond,Up to 5 Years,50000
+Minn. Stat. § 609.224,Felony/Misdemeanor,224 ASSAULT IN THE FIFTH DEGREE,State Bail Bond,Up to 364 Days,25000
+Minn. Stat. § 609.2242,Felony/Misdemeanor,2242 DOMESTIC ASSAULT,State Bail Bond,Up to 364 Days,25000
+Minn. Stat. § 609.25,Felony,25 KIDNAPPING,State Bail Bond,Up to 40 Years,400000
+Minn. Stat. § 609.582,Felony,582 BURGLARY,State Bail Bond,Up to 20 Years,200000
+Minn. Stat. § 609.52,Felony/Misdemeanor,52 THEFT,State Bail Bond,Up to 20 Years,25000
+Minn. Stat. § 609.24,Felony,24 SIMPLE ROBBERY,State Bail Bond,Up to 10 Years,100000
+Minn. Stat. § 609.245,Felony,245 AGGRAVATED ROBBERY,State Bail Bond,Up to 20 Years,200000
+Minn. Stat. § 609.2247,Felony,2247 DOMESTIC ASSAULT BY STRANGULATION,State Bail Bond,Up to 3 Years,30000
+Minn. Stat. § 609.487,Felony/Misdemeanor,487 FLEEING PEACE OFFICER,State Bail Bond,Up to 3 Years,25000
+Minn. Stat. § 609.821,Infraction,821 FINANCIAL TRANSACTION CARD FRAUD,Personal Recognizance,Up to 20 Years,0
+Minn. Stat. § 609.2661,Felony,2661 MURDER OF UNBORN CHILD IN THE FIRST DEGREE,State Bail Bond,Varies by Classification,500000
+Minn. Stat. § 609.2662,Felony,2662 MURDER OF UNBORN CHILD IN THE SECOND DEGREE,State Bail Bond,Up to 40 Years,500000
+Minn. Stat. § 609.2663,Felony,2663 MURDER OF UNBORN CHILD IN THE THIRD DEGREE,State Bail Bond,Up to 25 Years,500000
+Minn. Stat. § 609.2231,Felony/Misdemeanor,2231 ASSAULT IN THE FOURTH DEGREE,State Bail Bond,Up to 3 Years,25000
+Minn. Stat. § 609.2672,Misdemeanor,2672 ASSAULT OF UNBORN CHILD IN THE THIRD DEGREE,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 609.597,Infraction,597 ASSAULTING OR HARMING POLICE HORSE,Personal Recognizance,Up to 5 Years,0
+Minn. Stat. § 325E.1151,Misdemeanor,1151 LEAD ACID BATTERY PURCHASE AND RETURN,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 609.774,Misdemeanor,774 EMERGENCY COMMUNICATIONS,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 609.265,Misdemeanor,265 ABDUCTION,Personal Recognizance,Up to 364 Days,5000
+Minn. Stat. § 609.255,Misdemeanor,255 FALSE IMPRISONMENT,Personal Recognizance,Up to 3 Years,5000
+Minn. Stat. § 609.748,Felony/Misdemeanor,748 HARASSMENT,State Bail Bond,Up to 5 Years,25000
+Minn. Stat. § 617.247,Felony,247 POSSESSION OF CHILD SEXUAL ABUSE MATERIAL,State Bail Bond,Up to 7 Years,250000
+Minn. Stat. § 617.23,Felony/Misdemeanor,23 INDECENT EXPOSURE,State Bail Bond,Up to 5 Years,250000
+Minn. Stat. § 609.3242,Felony/Misdemeanor,3242 PROSTITUTION CRIMES COMMITTED IN SCHOOL OR PARK ZONES,State Bail Bond,Up to 2 Years,250000
+Minn. Stat. § 609.3243,Misdemeanor,3243 LOITERING WITH INTENT TO PARTICIPATE IN PROSTITUTION,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 617.241,Felony/Misdemeanor,241 OBSCENE MATERIALS AND PERFORMANCES,State Bail Bond,Up to 364 Days,250000
+Minn. Stat. § 256.98,Infraction,98 WRONGFULLY OBTAINING ASSISTANCE,Personal Recognizance,Varies by Classification,0
+Minn. Stat. § 609.522,Felony/Misdemeanor,522 ORGANIZED RETAIL THEFT,State Bail Bond,Up to 15 Years,25000
+Minn. Stat. § 609.527,Infraction,527 IDENTITY THEFT,Personal Recognizance,Up to 5 Years,0
+Minn. Stat. § 609.529,Misdemeanor,529 MAIL THEFT,Personal Recognizance,Up to 3 Years,5000
+Minn. Stat. § 609.593,Felony,593 DAMAGE OR THEFT TO ENERGY TRANSMISSION OR TELECOMMUNICATIONS EQUIPMENT,State Bail Bond,Up to 5 Years,100000
+Minn. Stat. § 609.89,Misdemeanor,89 COMPUTER OR ELECTRONIC DATA THEFT,Personal Recognizance,Up to 10 Years,5000
+Minn. Stat. § 192A.595,Misdemeanor,595 LARCENY AND WRONGFUL APPROPRIATION,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 609.5631,Misdemeanor,5631 ARSON IN THE FOURTH DEGREE,Personal Recognizance,Up to 364 Days,5000
+Minn. Stat. § 609.5632,Misdemeanor,5632 ARSON IN THE FIFTH DEGREE,Personal Recognizance,Up to 90 Days,5000
+Minn. Stat. § 609.5641,Felony/Misdemeanor,5641 WILDFIRE ARSON,State Bail Bond,Up to 5 Years,25000
+Minn. Stat. § 299J.14,Misdemeanor,14 LINE MARKERS,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 243.21,Misdemeanor,21 TRESPASSING UPON INSTITUTION GROUNDS,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 471.985,Misdemeanor,985 COUNTY AND CITY ORDINANCES PROHIBITING TRESPASSING,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 609.6055,Misdemeanor,6055 TRESPASS ON CRITICAL PUBLIC SERVICE FACILITY,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 89.20,Infraction,20 POSTED LAND,Personal Recognizance,Varies by Classification,0
+Minn. Stat. § 92.70,Misdemeanor,70 LAND USE TRESPASS,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 97A.098,Infraction,098 TRESPASS ON FEDERAL LANDS,Personal Recognizance,Varies by Classification,0
+Minn. Stat. § 97A.137,Misdemeanor,"137 HUNTING, FISHING, AND TRESPASSING IN WILDLIFE MANAGEMENT AREAS",Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 152.021,Misdemeanor,021 CONTROLLED SUBSTANCE CRIME IN THE FIRST DEGREE,Personal Recognizance,Up to 30 Years,5000
+Minn. Stat. § 152.022,Misdemeanor,022 CONTROLLED SUBSTANCE CRIME IN THE SECOND DEGREE,Personal Recognizance,Up to 25 Years,5000
+Minn. Stat. § 152.023,Misdemeanor,023 CONTROLLED SUBSTANCE CRIME IN THE THIRD DEGREE,Personal Recognizance,Up to 20 Years,5000
+Minn. Stat. § 152.024,Misdemeanor,024 CONTROLLED SUBSTANCE CRIME IN THE FOURTH DEGREE,Personal Recognizance,Up to 15 Years,5000
+Minn. Stat. § 152.0261,Felony,0261 IMPORTING CONTROLLED SUBSTANCES ACROSS STATE BORDERS,State Bail Bond,Up to 35 Years,100000
+Minn. Stat. § 152.097,Infraction,097 SIMULATED CONTROLLED SUBSTANCES,Personal Recognizance,Up to 3 Years,0
+Minn. Stat. § 360.0752,Misdemeanor,"0752 AIRCRAFT OPERATOR UNDER INFLUENCE OF ALCOHOL, CONTROLLED SUBSTANCE, OR INTOXICATING SUBSTANCE",Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 624.7142,Misdemeanor,7142 CARRYING WHILE UNDER INFLUENCE OF ALCOHOL OR CONTROLLED SUBSTANCE,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 97B.065,Misdemeanor,065 HUNTING WHILE UNDER INFLUENCE OF ALCOHOL OR CONTROLLED SUBSTANCE,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 152.093,Misdemeanor,093 MANUFACTURE OR DELIVERY OF DRUG PARAPHERNALIA PROHIBITED,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 97B.041,Infraction,041 POSSESSION OF FIREARMS AND AMMUNITION RESTRICTED IN DEER ZONES,Personal Recognizance,Varies by Classification,0
+Minn. Stat. § 325F.81,Infraction,81 REPLICA FIREARMS,Personal Recognizance,Varies by Classification,0
+Minn. Stat. § 609.666,Misdemeanor,666 NEGLIGENT STORAGE OF FIREARMS,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 624.713,Felony/Misdemeanor,713 CERTAIN PERSONS NOT TO POSSESS FIREARMS,State Bail Bond,Up to 5 Years,25000
+Minn. Stat. § 624.7133,Misdemeanor,7133 PURCHASING FIREARM ON BEHALF OF INELIGIBLE PERSON,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 624.7144,Misdemeanor,7144 ALLOWING AN INELIGIBLE PERSON ACCESS TO FIREARMS,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 624.7162,Misdemeanor,7162 FIREARMS DEALERS,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 97B.045,Misdemeanor,045 TRANSPORTING FIREARMS,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 97B.055,Misdemeanor,055 DISCHARGING FIREARMS AND BOWS AND ARROWS,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 299F.19,Infraction,19 FLAMMABLE LIQUIDS AND EXPLOSIVES,Personal Recognizance,Varies by Classification,0
+Minn. Stat. § 260E.08,Felony/Misdemeanor,08 CRIMINAL PENALTIES FOR FAILURE TO REPORT,State Bail Bond,Up to 2 Years,25000
+Minn. Stat. § 293.12,Misdemeanor,12 FALSE REPORT,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 97A.251,Infraction,251 OBSTRUCTING OFFICERS,Personal Recognizance,Varies by Classification,0
+Minn. Stat. § 609.498,Misdemeanor,498 TAMPERING WITH WITNESS,Personal Recognizance,Up to 5 Years,5000
+Minn. Stat. § 168.35,Misdemeanor,35 INTENT TO ESCAPE TAX,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 609.485,Felony/Misdemeanor,485 ESCAPE FROM CUSTODY,State Bail Bond,Up to 5 Years,25000
+Minn. Stat. § 609.49,Felony/Misdemeanor,"49 RELEASE, FAILURE TO APPEAR",State Bail Bond,Up to 5 Years,25000
+Minn. Stat. § 609.48,Infraction,48 PERJURY,Personal Recognizance,Up to 7 Years,0
+Minn. Stat. § 609.508,Misdemeanor,508 FALSE INFORMATION TO FINANCIAL INSTITUTION,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 609.77,Misdemeanor,77 FALSE INFORMATION TO NEWS MEDIA,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 609.4751,Felony/Misdemeanor,4751 IMPERSONATING A PEACE OFFICER,State Bail Bond,Up to 2 Years,25000
+Minn. Stat. § 97A.305,Misdemeanor,305 IMPERSONATING ENFORCEMENT OFFICER,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 609.705,Misdemeanor,705 UNLAWFUL ASSEMBLY,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 609.715,Misdemeanor,715 PRESENCE AT UNLAWFUL ASSEMBLY,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 609.71,Misdemeanor,71 RIOT,Personal Recognizance,Up to 20 Years,5000
+Minn. Stat. § 609.776,Felony,776 INTERFERENCE WITH EMERGENCY COMMUNICATIONS,State Bail Bond,Up to 3 Years,100000
+Minn. Stat. § 609.755,Misdemeanor,755 GAMBLING,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 609.76,Felony/Misdemeanor,76 GAMBLING,State Bail Bond,Up to 364 Days,25000
+Minn. Stat. § 609.763,Felony/Misdemeanor,763 LAWFUL GAMBLING FRAUD,State Bail Bond,Up to 3 Years,25000
+Minn. Stat. § 169A.24,Felony,24 FIRST-DEGREE DRIVING WHILE IMPAIRED,State Bail Bond,Up to 7 Years,100000
+Minn. Stat. § 169A.25,Misdemeanor,25 SECOND-DEGREE DRIVING WHILE IMPAIRED,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 169A.26,Misdemeanor,26 THIRD-DEGREE DRIVING WHILE IMPAIRED,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 169A.27,Misdemeanor,27 FOURTH-DEGREE DRIVING WHILE IMPAIRED,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 169.13,Misdemeanor,13 RECKLESS OR CARELESS DRIVING,Personal Recognizance,Varies by Classification,5000
+Minn. Stat. § 169.685,Misdemeanor,685 SEAT BELT,Personal Recognizance,Varies by Classification,5000

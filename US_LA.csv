@@ -1,54 +1,55 @@
 code,type,title,bondType,jailTime,bondAmount
-RS 14:30,Felony,First Degree Murder,No Bail,Life,0
-RS 14:30.1,Felony,Second Degree Murder,No Bail,Life,0
-RS 14:31,Felony,Manslaughter,Cash Bond,Up to 40 Years,500000
-RS 14:32,Felony,Necessary Homicide,Cash Bond,Up to 5 Years,250000
-RS 14:34,Felony,Aggravated Battery,Cash Bond,Up to 10 Years,250000
-RS 14:34.1,Felony,Second Degree Battery,Cash Bond,Up to 8 Years,200000
-RS 14:35,Misdemeanor,Simple Battery,Recognizance,Up to 6 Months,1000
-RS 14:37,Felony,Aggravated Assault,Cash Bond,Up to 5 Years,100000
-RS 14:37.1,Felony,Assault by Drive-By Shooting,Cash Bond,Up to 10 Years,250000
-RS 14:40.2,Felony,Stalking,Cash Bond,Up to 5 Years,100000
-RS 14:42,Felony,First Degree Rape,No Bail,Life,0
-RS 14:42.1,Felony,Second Degree Rape,Cash Bond,Up to 40 Years,500000
-RS 14:43,Felony,Third Degree Rape,Cash Bond,Up to 25 Years,250000
-RS 14:43.1,Felony,Sexual Battery,Cash Bond,Up to 10 Years,250000
-RS 14:44,Felony,Aggravated Kidnapping,No Bail,Life,0
-RS 14:44.1,Felony,Second Degree Kidnapping,Cash Bond,Up to 40 Years,500000
-RS 14:45,Felony,Simple Kidnapping,Cash Bond,Up to 5 Years,100000
-RS 14:46,Misdemeanor,False Imprisonment,Recognizance,Up to 6 Months,1000
-RS 14:46.2,Felony,Human Trafficking,Cash Bond,Up to 50 Years,750000
-RS 14:51,Felony,Aggravated Arson,Cash Bond,Up to 20 Years,500000
-RS 14:52,Felony,Simple Arson,Cash Bond,Up to 15 Years,250000
-RS 14:55,Felony,Aggravated Criminal Damage to Property,Cash Bond,Up to 15 Years,250000
-RS 14:56,Misdemeanor,Simple Criminal Damage to Property,Recognizance,Up to 6 Months,1000
-RS 14:60,Felony,Aggravated Burglary,Cash Bond,Up to 30 Years,500000
-RS 14:62,Felony,Simple Burglary,Cash Bond,Up to 12 Years,250000
-RS 14:62.2,Felony,Simple Burglary of an Inhabited Dwelling,Cash Bond,Up to 12 Years,250000
-RS 14:63,Misdemeanor,Criminal Trespass,Recognizance,Up to 6 Months,1000
-RS 14:64,Felony,Armed Robbery,No Bail,Up to 99 Years,0
-RS 14:64.1,Felony,First Degree Robbery,Cash Bond,Up to 40 Years,500000
-RS 14:65,Felony,Simple Robbery,Cash Bond,Up to 7 Years,250000
-RS 14:67,Felony,Theft,Cash Bond,Up to 10 Years,250000
-RS 14:67.26,Felony,Theft of a Motor Vehicle,Cash Bond,Up to 10 Years,250000
-RS 14:68,Misdemeanor,Unauthorized Use of a Movable,Recognizance,Up to 6 Months,1000
-RS 14:69,Felony,Illegal Possession of Stolen Things,Cash Bond,Up to 10 Years,250000
-RS 14:70,Misdemeanor,Issuing Worthless Checks,Recognizance,Up to 6 Months,1000
-RS 14:71,Felony,Forgery,Cash Bond,Up to 10 Years,250000
-RS 14:80,Felony,Felony Carnal Knowledge of a Juvenile,Cash Bond,Up to 10 Years,250000
-RS 14:81,Felony,Indecent Behavior with Juveniles,Cash Bond,Up to 7 Years,250000
-RS 14:81.1,Felony,Pornography Involving Juveniles,Cash Bond,Up to 20 Years,500000
-RS 14:81.2,Felony,Molestation of a Juvenile,Cash Bond,Up to 20 Years,500000
-RS 14:89,Felony,Crime Against Nature,Cash Bond,Up to 5 Years,100000
-RS 14:89.1,Felony,Aggravated Crime Against Nature,Cash Bond,Up to 15 Years,250000
-RS 14:93,Misdemeanor,Contributing to the Delinquency of Juveniles,Recognizance,Up to 6 Months,1000
-RS 14:95,Felony,Illegal Carrying of Weapons,Cash Bond,Up to 10 Years,250000
-RS 14:95.1,Felony,Possession of Firearm by Convicted Felon,No Bail,Up to 20 Years,0
-RS 14:95.2,Felony,Carrying Firearm on School Property,Cash Bond,Up to 5 Years,100000
-RS 14:98,Misdemeanor,Operating While Intoxicated (First Offense),Recognizance,Up to 6 Months,1000
-RS 14:98.1,Felony,Operating While Intoxicated (Second Offense),Cash Bond,Up to 5 Years,100000
-RS 14:108,Misdemeanor,Resisting an Officer,Recognizance,Up to 6 Months,1000
-RS 14:110,Felony,Simple Escape,Cash Bond,Up to 5 Years,100000
-RS 14:112,Misdemeanor,False Personation,Recognizance,Up to 6 Months,1000
-RS 14:122,Felony,Public Intimidation and Retaliation,Cash Bond,Up to 5 Years,100000
-RS 14:123,Felony,Perjury,Cash Bond,Up to 5 Years,100000
+La. Rev. Stat. § 14:30.1,Felony,Second degree murder,State Bail Bond,Life,0
+La. Rev. Stat. § 14:34.1,Misdemeanor,Second degree battery,Personal Recognizance,Up to 8 Years,5000
+La. Rev. Stat. § 14:37.1,Misdemeanor,Assault by drive-by shooting,Personal Recognizance,3-10 Years,5000
+La. Rev. Stat. § 14:40.2,Infraction,Stalking,Personal Recognizance,1-5 Year,0
+La. Rev. Stat. § 14:42.1,Infraction,Second degree rape,Personal Recognizance,Varies by Classification,0
+La. Rev. Stat. § 14:43.1,Misdemeanor,Sexual battery,Personal Recognizance,Up to 10 Years,5000
+La. Rev. Stat. § 14:44.1,Infraction,Second degree kidnapping,Personal Recognizance,Varies by Classification,0
+La. Rev. Stat. § 14:46.2,Infraction,Human trafficking,Personal Recognizance,15-50 Years,0
+La. Rev. Stat. § 14:62.2,Felony,Simple burglary of an inhabited dwelling,State Bail Bond,Up to 12 Years,250000
+La. Rev. Stat. § 14:64.1,Felony,First degree robbery,State Bail Bond,Up to 40 Years,500000
+La. Rev. Stat. § 14:67.26,Misdemeanor,Theft of a motor vehicle,Personal Recognizance,Up to 20 Years,5000
+La. Rev. Stat. § 14:89.1,Infraction,Aggravated crime against nature,Personal Recognizance,5-20 Years,0
+La. Rev. Stat. § 14:95.1,Felony,Possession of firearm or carrying concealed weapon by a person convicted of certain felonies,State Bail Bond,Up to 20 Years,0
+La. Rev. Stat. § 14:95.2,Infraction,"Carrying a firearm or dangerous weapon by a student or nonstudent on school property, at school-sponsored functions, or in a firearm-free zone",Personal Recognizance,1-5 Year,0
+La. Rev. Stat. § 14:110,Misdemeanor,Simple escape,Personal Recognizance,2-5 Years,5000
+La. Rev. Stat. § 14:112,Misdemeanor,False personation,Personal Recognizance,Up to 6 Months,1000
+La. Rev. Stat. § 14:122,Misdemeanor,Public intimidation and retaliation,Personal Recognizance,Up to 5 Years,5000
+La. Rev. Stat. § 14:123,Misdemeanor,Perjury,Personal Recognizance,5-40 Years,5000
+La. Rev. Stat. § 14:30,Felony,First degree murder,State Bail Bond,Varies by Classification,500000
+La. Rev. Stat. § 14:20,Infraction,Justifiable homicide,Personal Recognizance,Varies by Classification,0
+La. Rev. Stat. § 14:36,Misdemeanor,Assault defined,Personal Recognizance,Varies by Classification,5000
+La. Rev. Stat. § 14:38,Misdemeanor,Simple assault,Personal Recognizance,Up to 90 Days,5000
+La. Rev. Stat. § 14:34.2,Infraction,Battery of a police officer,Personal Recognizance,1-3 Year,0
+La. Rev. Stat. § 14:34.8,Misdemeanor,"Battery of emergency room personnel, emergency services personnel, or a healthcare professional",Personal Recognizance,1-3 Year,5000
+La. Rev. Stat. § 14:35,Misdemeanor,Simple battery,Personal Recognizance,Up to 6 Months,5000
+La. Rev. Stat. § 14:44,Felony,Aggravated kidnapping,State Bail Bond,Varies by Classification,500000
+La. Rev. Stat. § 14:44.2,Felony,Aggravated kidnapping of a child,State Bail Bond,Varies by Classification,500000
+La. Rev. Stat. § 14:46.1,Misdemeanor,False imprisonment,Personal Recognizance,Up to 10 Years,5000
+La. Rev. Stat. § 14:43.2,Misdemeanor,Second degree sexual battery,Personal Recognizance,Up to 15 Years,5000
+La. Rev. Stat. § 14:43.3,Misdemeanor,Oral sexual battery,Personal Recognizance,Up to 10 Years,5000
+La. Rev. Stat. § 14:93.5,Misdemeanor,Sexual battery of persons with infirmities,Personal Recognizance,Up to 20 Years,5000
+La. Rev. Stat. § 14:42,Infraction,First degree rape,Personal Recognizance,Varies by Classification,0
+La. Rev. Stat. § 14:73.8,Misdemeanor,Unauthorized use of a wireless router system,Personal Recognizance,Varies by Classification,5000
+La. Rev. Stat. § 14:81.1,Infraction,Child sexual abuse materials,Personal Recognizance,10-40 Years,0
+La. Rev. Stat. § 14:89.3,Infraction,Sexual abuse of an animal,Personal Recognizance,Up to 5 Years,0
+La. Rev. Stat. § 14:60,Felony,Aggravated burglary,State Bail Bond,Varies by Classification,250000
+La. Rev. Stat. § 14:62,Infraction,Simple burglary,Personal Recognizance,Varies by Classification,0
+La. Rev. Stat. § 14:328,Misdemeanor,"Obstruction or interference with members of staff, faculty, or students of educational institutions",Personal Recognizance,Up to 6 Months,5000
+La. Rev. Stat. § 14:73.12,Infraction,Trespass against state computers,Personal Recognizance,Up to 3 Years,0
+La. Rev. Stat. § 14:72,Infraction,Forgery,Personal Recognizance,Up to 10 Years,0
+La. Rev. Stat. § 14:222.2,Misdemeanor,Cellular telephone counterfeiting,Personal Recognizance,2-5 Years,5000
+La. Rev. Stat. § 14:223.7,Misdemeanor,Counterfeiting or possessing counterfeit labels prohibited,Personal Recognizance,Varies by Classification,5000
+La. Rev. Stat. § 14:67.22,Infraction,Fraudulent acquisition of a credit card,Personal Recognizance,Up to 10 Years,0
+La. Rev. Stat. § 14:71.3,Infraction,Mortgage fraud,Personal Recognizance,Up to 10 Years,0
+La. Rev. Stat. § 14:71.3.2,Infraction,Tax lien property fraud,Personal Recognizance,Up to 2 Years,0
+La. Rev. Stat. § 14:71.4,Infraction,Homestead exemption fraud,Personal Recognizance,Up to 6 Months,0
+La. Rev. Stat. § 14:72.4,Misdemeanor,Disposal of property with fraudulent or malicious intent,Personal Recognizance,Up to 6 Months,5000
+La. Rev. Stat. § 14:66,Infraction,Extortion,Personal Recognizance,Varies by Classification,0
+La. Rev. Stat. § 14:91.12,Infraction,"Sale, distribution or making available to minors publications encouraging, advocating, or facilitating the illegal use of controlled dangerous substances",Personal Recognizance,Up to 6 Months,0
+La. Rev. Stat. § 14:95.10,Misdemeanor,Possession of a firearm or carrying of a concealed weapon by a person convicted of domestic abuse battery and certain offenses of battery of a dating partner,Personal Recognizance,1-20 Year,5000
+La. Rev. Stat. § 14:95,Felony,Illegal carrying of weapons,State Bail Bond,1-2 Year,100000
+La. Rev. Stat. § 14:95.6,Misdemeanor,Firearm-free zone,Personal Recognizance,Up to 6 Months,5000
+La. Rev. Stat. § 14:95.9,Infraction,"Wearing or possessing body armor, by a student or nonstudent on school property, at school-sponsored functions, or in firearm-free zones",Personal Recognizance,Varies by Classification,0
+La. Rev. Stat. § 14:118.1,Felony,Bribery of sports participants,State Bail Bond,1-5 Year,100000

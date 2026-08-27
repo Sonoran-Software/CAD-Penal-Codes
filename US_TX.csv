@@ -1,54 +1,85 @@
 code,type,title,bondType,jailTime,bondAmount
-19.02,Felony,Murder,Federal Bail Bond,5 to 99 Years or Life,1000000
-19.03,Felony,Capital Murder,Federal Bail Bond,Life Without Parole or Death,1000000
-19.04,Felony,Manslaughter,Federal Bail Bond,2 to 20 Years,500000
-19.05,Felony,Criminally Negligent Homicide,Federal Bail Bond,180 Days to 2 Years,100000
-20.03,Felony,Kidnapping,Federal Bail Bond,2 to 20 Years,500000
-20.04,Felony,Aggravated Kidnapping,Federal Bail Bond,5 to 99 Years or Life,1000000
-20.05,Felony,Smuggling of Persons,Federal Bail Bond,2 to 20 Years,500000
-20A.02,Felony,Trafficking of Persons,Federal Bail Bond,5 to 99 Years or Life,1000000
-21.11,Felony,Indecency with a Child,Federal Bail Bond,2 to 20 Years,500000
-22.01,Misdemeanor,Assault,State Bail Bond,Up to 1 Year,10000
-22.02,Felony,Aggravated Assault,Federal Bail Bond,2 to 20 Years,500000
-22.011,Felony,Sexual Assault,Federal Bail Bond,2 to 20 Years,500000
-22.021,Felony,Aggravated Sexual Assault,Federal Bail Bond,5 to 99 Years or Life,1000000
-22.04,Felony,"Injury to a Child, Elderly Individual, or Disabled Individual",Federal Bail Bond,2 to 10 Years,250000
-22.041,Felony,Abandoning or Endangering a Child,Federal Bail Bond,180 Days to 2 Years,100000
-22.05,Felony,Deadly Conduct,Federal Bail Bond,2 to 10 Years,250000
-22.07,Misdemeanor,Terroristic Threat,State Bail Bond,Up to 1 Year,10000
-25.03,Felony,Interference with Child Custody,Federal Bail Bond,2 to 10 Years,250000
-25.07,Misdemeanor,Violation of Protective Order,State Bail Bond,Up to 1 Year,10000
-25.11,Felony,Continuous Violence Against the Family,Federal Bail Bond,2 to 10 Years,250000
-28.02,Felony,Arson,Federal Bail Bond,2 to 20 Years,500000
-28.03,Misdemeanor,Criminal Mischief,State Bail Bond,Up to 1 Year,10000
-28.08,Misdemeanor,Graffiti,State Bail Bond,Up to 1 Year,10000
-29.02,Felony,Robbery,Federal Bail Bond,2 to 20 Years,500000
-29.03,Felony,Aggravated Robbery,Federal Bail Bond,5 to 99 Years or Life,1000000
-30.02,Felony,Burglary,Federal Bail Bond,2 to 20 Years,500000
-30.04,Misdemeanor,Burglary of Vehicles,State Bail Bond,Up to 1 Year,10000
-30.05,Misdemeanor,Criminal Trespass,State Bail Bond,Up to 1 Year,10000
-31.03,Misdemeanor,Theft,State Bail Bond,Up to 1 Year,10000
-31.04,Felony,Theft of Service,Federal Bail Bond,2 to 20 Years,500000
-31.07,Felony,Unauthorized Use of a Vehicle,Federal Bail Bond,180 Days to 2 Years,100000
-31.16,Felony,Organized Retail Theft,Federal Bail Bond,2 to 20 Years,500000
-32.21,Felony,Forgery,Federal Bail Bond,2 to 10 Years,250000
-32.31,Felony,Credit Card or Debit Card Abuse,Federal Bail Bond,180 Days to 2 Years,100000
-32.51,Felony,Identity Theft,Federal Bail Bond,2 to 10 Years,250000
-33.02,Felony,Breach of Computer Security,Federal Bail Bond,180 Days to 2 Years,100000
-33.021,Felony,Online Solicitation of a Minor,Federal Bail Bond,2 to 20 Years,500000
-34.02,Felony,Money Laundering,Federal Bail Bond,2 to 99 Years or Life,1000000
-35.02,Felony,Insurance Fraud,Federal Bail Bond,2 to 10 Years,250000
-36.02,Felony,Bribery,Federal Bail Bond,2 to 20 Years,500000
-36.06,Felony,Obstruction or Retaliation,Federal Bail Bond,2 to 10 Years,250000
-37.02,Felony,Perjury,Federal Bail Bond,2 to 10 Years,250000
-37.09,Felony,Tampering with Evidence,Federal Bail Bond,2 to 10 Years,250000
-38.03,Misdemeanor,"Resisting Arrest, Search, or Transportation",State Bail Bond,Up to 1 Year,10000
-38.04,Felony,Evading Arrest or Detention,Federal Bail Bond,180 Days to 2 Years,100000
-39.02,Felony,Abuse of Official Capacity,Federal Bail Bond,2 to 20 Years,500000
-42.01,Misdemeanor,Disorderly Conduct,State Bail Bond,Up to 1 Year,10000
-42.062,Misdemeanor,Interference with Emergency Request for Assistance,State Bail Bond,Up to 1 Year,10000
-43.02,Misdemeanor,Prostitution,State Bail Bond,Up to 1 Year,10000
-43.25,Felony,Sexual Performance by a Child,Federal Bail Bond,2 to 20 Years,500000
-46.02,Misdemeanor,Unlawful Carrying Weapons,State Bail Bond,Up to 1 Year,10000
-46.04,Felony,Unlawful Possession of Firearm,Federal Bail Bond,2 to 10 Years,250000
-49.04,Misdemeanor,Driving While Intoxicated,State Bail Bond,Up to 1 Year,10000
+Tex. Penal Code § 19.02,Felony,MURDER,State Bail Bond,5 to 99 Years or Life,1000000
+Tex. Penal Code § 19.03,Felony,CAPITAL MURDER,State Bail Bond,Life Without Parole or Death,1000000
+Tex. Penal Code § 19.04,Felony,MANSLAUGHTER,State Bail Bond,2 to 20 Years,500000
+Tex. Penal Code § 19.05,Felony,CRIMINALLY NEGLIGENT HOMICIDE,State Bail Bond,180 Days to 2 Years,100000
+Tex. Penal Code § 20.03,Felony,KIDNAPPING,State Bail Bond,2 to 20 Years,500000
+Tex. Penal Code § 20.04,Felony,AGGRAVATED KIDNAPPING,State Bail Bond,5 to 99 Years or Life,1000000
+Tex. Penal Code § 22.01,Felony/Misdemeanor,ASSAULT,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 22.02,Felony,AGGRAVATED ASSAULT,State Bail Bond,2 to 20 Years,500000
+Tex. Penal Code § 22.011,Felony,SEXUAL ASSAULT,State Bail Bond,2 to 20 Years,500000
+Tex. Penal Code § 22.021,Felony,AGGRAVATED SEXUAL ASSAULT,State Bail Bond,5 to 99 Years or Life,1000000
+Tex. Penal Code § 22.07,Felony/Misdemeanor,TERRORISTIC THREAT,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 25.07,Felony/Misdemeanor,"VIOLATION OF CERTAIN COURT ORDERS OR CONDITIONS OF BOND IN A FAMILY VIOLENCE, CHILD ABUSE OR NEGLECT, SEXUAL ASSAULT OR ABUSE, INDECENT ASSAULT, STALKING, OR TRAFFICKING CASE",State Bail Bond,Varies by Classification,500000
+Tex. Penal Code § 28.02,Felony,ARSON,State Bail Bond,2 to 20 Years,500000
+Tex. Penal Code § 28.03,Felony/Misdemeanor,CRIMINAL MISCHIEF,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 29.02,Felony,ROBBERY,State Bail Bond,2 to 20 Years,500000
+Tex. Penal Code § 29.03,Felony,AGGRAVATED ROBBERY,State Bail Bond,5 to 99 Years or Life,1000000
+Tex. Penal Code § 30.02,Felony,BURGLARY,State Bail Bond,2 to 20 Years,500000
+Tex. Penal Code § 30.04,Felony/Misdemeanor,BURGLARY OF VEHICLES,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 31.03,Felony/Misdemeanor,THEFT,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 31.04,Felony/Misdemeanor,THEFT OF SERVICE,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 31.16,Felony/Misdemeanor,ORGANIZED RETAIL THEFT,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 32.21,Felony/Misdemeanor,FORGERY,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 43.021,Felony,SOLICITATION OF PROSTITUTION,State Bail Bond,2 to 20 Years,500000
+Tex. Penal Code § 35.02,Felony/Misdemeanor,INSURANCE FRAUD,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 36.02,Felony,BRIBERY,State Bail Bond,2 to 20 Years,500000
+Tex. Penal Code § 37.02,Misdemeanor,PERJURY,Personal Recognizance,Varies by Classification,5000
+Tex. Penal Code § 37.09,Felony/Misdemeanor,TAMPERING WITH OR FABRICATING PHYSICAL EVIDENCE,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 38.03,Felony/Misdemeanor,"RESISTING ARREST, SEARCH, OR TRANSPORTATION",State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 42.01,Misdemeanor,DISORDERLY CONDUCT,Personal Recognizance,Up to 1 Year,10000
+Tex. Penal Code § 42.062,Felony/Misdemeanor,INTERFERENCE WITH EMERGENCY REQUEST FOR ASSISTANCE,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 46.04,Felony/Misdemeanor,UNLAWFUL POSSESSION OF FIREARM,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 22.012,Felony/Misdemeanor,INDECENT ASSAULT,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 38.172,Misdemeanor,"FAILURE TO REPORT ASSAULT, NEGLECT, OR OMISSION OF CARE IN CERTAIN GROUP HOMES",Personal Recognizance,Varies by Classification,5000
+Tex. Penal Code § 42.072,Felony,STALKING,State Bail Bond,Varies by Classification,100000
+Tex. Penal Code § 22.11,Felony,HARASSMENT BY PERSONS IN CERTAIN FACILITIES,State Bail Bond,Varies by Classification,100000
+Tex. Penal Code § 42.07,Felony/Misdemeanor,HARASSMENT,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 42.107,Misdemeanor,POSSESSION OF ANIMAL BY PERSON CONVICTED OF ANIMAL CRUELTY,Personal Recognizance,Varies by Classification,5000
+Tex. Penal Code § 25.072,Felony,"REPEATED VIOLATION OF CERTAIN COURT ORDERS OR CONDITIONS OF BOND IN FAMILY VIOLENCE, CHILD ABUSE OR NEGLECT, SEXUAL ASSAULT OR ABUSE, INDECENT ASSAULT, STALKING, OR TRAFFICKING CASE",State Bail Bond,Varies by Classification,500000
+Tex. Penal Code § 21.08,Felony/Misdemeanor,INDECENT EXPOSURE,State Bail Bond,Varies by Classification,250000
+Tex. Penal Code § 43.032,Felony,CONTINUOUS PROMOTION OF PROSTITUTION,State Bail Bond,Varies by Classification,250000
+Tex. Penal Code § 43.05,Felony,COMPELLING PROSTITUTION,State Bail Bond,Varies by Classification,250000
+Tex. Penal Code § 8.09,Misdemeanor,VICTIM OF TRAFFICKING OR COMPELLING PROSTITUTION,Personal Recognizance,Varies by Classification,5000
+Tex. Penal Code § 30.03,Misdemeanor,BURGLARY OF COIN-OPERATED OR COIN COLLECTION MACHINES,Personal Recognizance,Varies by Classification,5000
+Tex. Penal Code § 31.12,Misdemeanor,THEFT OF OR TAMPERING WITH MULTICHANNEL VIDEO OR INFORMATION SERVICES,Personal Recognizance,Varies by Classification,5000
+Tex. Penal Code § 31.19,Felony,THEFT OF PETROLEUM PRODUCT OR OIL AND GAS EQUIPMENT,State Bail Bond,Varies by Classification,100000
+Tex. Penal Code § 31.20,Felony/Misdemeanor,MAIL THEFT,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 31.23,Felony,REAL PROPERTY THEFT,State Bail Bond,Varies by Classification,100000
+Tex. Penal Code § 32.315,Felony,FRAUDULENT USE OR POSSESSION OF CREDIT CARD OR DEBIT CARD INFORMATION,State Bail Bond,Varies by Classification,100000
+Tex. Penal Code § 32.34,Felony/Misdemeanor,FRAUDULENT TRANSFER OF A MOTOR VEHICLE,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 32.47,Felony/Misdemeanor,"FRAUDULENT DESTRUCTION, REMOVAL, OR CONCEALMENT OF WRITING",State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 32.49,Felony/Misdemeanor,REFUSAL TO EXECUTE RELEASE OF FRAUDULENT LIEN OR CLAIM,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 32.51,Felony,FRAUDULENT USE OR POSSESSION OF IDENTIFYING INFORMATION,State Bail Bond,Varies by Classification,100000
+Tex. Penal Code § 32.52,Misdemeanor,"FRAUDULENT, SUBSTANDARD, OR FICTITIOUS DEGREE",Personal Recognizance,Varies by Classification,5000
+Tex. Penal Code § 32.56,Felony,"FRAUDULENT USE, POSSESSION, OR TAMPERING WITH GIFT CARD, GIFT CARD PACKAGING, OR GIFT CARD DATA OR REDEMPTION INFORMATION",State Bail Bond,Varies by Classification,100000
+Tex. Penal Code § 32.57,Felony,"FRAUDULENT SALE, RENTAL, OR LEASE OF RESIDENTIAL REAL PROPERTY",State Bail Bond,Varies by Classification,100000
+Tex. Penal Code § 35A.02,Felony/Misdemeanor,HEALTH CARE FRAUD,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 37.101,Felony/Misdemeanor,FRAUDULENT FILING OF FINANCING STATEMENT,State Bail Bond,Varies by Classification,25000
+Tex. Health and Safety Code § 142.030,Misdemeanor,DISPENSING DANGEROUS DRUGS OR CONTROLLED SUBSTANCES,Personal Recognizance,Varies by Classification,5000
+Tex. Health and Safety Code § 481.070,Misdemeanor,ADMINISTERING OR DISPENSING SCHEDULE I CONTROLLED SUBSTANCE,Personal Recognizance,Varies by Classification,5000
+Tex. Health and Safety Code § 481.072,Misdemeanor,MEDICAL PURPOSE REQUIRED BEFORE DISTRIBUTING OR DISPENSING SCHEDULE V CONTROLLED SUBSTANCE,Personal Recognizance,Varies by Classification,5000
+Tex. Penal Code § 12.49,Misdemeanor,PENALTY IF CONTROLLED SUBSTANCE USED TO COMMIT OFFENSE,Personal Recognizance,Varies by Classification,5000
+Tex. Penal Code § 46.06,Felony/Misdemeanor,UNLAWFUL TRANSFER OF CERTAIN WEAPONS,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 42.12,Misdemeanor,DISCHARGE OF FIREARM IN CERTAIN MUNICIPALITIES,Personal Recognizance,Varies by Classification,5000
+Tex. Penal Code § 46.13,Misdemeanor,MAKING A FIREARM ACCESSIBLE TO A CHILD,Personal Recognizance,Varies by Classification,5000
+Tex. Penal Code § 46.14,Felony,FIREARM SMUGGLING,State Bail Bond,Varies by Classification,100000
+Tex. Penal Code § 37.08,Misdemeanor,"FALSE REPORT TO PEACE OFFICER, FEDERAL SPECIAL INVESTIGATOR, LAW ENFORCEMENT EMPLOYEE, CORRECTIONS OFFICER, OR JAILER",Personal Recognizance,Varies by Classification,5000
+Tex. Penal Code § 37.081,Misdemeanor,FALSE REPORT REGARDING MISSING CHILD OR MISSING PERSON,Personal Recognizance,Varies by Classification,5000
+Tex. Penal Code § 42.0601,Felony/Misdemeanor,FALSE REPORT TO INDUCE EMERGENCY RESPONSE,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 36.05,Felony,TAMPERING WITH WITNESS,State Bail Bond,Varies by Classification,100000
+Tex. Penal Code § 38.06,Felony/Misdemeanor,ESCAPE,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 38.07,Felony/Misdemeanor,PERMITTING OR FACILITATING ESCAPE,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 38.10,Felony/Misdemeanor,BAIL JUMPING AND FAILURE TO APPEAR,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 38.13,Misdemeanor,HINDERING PROCEEDINGS BY DISORDERLY CONDUCT,Personal Recognizance,Varies by Classification,5000
+Tex. Penal Code § 49.02,Misdemeanor,PUBLIC INTOXICATION,Personal Recognizance,Varies by Classification,5000
+Tex. Penal Code § 42.02,Misdemeanor,RIOT,Personal Recognizance,Varies by Classification,5000
+Tex. Penal Code § 42.08,Felony/Misdemeanor,ABUSE OF CORPSE,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 47.02,Misdemeanor,GAMBLING,Personal Recognizance,Varies by Classification,5000
+Tex. Penal Code § 47.03,Misdemeanor,GAMBLING PROMOTION,Personal Recognizance,Varies by Classification,5000
+Tex. Penal Code § 49.065,Misdemeanor,ASSEMBLING OR OPERATING AN AMUSEMENT RIDE WHILE INTOXICATED,Personal Recognizance,Varies by Classification,5000
+Tex. Transportation Code § 545.4205,Misdemeanor,INTERFERENCE WITH PEACE OFFICER INVESTIGATION OF HIGHWAY RACING OR RECKLESS DRIVING EXHIBITION,Personal Recognizance,Varies by Classification,5000
+Tex. Transportation Code § 545.421,Misdemeanor,FLEEING OR ATTEMPTING TO ELUDE POLICE OFFICER,Personal Recognizance,Varies by Classification,5000
+Tex. Transportation Code § 545.420,Felony/Misdemeanor,RACING ON HIGHWAY,State Bail Bond,Varies by Classification,25000
+Tex. Penal Code § 38.17,Felony,FAILURE TO STOP OR REPORT SEXUAL OR ASSAULTIVE OFFENSE AGAINST CHILD,State Bail Bond,Varies by Classification,100000
+Tex. Transportation Code § 542.4045,Misdemeanor,PENALTIES FOR FAILURE TO YIELD RIGHT-OF-WAY OFFENSE RESULTING IN COLLISION,Personal Recognizance,Varies by Classification,5000

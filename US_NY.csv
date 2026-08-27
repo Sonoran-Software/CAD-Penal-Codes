@@ -1,45 +1,101 @@
 code,type,title,bondType,jailTime,bondAmount
-NYPL 125.25,Felony,Murder in the Second Degree,Federal Bail Bond,25 Years to Life,1000000
-NYPL 125.27,Felony,Murder in the First Degree,Federal Bail Bond,Life without Parole,2000000
-NYPL 125.15,Felony,Manslaughter in the Second Degree,Federal Bail Bond,3-15 Years,500000
-NYPL 125.20,Felony,Manslaughter in the First Degree,Federal Bail Bond,5-25 Years,750000
-NYPL 120.05,Felony,Assault in the Second Degree,Federal Bail Bond,2-7 Years,300000
-NYPL 120.10,Felony,Assault in the First Degree,Federal Bail Bond,5-25 Years,500000
-NYPL 130.35,Felony,Rape in the First Degree,Federal Bail Bond,5-25 Years,750000
-NYPL 130.65,Felony,Sexual Abuse in the First Degree,Federal Bail Bond,2-7 Years,300000
-NYPL 130.50,Felony,Criminal Sexual Act in the First Degree,Federal Bail Bond,5-25 Years,750000
-NYPL 135.25,Felony,Kidnapping in the First Degree,Federal Bail Bond,15-25 Years,1000000
-NYPL 135.20,Felony,Kidnapping in the Second Degree,Federal Bail Bond,5-25 Years,750000
-NYPL 160.15,Felony,Robbery in the First Degree,Federal Bail Bond,5-25 Years,750000
-NYPL 160.10,Felony,Robbery in the Second Degree,Federal Bail Bond,3-15 Years,500000
-NYPL 160.05,Felony,Robbery in the Third Degree,Federal Bail Bond,2-7 Years,300000
-NYPL 140.30,Felony,Burglary in the First Degree,Federal Bail Bond,5-25 Years,750000
-NYPL 140.25,Felony,Burglary in the Second Degree,Federal Bail Bond,3-15 Years,500000
-NYPL 140.20,Felony,Burglary in the Third Degree,Federal Bail Bond,2-7 Years,300000
-NYPL 155.42,Felony,Grand Larceny in the First Degree,Federal Bail Bond,8-25 Years,1000000
-NYPL 155.40,Felony,Grand Larceny in the Second Degree,Federal Bail Bond,5-15 Years,750000
-NYPL 155.35,Felony,Grand Larceny in the Third Degree,Federal Bail Bond,2-7 Years,300000
-NYPL 155.30,Felony,Grand Larceny in the Fourth Degree,Federal Bail Bond,1-4 Years,150000
-NYPL 165.45,Felony,Criminal Possession of Stolen Property in the Second Degree,Federal Bail Bond,3-15 Years,500000
-NYPL 165.50,Felony,Criminal Possession of Stolen Property in the First Degree,Federal Bail Bond,5-25 Years,750000
-NYPL 165.40,Misdemeanor,Criminal Possession of Stolen Property in the Fifth Degree,State Bail Bond,Up to 1 Year,5000
-NYPL 165.15,Misdemeanor,Theft of Services,State Bail Bond,Up to 1 Year,5000
-NYPL 145.10,Felony,Criminal Mischief in the Second Degree,Federal Bail Bond,3-15 Years,500000
-NYPL 145.12,Felony,Criminal Mischief in the First Degree,Federal Bail Bond,5-25 Years,750000
-NYPL 145.00,Misdemeanor,Criminal Mischief in the Fourth Degree,State Bail Bond,Up to 1 Year,5000
-NYPL 240.30,Misdemeanor,Aggravated Harassment in the Second Degree,State Bail Bond,Up to 1 Year,5000
-NYPL 240.25,Misdemeanor,Harassment in the First Degree,State Bail Bond,Up to 1 Year,5000
-NYPL 240.20,Violation,Disorderly Conduct,State Bail Bond,Up to 15 Days,500
-NYPL 205.30,Misdemeanor,Resisting Arrest,State Bail Bond,Up to 1 Year,5000
-NYPL 195.05,Misdemeanor,Obstructing Governmental Administration in the Second Degree,State Bail Bond,Up to 1 Year,5000
-NYPL 215.50,Misdemeanor,Criminal Contempt in the Second Degree,State Bail Bond,Up to 1 Year,5000
-NYPL 220.16,Felony,Criminal Possession of a Controlled Substance in the Third Degree,Federal Bail Bond,1-9 Years,200000
-NYPL 220.18,Felony,Criminal Possession of a Controlled Substance in the Second Degree,Federal Bail Bond,3-10 Years,500000
-NYPL 220.21,Felony,Criminal Possession of a Controlled Substance in the First Degree,Federal Bail Bond,8-20 Years,1000000
-NYPL 220.06,Misdemeanor,Criminal Possession of a Controlled Substance in the Fifth Degree,State Bail Bond,Up to 1 Year,5000
-NYPL 265.03,Felony,Criminal Possession of a Weapon in the Second Degree,Federal Bail Bond,3.5-15 Years,500000
-NYPL 265.02,Felony,Criminal Possession of a Weapon in the Third Degree,Federal Bail Bond,2-7 Years,300000
-NYPL 265.01,Misdemeanor,Criminal Possession of a Weapon in the Fourth Degree,State Bail Bond,Up to 1 Year,5000
-NYPL 240.26,Violation,Harassment in the Second Degree,State Bail Bond,Up to 15 Days,500
-NYPL 230.00,Misdemeanor,Prostitution,State Bail Bond,Up to 1 Year,5000
-NYPL 230.20,Misdemeanor,Promoting Prostitution in the Fourth Degree,State Bail Bond,Up to 1 Year,5000
+N.Y. PEN Law § 125.25,Felony,Murder in the second degree,State Bail Bond,25 Years to Life,1000000
+N.Y. PEN Law § 125.27,Felony,Murder in the first degree,State Bail Bond,Life without Parole,2000000
+N.Y. PEN Law § 125.15,Felony,Manslaughter in the second degree,State Bail Bond,3-15 Years,500000
+N.Y. PEN Law § 125.20,Felony,Manslaughter in the first degree,State Bail Bond,5-25 Years,750000
+N.Y. PEN Law § 120.05,Felony,Assault in the second degree,State Bail Bond,2-7 Years,300000
+N.Y. PEN Law § 120.10,Felony,Assault in the first degree,State Bail Bond,5-25 Years,500000
+N.Y. PEN Law § 130.35,Felony,Rape in the first degree,State Bail Bond,5-25 Years,750000
+N.Y. PEN Law § 130.65,Felony,Sexual abuse in the first degree,State Bail Bond,2-7 Years,300000
+N.Y. PEN Law § 135.25,Felony,Kidnapping in the first degree,State Bail Bond,15-25 Years,1000000
+N.Y. PEN Law § 135.20,Felony,Kidnapping in the second degree,State Bail Bond,5-25 Years,750000
+N.Y. PEN Law § 160.15,Felony,Robbery in the first degree,State Bail Bond,5-25 Years,750000
+N.Y. PEN Law § 160.10,Felony,Robbery in the second degree,State Bail Bond,3-15 Years,500000
+N.Y. PEN Law § 160.05,Felony,Robbery in the third degree,State Bail Bond,2-7 Years,300000
+N.Y. PEN Law § 140.30,Felony,Burglary in the first degree,State Bail Bond,5-25 Years,750000
+N.Y. PEN Law § 140.25,Felony,Burglary in the second degree,State Bail Bond,3-15 Years,500000
+N.Y. PEN Law § 140.20,Felony,Burglary in the third degree,State Bail Bond,2-7 Years,300000
+N.Y. PEN Law § 155.42,Felony,Grand larceny in the first degree,State Bail Bond,8-25 Years,1000000
+N.Y. PEN Law § 155.40,Felony,Grand larceny in the second degree,State Bail Bond,5-15 Years,750000
+N.Y. PEN Law § 155.35,Felony,Grand larceny in the third degree,State Bail Bond,2-7 Years,300000
+N.Y. PEN Law § 155.30,Felony,Grand Larceny in the fourth degree,State Bail Bond,1-4 Years,150000
+N.Y. PEN Law § 165.45,Felony,Criminal possession of stolen property in the fourth degree,State Bail Bond,3-15 Years,500000
+N.Y. PEN Law § 165.50,Felony,Criminal possession of stolen property in the third degree,State Bail Bond,5-25 Years,750000
+N.Y. PEN Law § 165.40,Misdemeanor,Criminal possession of stolen property in the fifth degree,Personal Recognizance,Up to 1 Year,5000
+N.Y. PEN Law § 165.15,Felony/Misdemeanor,Theft of services,State Bail Bond,Varies by Classification,25000
+N.Y. PEN Law § 145.10,Felony,Criminal mischief in the second degree,State Bail Bond,3-15 Years,500000
+N.Y. PEN Law § 145.12,Felony,Criminal mischief in the first degree,State Bail Bond,5-25 Years,750000
+N.Y. PEN Law § 145.00,Misdemeanor,Criminal mischief in the fourth degree,Personal Recognizance,Up to 1 Year,5000
+N.Y. PEN Law § 240.30,Misdemeanor,Aggravated harassment in the second degree,Personal Recognizance,Up to 1 Year,5000
+N.Y. PEN Law § 240.25,Misdemeanor,Harassment in the first degree,Personal Recognizance,Up to 1 Year,5000
+N.Y. PEN Law § 240.20,Infraction,Disorderly conduct,Personal Recognizance,Varies by Classification,0
+N.Y. PEN Law § 205.30,Misdemeanor,Resisting arrest,Personal Recognizance,Up to 1 Year,5000
+N.Y. PEN Law § 220.16,Felony,Criminal possession of a controlled substance in the third degree,State Bail Bond,1-9 Years,200000
+N.Y. PEN Law § 220.18,Felony,Criminal possession of a controlled substance in the second degree,State Bail Bond,3-10 Years,500000
+N.Y. PEN Law § 220.21,Felony,Criminal possession of a controlled substance in the first degree,State Bail Bond,8-20 Years,1000000
+N.Y. PEN Law § 220.06,Felony,Criminal possession of a controlled substance in the fifth degree,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 240.26,Infraction,Harassment in the second degree,Personal Recognizance,Varies by Classification,0
+N.Y. PEN Law § 230.00,Misdemeanor,Prostitution,Personal Recognizance,Up to 1 Year,5000
+N.Y. PEN Law § 230.20,Misdemeanor,Promoting prostitution in the fourth degree,Personal Recognizance,Up to 1 Year,5000
+N.Y. PEN Law § 125.26,Felony,Aggravated murder,State Bail Bond,Varies by Classification,500000
+N.Y. PEN Law § 125.12,Felony,Vehicular manslaughter in the second degree,State Bail Bond,Varies by Classification,250000
+N.Y. PEN Law § 125.13,Felony,Vehicular manslaughter in the first degree,State Bail Bond,Varies by Classification,250000
+N.Y. PEN Law § 125.21,Felony,Aggravated manslaughter in the second degree,State Bail Bond,Varies by Classification,250000
+N.Y. PEN Law § 120.09-A,Felony,Aggravated assault on a judge,State Bail Bond,Varies by Classification,250000
+N.Y. PEN Law § 120.11,Felony,Aggravated assault upon a police officer or a peace officer,State Bail Bond,Varies by Classification,250000
+N.Y. PEN Law § 120.12,Felony,Aggravated assault upon a person less than eleven years old,State Bail Bond,Varies by Classification,250000
+N.Y. PEN Law § 120.00,Misdemeanor,Assault in the third degree,Personal Recognizance,Varies by Classification,5000
+N.Y. PEN Law § 120.01,Misdemeanor,Reckless assault of a child by a child day care provider,Personal Recognizance,Varies by Classification,5000
+N.Y. PEN Law § 120.02,Felony,Reckless assault of a child,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 120.03,Felony,Vehicular assault in the second degree,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 120.04,Felony,Vehicular assault in the first degree,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 120.04-A,Felony,Aggravated vehicular assault,State Bail Bond,Varies by Classification,250000
+N.Y. PEN Law § 120.06,Felony,Gang assault in the second degree,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 120.07,Felony,Gang assault in the first degree,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 120.08,Felony,"Assault on a peace officer, police officer, firefighter or emergency medical services professional",State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 120.09,Felony,Assault on a judge,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 120.19,Felony,Assault on a retail worker,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 130.95,Felony,Predatory sexual assault,State Bail Bond,Varies by Classification,500000
+N.Y. PEN Law § 130.96,Felony,Predatory sexual assault against a child,State Bail Bond,Varies by Classification,500000
+N.Y. PEN Law § 130.25,Felony,Rape in the third degree,State Bail Bond,Varies by Classification,500000
+N.Y. PEN Law § 130.30,Felony,Rape in the second degree,State Bail Bond,Varies by Classification,500000
+N.Y. PEN Law § 130.53,Felony,Persistent sexual abuse,State Bail Bond,Varies by Classification,250000
+N.Y. PEN Law § 130.55,Misdemeanor,Sexual abuse in the third degree,Personal Recognizance,Varies by Classification,5000
+N.Y. PEN Law § 130.60,Misdemeanor,Sexual abuse in the second degree,Personal Recognizance,Varies by Classification,5000
+N.Y. PEN Law § 130.65-A,Felony,Aggravated sexual abuse in the fourth degree,State Bail Bond,Varies by Classification,250000
+N.Y. PEN Law § 35.20,Felony,Justification,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 155.43,Misdemeanor,Aggravated grand larceny of an automated teller machine,Personal Recognizance,Varies by Classification,5000
+N.Y. PEN Law § 190.78,Misdemeanor,Identity theft in the third degree,Personal Recognizance,Varies by Classification,5000
+N.Y. PEN Law § 190.79,Felony,Identity theft in the second degree,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 190.80,Felony,Identity theft in the first degree,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 190.80-A,Felony,Aggravated identity theft,State Bail Bond,Varies by Classification,250000
+N.Y. PEN Law § 155.25,Misdemeanor,Petit larceny,Personal Recognizance,Varies by Classification,5000
+N.Y. PEN Law § 165.52,Felony,Criminal possession of stolen property in the second degree,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 220.03,Misdemeanor,Criminal possession of a controlled substance in the seventh degree,Personal Recognizance,Varies by Classification,5000
+N.Y. PEN Law § 220.09,Felony,Criminal possession of a controlled substance in the fourth degree,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 220.60,Felony,Criminal possession of precursors of controlled substances,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 130.90,Misdemeanor,Facilitating a sex offense with a controlled substance,Personal Recognizance,Varies by Classification,5000
+N.Y. PEN Law § 178.26,Infraction,Fraud and deceit related to controlled substances,Personal Recognizance,Varies by Classification,0
+N.Y. PEN Law § 220.28,Infraction,Use of a child to commit a controlled substance offense,Personal Recognizance,Varies by Classification,0
+N.Y. PEN Law § 265.01-B,Felony,Criminal possession of a firearm,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 265.01-E,Felony,"Criminal possession of a firearm, rifle or shotgun in a sensitive location",State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 265.55,Felony,"Criminal possession of an undetectable firearm, rifle or shotgun",State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 265.35,Felony/Misdemeanor,Prohibited use of weapons,State Bail Bond,Varies by Classification,25000
+N.Y. PEN Law § 265.08,Felony,Criminal use of a firearm in the second degree,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 265.09,Felony,Criminal use of a firearm in the first degree,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 265.11,Felony,Criminal sale of a firearm in the third degree,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 265.12,Felony,Criminal sale of a firearm in the second degree,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 265.13,Felony,Criminal sale of a firearm in the first degree,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 265.14,Infraction,Criminal sale of a firearm with the aid of a minor,Personal Recognizance,Varies by Classification,0
+N.Y. PEN Law § 35.27,Misdemeanor,Justification,Personal Recognizance,Varies by Classification,5000
+N.Y. PEN Law § 215.10,Misdemeanor,Tampering with a witness in the fourth degree,Personal Recognizance,Varies by Classification,5000
+N.Y. PEN Law § 215.11,Felony,Tampering with a witness in the third degree,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 215.12,Felony,Tampering with a witness in the second degree,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 215.13,Felony,Tampering with a witness in the first degree,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 215.15,Misdemeanor,Intimidating a victim or witness in the third degree,Personal Recognizance,Varies by Classification,5000
+N.Y. PEN Law § 215.16,Misdemeanor,Intimidating a victim or witness in the second degree,Personal Recognizance,Varies by Classification,5000
+N.Y. PEN Law § 215.17,Misdemeanor,Intimidating a victim or witness in the first degree,Personal Recognizance,Varies by Classification,5000
+N.Y. PEN Law § 215.40,Felony,Tampering with physical evidence,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 205.05,Misdemeanor,Escape in the third degree,Personal Recognizance,Varies by Classification,5000
+N.Y. PEN Law § 205.10,Felony,Escape in the second degree,State Bail Bond,Varies by Classification,100000
+N.Y. PEN Law § 240.10,Misdemeanor,Unlawful assembly,Personal Recognizance,Varies by Classification,5000

@@ -1,50 +1,89 @@
 code,type,title,bondType,jailTime,bondAmount
-940.01,Felony,First-Degree Intentional Homicide,No Bail,Life Imprisonment,0
-940.02,Felony,First-Degree Reckless Homicide,Cash Bail,Up to 60 Years,1000000
-940.03,Felony,Felony Murder,Cash Bail,Up to 15 Years,500000
-940.05,Felony,Second-Degree Intentional Homicide,Cash Bail,Up to 60 Years,750000
-940.06,Felony,Second-Degree Reckless Homicide,Cash Bail,Up to 25 Years,500000
-940.10,Felony,Homicide by Intoxicated Use of Vehicle,Cash Bail,Up to 25 Years,500000
-940.19(5),Felony,Aggravated Battery,Cash Bail,Up to 15 Years,250000
-940.19(1),Misdemeanor,Battery,Recognizance,Up to 9 Months,10000
-940.225(1),Felony,First-Degree Sexual Assault,Cash Bail,Up to 60 Years,750000
-940.225(2),Felony,Second-Degree Sexual Assault,Cash Bail,Up to 40 Years,500000
-940.225(3),Felony,Third-Degree Sexual Assault,Cash Bail,Up to 10 Years,250000
-940.30,Felony,False Imprisonment,Cash Bail,Up to 6 Years,100000
-940.31,Felony,Kidnapping,Cash Bail,Up to 40 Years,500000
-943.10(1),Felony,Burglary,Cash Bail,Up to 12.5 Years,250000
-943.20(1)(a),Felony,"Theft (Property Over $2,500)",Cash Bail,Up to 10 Years,200000
-943.20(1)(a),Misdemeanor,"Theft (Property $2,500 or Less)",Recognizance,Up to 9 Months,10000
-943.23(1g),Felony,Operating Vehicle Without Owner's Consent,Cash Bail,Up to 6 Years,100000
-943.32(2),Felony,Armed Robbery,Cash Bail,Up to 40 Years,500000
-943.32(1),Felony,Robbery,Cash Bail,Up to 15 Years,250000
-943.50(1m),Misdemeanor,Retail Theft (Shoplifting),Recognizance,Up to 9 Months,10000
-943.60,Felony,Arson of Building,Cash Bail,Up to 40 Years,500000
-941.20(1)(a),Misdemeanor,Endangering Safety by Use of Dangerous Weapon,Recognizance,Up to 9 Months,10000
-941.23(2),Misdemeanor,Carrying Concealed Weapon Without Permit,Recognizance,Up to 9 Months,10000
-941.24,Felony,Possession of Switchblade Knife,Cash Bail,Up to 6 Years,100000
-941.29(1m),Felony,Possession of Firearm by Felon,Cash Bail,Up to 10 Years,250000
-941.30(1),Felony,First-Degree Recklessly Endangering Safety,Cash Bail,Up to 12.5 Years,250000
-941.30(2),Felony,Second-Degree Recklessly Endangering Safety,Cash Bail,Up to 10 Years,200000
-941.31,Felony,Possession of Explosives,Cash Bail,Up to 15 Years,300000
-941.375,Felony,Throwing or Discharging Bodily Fluids at Public Safety Worker,Cash Bail,Up to 3.5 Years,75000
-941.38,Felony,Strangulation and Suffocation,Cash Bail,Up to 6 Years,100000
-946.41(1),Misdemeanor,Resisting or Obstructing Officer,Recognizance,Up to 9 Months,10000
-946.49(1)(b),Felony,Bail Jumping (Felony),Cash Bail,Up to 6 Years,100000
-946.49(1)(a),Misdemeanor,Bail Jumping (Misdemeanor),Recognizance,Up to 9 Months,10000
-946.52,Felony,Escape from Custody,Cash Bail,Up to 5 Years,100000
-947.01(1),Misdemeanor,Disorderly Conduct,Recognizance,Up to 90 Days,1000
-947.013(1m),Misdemeanor,Harassment,Recognizance,Up to 9 Months,10000
-947.015,Felony,Bomb Scares,Cash Bail,Up to 3.5 Years,75000
-948.02(1),Felony,First-Degree Sexual Assault of a Child,Cash Bail,Up to 60 Years,750000
-948.02(2),Felony,Second-Degree Sexual Assault of a Child,Cash Bail,Up to 40 Years,500000
-948.03(2)(a),Felony,Child Abuse – Intentionally Cause Great Bodily Harm,Cash Bail,Up to 40 Years,500000
-948.03(3)(a),Felony,Child Abuse – Recklessly Cause Great Bodily Harm,Cash Bail,Up to 15 Years,250000
-948.05,Felony,Sexual Exploitation of a Child,Cash Bail,Up to 40 Years,500000
-948.12,Felony,Possession of Child Pornography,Cash Bail,Up to 25 Years,500000
-948.21(1),Felony,Neglecting a Child,Cash Bail,Up to 12.5 Years,250000
-961.41(1)(cm)3, Felony, Manufacture/Deliver Cocaine (>40g), Cash Bail, Up to 40 Years, 500000
-961.41(1)(cm)1, Felony, Manufacture/Deliver Cocaine (1-5g), Cash Bail, Up to 12.5 Years, 250000
-961.41(3g)(c), Misdemeanor, Possession of Cocaine, Recognizance, Up to 1 Year, 10000
-961.41(1)(h)4, Felony,"Manufacture/Deliver THC (>10,000g)", Cash Bail, Up to 15 Years, 250000
-961.41(3g)(e), Misdemeanor, Possession of THC (Marijuana), Recognizance, Up to 6 Months, 1000
+Wis. Stat. § 940.01,Felony,First-degree intentional homicide,State Bail Bond,Life Imprisonment,0
+Wis. Stat. § 940.02,Felony,First-degree reckless homicide,State Bail Bond,Up to 60 Years,1000000
+Wis. Stat. § 940.03,Felony,Felony murder,State Bail Bond,Up to 15 Years,500000
+Wis. Stat. § 940.05,Felony,Second-degree intentional homicide,State Bail Bond,Up to 60 Years,750000
+Wis. Stat. § 940.06,Felony,Second-degree reckless homicide,State Bail Bond,Up to 25 Years,500000
+Wis. Stat. § 940.10,Felony,Homicide by negligent operation of vehicle,State Bail Bond,Up to 25 Years,500000
+Wis. Stat. § 940.30,Felony,False imprisonment,State Bail Bond,Up to 6 Years,100000
+Wis. Stat. § 940.31,Felony,Kidnapping,State Bail Bond,Up to 40 Years,500000
+Wis. Stat. § 941.31,Felony,Possession of explosives,State Bail Bond,Up to 15 Years,300000
+Wis. Stat. § 948.12,Felony,Possession of child pornography,State Bail Bond,Up to 25 Years,500000
+Wis. Stat. § 940.07,Felony,Homicide resulting from negligent control of vicious animal,State Bail Bond,Varies by Classification,250000
+Wis. Stat. § 940.09,Felony,Homicide by intoxicated use of vehicle or firearm,State Bail Bond,Varies by Classification,250000
+Wis. Stat. § 322.128,Misdemeanor,Article 128 — Assault,Personal Recognizance,Varies by Classification,5000
+Wis. Stat. § 946.43,Felony,Assaults by prisoners,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 940.60,Felony/Misdemeanor,Battery,State Bail Bond,Varies by Classification,250000
+Wis. Stat. § 940.65,Felony/Misdemeanor,Battery to an unborn child,State Bail Bond,Varies by Classification,250000
+Wis. Stat. § 940.61,Felony,Battery,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 940.62,Felony,Battery,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 940.66,Felony,Battery to an elder person or an adult at risk,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 948.30,Felony,Abduction of another’s child,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 940.302,Felony,Human trafficking,State Bail Bond,Varies by Classification,500000
+Wis. Stat. § 322.1201,Misdemeanor,Article 120a — Stalking,Personal Recognizance,Varies by Classification,5000
+Wis. Stat. § 940.32,Felony,Stalking,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 947.013,Felony/Misdemeanor,Harassment,State Bail Bond,Varies by Classification,25000
+Wis. Stat. § 322.120,Felony,Article 120 — Rape and sexual assault generally,State Bail Bond,Varies by Classification,500000
+Wis. Stat. § 940.225,Felony/Misdemeanor,Sexual assault,State Bail Bond,Varies by Classification,500000
+Wis. Stat. § 948.02,Felony,Sexual assault of a child,State Bail Bond,Varies by Classification,500000
+Wis. Stat. § 948.025,Felony,Engaging in repeated acts of sexual assault of the same child,State Bail Bond,Varies by Classification,500000
+Wis. Stat. § 948.085,Felony,Sexual assault of a child placed in substitute care,State Bail Bond,Varies by Classification,500000
+Wis. Stat. § 948.095,Felony,Sexual assault of a child by a school staff person or a person who works or volunteers with children,State Bail Bond,Varies by Classification,500000
+Wis. Stat. § 944.30,Misdemeanor,Prostitution,Personal Recognizance,Varies by Classification,5000
+Wis. Stat. § 944.34,Felony,Keeping place of prostitution,State Bail Bond,Varies by Classification,250000
+Wis. Stat. § 948.08,Felony,Soliciting a child for prostitution,State Bail Bond,Varies by Classification,250000
+Wis. Stat. § 944.21,Felony/Misdemeanor,Obscene material or performance,State Bail Bond,Varies by Classification,250000
+Wis. Stat. § 322.122,Felony,Article 122 — Robbery,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 943.32,Felony,Robbery,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 943.87,Felony,Robbery of a financial institution,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 322.129,Felony,Article 129 — Burglary,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 943.10,Felony,Burglary,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 101.10,Felony,Storage and handling of anhydrous ammonia,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 139.395,Misdemeanor,Theft of tax moneys,Personal Recognizance,Varies by Classification,5000
+Wis. Stat. § 221.0636,Felony,Theft,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 78.15,Misdemeanor,Theft of tax moneys,Personal Recognizance,Varies by Classification,5000
+Wis. Stat. § 78.51,Misdemeanor,Theft of alternate fuels tax moneys,Personal Recognizance,Varies by Classification,5000
+Wis. Stat. § 78.60,Misdemeanor,Theft of general aviation fuel tax moneys,Personal Recognizance,Varies by Classification,5000
+Wis. Stat. § 943.20,Felony/Misdemeanor,Theft,State Bail Bond,Varies by Classification,25000
+Wis. Stat. § 943.204,Felony/Misdemeanor,Theft of mail,State Bail Bond,Varies by Classification,25000
+Wis. Stat. § 943.205,Felony,Theft of trade secrets,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 943.45,Felony/Misdemeanor,Theft of telecommunications service,State Bail Bond,Varies by Classification,25000
+Wis. Stat. § 943.455,Felony/Misdemeanor,Theft of commercial mobile service,State Bail Bond,Varies by Classification,25000
+Wis. Stat. § 943.46,Felony/Misdemeanor,Theft of video service,State Bail Bond,Varies by Classification,25000
+Wis. Stat. § 943.47,Felony/Misdemeanor,Theft of satellite cable programming,State Bail Bond,Varies by Classification,25000
+Wis. Stat. § 943.50,Felony/Misdemeanor,Retail theft,State Bail Bond,Varies by Classification,25000
+Wis. Stat. § 943.61,Felony/Misdemeanor,Theft of library material,State Bail Bond,Varies by Classification,25000
+Wis. Stat. § 943.74,Felony/Misdemeanor,Theft of farm-raised fish,State Bail Bond,Varies by Classification,25000
+Wis. Stat. § 322.121,Misdemeanor,Article 121 — Larceny and wrongful appropriation,Personal Recognizance,Varies by Classification,5000
+Wis. Stat. § 961.573,Felony,Possession of drug paraphernalia,State Bail Bond,Up to 30 Days,100000
+Wis. Stat. § 961.574,Felony,Manufacture or delivery of drug paraphernalia,State Bail Bond,Up to 90 Days,100000
+Wis. Stat. § 961.575,Felony,Delivery of drug paraphernalia to a minor,State Bail Bond,Up to 9 Months,100000
+Wis. Stat. § 941.29,Felony,Possession of a firearm,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 941.23,Misdemeanor,Carrying concealed weapon,Personal Recognizance,Varies by Classification,5000
+Wis. Stat. § 167.30,Misdemeanor,"Use of firearms, etc., near park, etc",Personal Recognizance,Varies by Classification,5000
+Wis. Stat. § 941.235,Misdemeanor,Carrying firearm in public building,Personal Recognizance,Varies by Classification,5000
+Wis. Stat. § 941.2905,Felony,Straw purchasing of firearms,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 941.298,Felony,Firearm silencers,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 948.55,Misdemeanor,Leaving or storing a loaded firearm within the reach or easy access of a child,Personal Recognizance,Varies by Classification,5000
+Wis. Stat. § 948.61,Felony/Misdemeanor,Dangerous weapons other than firearms on school premises,State Bail Bond,Varies by Classification,25000
+Wis. Stat. § 973.123,Felony,Sentence for certain violent offenses,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 29.088,Infraction,Use of poison and explosives,Personal Recognizance,Up to 30 Days,0
+Wis. Stat. § 946.41,Felony/Misdemeanor,Resisting or obstructing officer,State Bail Bond,Varies by Classification,25000
+Wis. Stat. § 940.42,Misdemeanor,Intimidation of witnesses,Personal Recognizance,Varies by Classification,5000
+Wis. Stat. § 940.43,Felony,Intimidation of witnesses,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 946.42,Felony/Misdemeanor,Escape,State Bail Bond,Up to 5 Years,25000
+Wis. Stat. § 946.44,Felony,Assisting or permitting escape,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 946.45,Misdemeanor,Negligently allowing escape,Personal Recognizance,Varies by Classification,5000
+Wis. Stat. § 946.74,Felony/Misdemeanor,Aiding escape from mental institutions,State Bail Bond,Varies by Classification,25000
+Wis. Stat. § 946.49,Felony/Misdemeanor,Bail jumping,State Bail Bond,Varies by Classification,25000
+Wis. Stat. § 946.31,Felony,Perjury,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 942.03,Misdemeanor,Giving false information for publication,Personal Recognizance,Varies by Classification,5000
+Wis. Stat. § 946.48,Felony,Kidnapped or missing persons,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 125.105,Felony,Impersonating an officer,State Bail Bond,Up to 9 Months,100000
+Wis. Stat. § 947.01,Misdemeanor,Disorderly conduct,Personal Recognizance,Varies by Classification,5000
+Wis. Stat. § 945.02,Misdemeanor,Gambling,Personal Recognizance,Varies by Classification,5000
+Wis. Stat. § 945.03,Felony,Commercial gambling,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 945.04,Misdemeanor,Permitting premises to be used for commercial gambling,Personal Recognizance,Varies by Classification,5000
+Wis. Stat. § 945.05,Felony,Dealing in gambling devices,State Bail Bond,Varies by Classification,100000
+Wis. Stat. § 945.07,Misdemeanor,Gambling by participants in contest,Personal Recognizance,Varies by Classification,5000
+Wis. Stat. § 346.04,Misdemeanor,"Obedience to traffic officers, signs and signals",Personal Recognizance,Varies by Classification,5000

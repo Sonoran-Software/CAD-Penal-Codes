@@ -1,47 +1,101 @@
 code,type,title,bondType,jailTime,bondAmount
-(AL)13A-6-1,Felony,Murder,Federal Bail Bond,10-99 Years,500000
-(AL)13A-6-2,Felony,Manslaughter,Federal Bail Bond,2-20 Years,100000
-(AL)13A-6-3,Felony,Criminally Negligent Homicide,State Bail Bond,1-5 Years,50000
-(AL)13A-6-20,Felony,Assault in the First Degree,State Bail Bond,2-20 Years,100000
-(AL)13A-6-21,Felony,Assault in the Second Degree,State Bail Bond,1-10 Years,75000
-(AL)13A-6-22,Misdemeanor,Assault in the Third Degree,Personal Recognizance,Up to 1 Year,5000
-(AL)13A-6-23,Misdemeanor,Reckless Endangerment,Personal Recognizance,Up to 6 Months,2500
-(AL)13A-6-24,Misdemeanor,Menacing,Personal Recognizance,Up to 6 Months,2500
-(AL)13A-6-25,Misdemeanor,Criminal Coercion,Personal Recognizance,Up to 6 Months,2500
-(AL)13A-6-26,Felony,Compelling Street Gang Membership,State Bail Bond,2-10 Years,50000
-(AL)13A-6-30,Felony,Kidnapping in the First Degree,Federal Bail Bond,10-99 Years,250000
-(AL)13A-6-31,Felony,Kidnapping in the Second Degree,State Bail Bond,2-20 Years,100000
-(AL)13A-6-40,Felony,Rape in the First Degree,Federal Bail Bond,10-99 Years,500000
-(AL)13A-6-41,Felony,Rape in the Second Degree,State Bail Bond,2-20 Years,100000
-(AL)13A-6-60,Felony,Sodomy in the First Degree,Federal Bail Bond,10-99 Years,500000
-(AL)13A-6-61,Felony,Sodomy in the Second Degree,State Bail Bond,2-20 Years,100000
-(AL)13A-6-65,Felony,Sexual Abuse in the First Degree,State Bail Bond,1-10 Years,75000
-(AL)13A-6-66,Misdemeanor,Sexual Abuse in the Second Degree,Personal Recognizance,Up to 1 Year,5000
-(AL)13A-6-90,Felony,Stalking in the First Degree,State Bail Bond,1-10 Years,75000
-(AL)13A-6-91,Misdemeanor,Stalking in the Second Degree,Personal Recognizance,Up to 6 Months,2500
-(AL)13A-6-130,Felony,Domestic Violence in the First Degree,State Bail Bond,2-20 Years,100000
-(AL)13A-6-131,Felony,Domestic Violence in the Second Degree,State Bail Bond,1-10 Years,75000
-(AL)13A-6-132,Misdemeanor,Domestic Violence in the Third Degree,Personal Recognizance,Up to 1 Year,5000
-(AL)13A-7-1,Felony,Burglary in the First Degree,Federal Bail Bond,10-99 Years,250000
-(AL)13A-7-2,Felony,Burglary in the Second Degree,State Bail Bond,2-20 Years,100000
-(AL)13A-7-3,Felony,Burglary in the Third Degree,State Bail Bond,1-10 Years,75000
-(AL)13A-7-5,Felony,Arson in the First Degree,Federal Bail Bond,10-99 Years,250000
-(AL)13A-7-6,Felony,Arson in the Second Degree,State Bail Bond,2-20 Years,100000
-(AL)13A-7-7,Misdemeanor,Arson in the Third Degree,Personal Recognizance,Up to 1 Year,5000
-(AL)13A-7-21,Felony,Criminal Mischief in the First Degree,State Bail Bond,1-10 Years,75000
-(AL)13A-7-22,Misdemeanor,Criminal Mischief in the Second Degree,Personal Recognizance,Up to 6 Months,2500
-(AL)13A-7-23,Misdemeanor,Criminal Mischief in the Third Degree,Personal Recognizance,Up to 30 Days,1000
-(AL)13A-7-27,Misdemeanor,Criminal Trespass in the First Degree,Personal Recognizance,Up to 1 Year,5000
-(AL)13A-7-28,Misdemeanor,Criminal Trespass in the Second Degree,Personal Recognizance,Up to 6 Months,2500
-(AL)13A-7-29,Violation,Criminal Trespass in the Third Degree,None,Up to 30 Days,500
-(AL)13A-8-2,Felony,Theft of Property in the First Degree,State Bail Bond,2-20 Years,100000
-(AL)13A-8-3,Felony,Theft of Property in the Second Degree,State Bail Bond,1-10 Years,75000
-(AL)13A-8-4,Misdemeanor,Theft of Property in the Third Degree,Personal Recognizance,Up to 1 Year,5000
-(AL)13A-8-5,Misdemeanor,Theft of Property in the Fourth Degree,Personal Recognizance,Up to 6 Months,2500
-(AL)13A-8-9,Felony,Theft of Services in the First Degree,State Bail Bond,2-20 Years,100000
-(AL)13A-8-10,Felony,Theft of Services in the Second Degree,State Bail Bond,1-10 Years,75000
-(AL)13A-8-11,Misdemeanor,Theft of Services in the Third Degree,Personal Recognizance,Up to 1 Year,5000
-(AL)13A-8-18,Felony,Receiving Stolen Property in the First Degree,State Bail Bond,2-20 Years,100000
-(AL)13A-8-19,Felony,Receiving Stolen Property in the Second Degree,State Bail Bond,1-10 Years,75000
-(AL)13A-8-20,Misdemeanor,Receiving Stolen Property in the Third Degree,Personal Recognizance,Up to 1 Year,5000
-(AL)13A-8-40,Felony,Robbery in the First Degree,Federal Bail Bond,10-99 Years,250000
+Ala. Code § 13A-6-20,Felony,Assault in the First Degree,State Bail Bond,2-20 Years,100000
+Ala. Code § 13A-6-21,Felony,Assault in the Second Degree. (Amended by Act 2026-370),State Bail Bond,1-10 Years,75000
+Ala. Code § 13A-6-22,Misdemeanor,Assault in the Third Degree,Personal Recognizance,Up to 1 Year,5000
+Ala. Code § 13A-6-41,Misdemeanor,Unlawful Imprisonment in the First Degree,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-6-61,Felony,Rape in the First Degree. (Amended by Act 2026-55),State Bail Bond,2-20 Years,100000
+Ala. Code § 13A-6-66,Felony,Sexual Abuse in the First Degree,State Bail Bond,Varies by Classification,250000
+Ala. Code § 13A-6-90,Felony,Stalking in the First Degree,State Bail Bond,1-10 Years,75000
+Ala. Code § 13A-6-91,Felony,Aggravated Stalking in the First Degree,State Bail Bond,Varies by Classification,250000
+Ala. Code § 13A-6-130,Felony,Domestic Violence - First Degree,State Bail Bond,2-20 Years,100000
+Ala. Code § 13A-6-131,Felony,Domestic Violence - Second Degree,State Bail Bond,1-10 Years,75000
+Ala. Code § 13A-6-132,Felony/Misdemeanor,Domestic Violence - Third Degree,State Bail Bond,Varies by Classification,25000
+Ala. Code § 13A-7-2,Misdemeanor,Criminal Trespass in the First Degree,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-7-3,Misdemeanor,Criminal Trespass in the Second Degree,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-7-5,Felony,Burglary in the First Degree,State Bail Bond,10-99 Years,250000
+Ala. Code § 13A-7-6,Felony,Burglary in the Second Degree,State Bail Bond,2-20 Years,100000
+Ala. Code § 13A-7-7,Felony,Burglary in the Third Degree,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-7-21,Felony,Criminal Mischief in the First Degree,State Bail Bond,1-10 Years,75000
+Ala. Code § 13A-7-22,Misdemeanor,Criminal Mischief in the Second Degree,Personal Recognizance,Up to 6 Months,2500
+Ala. Code § 13A-7-23,Misdemeanor,Criminal Mischief in the Third Degree,Personal Recognizance,Up to 30 Days,1000
+Ala. Code § 13A-8-2,Misdemeanor,Theft of Property - Definition,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-8-3,Felony,Theft of Property in the First Degree,State Bail Bond,1-10 Years,75000
+Ala. Code § 13A-8-4,Felony,Theft of Property in the Second Degree,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-8-5,Misdemeanor,Theft of Property in the Fourth Degree,Personal Recognizance,Up to 6 Months,2500
+Ala. Code § 13A-8-9,Misdemeanor,Theft of Lost Property in the Fourth Degree,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-8-10,Misdemeanor,Theft of Services - Definition,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-8-18,Felony,Receiving Stolen Property in the Second Degree,State Bail Bond,2-20 Years,100000
+Ala. Code § 13A-8-19,Misdemeanor,Receiving Stolen Property in the Fourth Degree,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-6-2,Felony,Murder,State Bail Bond,Varies by Classification,500000
+Ala. Code § 13A-6-3,Felony,Manslaughter. (Amended by Act 2026-64),State Bail Bond,Varies by Classification,250000
+Ala. Code § 13A-6-4,Felony/Misdemeanor,Criminally Negligent Homicide. (Amended by Act 2026-64),State Bail Bond,Varies by Classification,250000
+Ala. Code § 13A-6-138,Felony,Domestic Violence by Strangulation or Suffocation,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-6-242,Felony/Misdemeanor,Assault with Bodily Fluids,State Bail Bond,Varies by Classification,25000
+Ala. Code § 13A-6-43,Felony,Kidnapping in the First Degree. (Amended by Act 2026-375),State Bail Bond,Varies by Classification,500000
+Ala. Code § 13A-6-44,Felony,Kidnapping in the Second Degree. (Amended by Act 2026-375),State Bail Bond,Varies by Classification,500000
+Ala. Code § 13A-6-42,Misdemeanor,Unlawful Imprisonment in the Second Degree,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-6-152,Felony,Human Trafficking in the First Degree,State Bail Bond,Varies by Classification,500000
+Ala. Code § 13A-6-153,Felony,Human Trafficking in the Second Degree,State Bail Bond,Varies by Classification,500000
+Ala. Code § 13A-6-90.1,Misdemeanor,Stalking in the Second Degree. (Amended by Act 2026-535),Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-6-91.1,Felony,Aggravated Stalking in the Second Degree,State Bail Bond,Varies by Classification,250000
+Ala. Code § 13A-6-62,Felony,Rape in the Second Degree,State Bail Bond,Varies by Classification,500000
+Ala. Code § 13A-12-191,Felony,Dissemination or Public Display of Child Sexual Abuse Material,State Bail Bond,Varies by Classification,250000
+Ala. Code § 13A-12-192,Felony,Possession and Possession with Intent to Disseminate Child Sexual Abuse Material,State Bail Bond,Varies by Classification,250000
+Ala. Code § 13A-12-196,Felony,Responsible Persons Permitting Children to Engage in Production of Child Sexual Abuse Material Guilty of Class a Felony,State Bail Bond,Varies by Classification,250000
+Ala. Code § 13A-12-197,Felony,Production of Child Sexual Abuse Material,State Bail Bond,Varies by Classification,250000
+Ala. Code § 13A-6-67,Felony/Misdemeanor,Sexual Abuse in the Second Degree,State Bail Bond,Varies by Classification,250000
+Ala. Code § 13A-6-69.1,Felony,Sexual Abuse of a Child Less Than 12 Years Old,State Bail Bond,Varies by Classification,250000
+Ala. Code § 13A-6-68,Felony/Misdemeanor,Indecent Exposure. (Amended by Act 2026-375),State Bail Bond,Varies by Classification,250000
+Ala. Code § 13A-8-41,Felony,Robbery in the First Degree,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-8-42,Felony,Robbery in the Second Degree,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-8-43,Felony,Robbery in the Third Degree,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-8-11,Felony/Misdemeanor,Unauthorized Use of Vehicle,State Bail Bond,Varies by Classification,25000
+Ala. Code § 13A-8-10.1,Felony,Theft of Services in the First Degree,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-8-10.2,Felony,Theft of Services in the Second Degree,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-8-10.25,Felony,Theft of Services in the Third Degree,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-8-10.3,Misdemeanor,Theft of Services in the Fourth Degree,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-8-10.4,Felony,Theft of Trademarks or Trade Secrets,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-8-10.5,Felony/Misdemeanor,Theft of Valor,State Bail Bond,Varies by Classification,25000
+Ala. Code § 13A-8-10.6,Felony/Misdemeanor,Cargo Theft,State Bail Bond,10-20 Years,25000
+Ala. Code § 13A-8-192,Felony,Identity Theft,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-8-2.1,Felony,Aggravated Theft by Deception,State Bail Bond,Varies by Classification,250000
+Ala. Code § 13A-8-2.2,Felony,Aggravated Theft of Employee Retirement Benefits,State Bail Bond,Varies by Classification,250000
+Ala. Code § 13A-8-223,Felony,Retail Theft in the First Degree,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-8-224,Felony,Retail Theft in the Second Degree,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-8-225,Felony/Misdemeanor,Retail Theft in the Third Degree,State Bail Bond,Varies by Classification,25000
+Ala. Code § 13A-8-226,Felony,Organized Retail Theft,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-12-231,Felony,"Trafficking in Cannabis, Cocaine, Illegal Drugs, Amphetamine, Methamphetamine, Synthetic Controlled Substances",State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-12-211,Felony,Unlawful Distribution of Controlled Substances,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-12-217,Felony,Unlawful Manufacture of Controlled Substance in the Second Degree,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-12-218,Felony,Unlawful Manufacture of Controlled Substance in the First Degree,State Bail Bond,Varies by Classification,100000
+Ala. Code § 20-2-143,Felony/Misdemeanor,"Manufacture, Distribution, Possession, or Advertisement of Imitation Controlled Substances Prohibited",State Bail Bond,Varies by Classification,25000
+Ala. Code § 13A-12-212,Felony,Unlawful Possession or Receipt of Controlled Substances,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-12-202,Misdemeanor,Criminal Solicitation to Commit Controlled Substance Crime,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-12-203,Misdemeanor,Attempt to Commit Controlled Substance Crime,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-12-204,Misdemeanor,Criminal Conspiracy to Commit Controlled Substance Crime,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-12-215,Felony,"Sale, Furnishing, Etc., of Controlled Substances by Persons Over Age 18 to Persons Under Age 18",State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-11-59,Misdemeanor,"Possession of Firearms by Persons Participating In, Attending, Etc., Demonstrations at Public Places",Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-11-61.2,Misdemeanor,Possession of Firearms in Certain Places,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-11-61,Felony,"Discharging Firearm, Etc., into Occupied or Unoccupied Building, Etc., Prohibited",State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-11-61.1,Felony,"Discharging Firearm into School Bus, into School Building, or on School Property. (Amended by Act 2026-558)",State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-11-64,Felony,"Alteration, Etc., of Manufacturer’s Number, Etc., of Firearm",State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-11-72,Felony/Misdemeanor,Certain Persons Forbidden to Possess Firearm,State Bail Bond,Varies by Classification,25000
+Ala. Code § 13A-11-72.2,Felony,Firearm Possession Prohibited for Persons Charged with Certain Felony Offenses When Released Pending or During Trial,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-10-195,Felony,"Possession, Distribution, Etc., of Detonator, Explosive, Poison Gas, or Hoax Device by Person Under Indictment or Convicted of Felony",State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-10-197,Misdemeanor,Explosives or Destructive Device or Bacteriological or Biological Weapons Crime - Attempt,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-10-198,Misdemeanor,Explosives or Destructive Device or Bacteriological or Biological Weapons Crime - Conspiracy,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-10-41,Misdemeanor,Resisting Arrest,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-3-28,Misdemeanor,Use of Force in Resisting Arrest Prohibited,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-10-124,Misdemeanor,Tampering with a Witness,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-10-123,Felony,Intimidating a Witness,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-10-129,Misdemeanor,Tampering with Physical Evidence,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-10-31,Felony,Escape in the First Degree,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-10-32,Felony,Escape in the Second Degree,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-10-33,Felony,Escape in the Third Degree,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-10-34,Felony,Permitting or Facilitating Escape in the First Degree,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-10-35,Misdemeanor,Permitting or Facilitating Escape in the Second Degree,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-10-45,Misdemeanor,Hindering Apprehension of Escapee,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-14-1,Felony,Maiming One’s Self to Escape Duty or Obtain Alms,State Bail Bond,Varies by Classification,100000
+Ala. Code § 13A-11-7,Misdemeanor,Disorderly Conduct,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-11-5,Misdemeanor,Unlawful Assembly,Personal Recognizance,Varies by Classification,5000
+Ala. Code § 13A-11-3,Misdemeanor,Riot,Personal Recognizance,Varies by Classification,5000

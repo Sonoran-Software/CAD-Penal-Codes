@@ -1,43 +1,90 @@
 code,type,title,bondType,jailTime,bondAmount
-18 Pa.C.S. § 2501,Felony,Criminal Homicide,Federal Bail Bond,Varies,500000
-18 Pa.C.S. § 2502(a),Felony,Murder of the First Degree,Federal Bail Bond,Life Imprisonment or Death,1000000
-18 Pa.C.S. § 2502(b),Felony,Murder of the Second Degree,Federal Bail Bond,Life Imprisonment,1000000
-18 Pa.C.S. § 2502(c),Felony,Murder of the Third Degree,Federal Bail Bond,Up to 40 Years,750000
-18 Pa.C.S. § 2503,Felony,Voluntary Manslaughter,Federal Bail Bond,Up to 20 Years,500000
-18 Pa.C.S. § 2504,Felony,Involuntary Manslaughter,Federal Bail Bond,Up to 5 Years,250000
-18 Pa.C.S. § 2701,Misdemeanor,Simple Assault,State Bail Bond,Up to 2 Years,10000
-18 Pa.C.S. § 2702,Felony,Aggravated Assault,Federal Bail Bond,Up to 20 Years,500000
-18 Pa.C.S. § 2706,Misdemeanor,Terroristic Threats,State Bail Bond,Up to 5 Years,10000
-18 Pa.C.S. § 2709,Misdemeanor,Harassment,State Bail Bond,Up to 1 Year,5000
-18 Pa.C.S. § 2901,Felony,Kidnapping,Federal Bail Bond,Up to 20 Years,500000
-18 Pa.C.S. § 2903,Felony,False Imprisonment,Federal Bail Bond,Up to 10 Years,250000
-18 Pa.C.S. § 3121,Felony,Rape,Federal Bail Bond,Up to 20 Years,500000
-18 Pa.C.S. § 3123,Felony,Involuntary Deviate Sexual Intercourse,Federal Bail Bond,Up to 20 Years,500000
-18 Pa.C.S. § 3125,Felony,Aggravated Indecent Assault,Federal Bail Bond,Up to 10 Years,250000
-18 Pa.C.S. § 3301,Felony,Arson,Federal Bail Bond,Up to 20 Years,500000
-18 Pa.C.S. § 3304,Misdemeanor,Criminal Mischief,State Bail Bond,Up to 2 Years,10000
-18 Pa.C.S. § 3502,Felony,Burglary,Federal Bail Bond,Up to 20 Years,500000
-18 Pa.C.S. § 3503,Misdemeanor,Criminal Trespass,State Bail Bond,Up to 2 Years,10000
-18 Pa.C.S. § 3701,Felony,Robbery,Federal Bail Bond,Up to 20 Years,500000
-18 Pa.C.S. § 3921,Felony,Theft by Unlawful Taking,Federal Bail Bond,Up to 7 Years,250000
-18 Pa.C.S. § 3925,Felony,Receiving Stolen Property,Federal Bail Bond,Up to 7 Years,250000
-18 Pa.C.S. § 4101,Felony,Forgery,Federal Bail Bond,Up to 10 Years,250000
-18 Pa.C.S. § 4105,Felony,Bad Checks,Federal Bail Bond,Up to 7 Years,250000
-18 Pa.C.S. § 4106,Felony,Access Device Fraud,Federal Bail Bond,Up to 7 Years,250000
-18 Pa.C.S. § 4304,Felony,Endangering Welfare of Children,Federal Bail Bond,Up to 7 Years,250000
-18 Pa.C.S. § 4904,Misdemeanor,Unsworn Falsification to Authorities,State Bail Bond,Up to 2 Years,10000
-18 Pa.C.S. § 4906,Misdemeanor,False Reports to Law Enforcement,State Bail Bond,Up to 2 Years,10000
-18 Pa.C.S. § 4910,Misdemeanor,Tampering with Evidence,State Bail Bond,Up to 2 Years,10000
-18 Pa.C.S. § 4952,Felony,Intimidation of Witnesses or Victims,Federal Bail Bond,Up to 10 Years,250000
-18 Pa.C.S. § 4953,Felony,Retaliation Against Witnesses or Victims,Federal Bail Bond,Up to 10 Years,250000
-18 Pa.C.S. § 5101,Misdemeanor,Obstructing Administration of Law,State Bail Bond,Up to 2 Years,10000
-18 Pa.C.S. § 5104,Misdemeanor,Resisting Arrest,State Bail Bond,Up to 2 Years,10000
-18 Pa.C.S. § 5503,Misdemeanor,Disorderly Conduct,State Bail Bond,Up to 1 Year,5000
-18 Pa.C.S. § 5505,Misdemeanor,Public Drunkenness,State Bail Bond,Up to 90 Days,2500
-18 Pa.C.S. § 5507,Misdemeanor,Obstructing Highways and Other Public Passages,State Bail Bond,Up to 90 Days,2500
-18 Pa.C.S. § 5901,Misdemeanor,Open Lewdness,State Bail Bond,Up to 1 Year,5000
-18 Pa.C.S. § 6105,Felony,Persons Not to Possess Firearms,Federal Bail Bond,Up to 10 Years,250000
-18 Pa.C.S. § 6106,Felony,Firearms Not to be Carried Without a License,Federal Bail Bond,Up to 7 Years,250000
-18 Pa.C.S. § 6110.2,Felony,Possession of Firearm with Altered Manufacturer's Number,Federal Bail Bond,Up to 10 Years,250000
-18 Pa.C.S. § 6301,Misdemeanor,Corruption of Minors,State Bail Bond,Up to 5 Years,10000
-18 Pa.C.S. § 6308,Misdemeanor,"Purchase, Consumption, Possession or Transportation of Liquor or Malt or Brewed Beverages by a Minor",State Bail Bond,Up to 90 Days,2500
+18 Pa.C.S. § 2501,Felony,Criminal homicide,State Bail Bond,Varies,500000
+18 Pa.C.S. § 2503,Felony,Voluntary manslaughter,State Bail Bond,Up to 20 Years,500000
+18 Pa.C.S. § 2504,Felony/Misdemeanor,Involuntary manslaughter,State Bail Bond,Varies by Classification,250000
+18 Pa.C.S. § 2701,Misdemeanor,Simple assault,Personal Recognizance,Up to 2 Years,10000
+18 Pa.C.S. § 2702,Felony,Aggravated assault,State Bail Bond,Up to 20 Years,500000
+18 Pa.C.S. § 2706,Felony/Misdemeanor,Terroristic threats,State Bail Bond,Varies by Classification,25000
+18 Pa.C.S. § 2709,Misdemeanor,Harassment,Personal Recognizance,Up to 1 Year,5000
+18 Pa.C.S. § 2901,Felony,Kidnapping,State Bail Bond,Up to 20 Years,500000
+18 Pa.C.S. § 2903,Felony/Misdemeanor,False imprisonment,State Bail Bond,Varies by Classification,25000
+18 Pa.C.S. § 3121,Felony,Rape,State Bail Bond,Up to 20 Years,500000
+18 Pa.C.S. § 3125,Felony,Aggravated indecent assault,State Bail Bond,Up to 10 Years,250000
+18 Pa.C.S. § 3301,Felony/Misdemeanor,Arson and related offenses,State Bail Bond,Up to 40 Years,25000
+18 Pa.C.S. § 3304,Felony/Misdemeanor,Criminal mischief,State Bail Bond,Varies by Classification,25000
+18 Pa.C.S. § 3502,Felony,Burglary,State Bail Bond,Up to 20 Years,500000
+18 Pa.C.S. § 3503,Felony/Misdemeanor,Criminal trespass,State Bail Bond,Up to 1 Year,25000
+18 Pa.C.S. § 3701,Felony,Robbery,State Bail Bond,Up to 20 Years,500000
+18 Pa.C.S. § 3921,Misdemeanor,Theft by unlawful taking or disposition,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 3925,Misdemeanor,Receiving stolen property,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 4101,Felony/Misdemeanor,Forgery,State Bail Bond,Varies by Classification,25000
+18 Pa.C.S. § 4106,Felony/Misdemeanor,Access device fraud,State Bail Bond,Varies by Classification,25000
+18 Pa.C.S. § 4906,Misdemeanor,False reports to law enforcement authorities,Personal Recognizance,Up to 2 Years,10000
+18 Pa.C.S. § 4910,Misdemeanor,Tampering with or fabricating physical evidence,Personal Recognizance,Up to 2 Years,10000
+18 Pa.C.S. § 4952,Felony/Misdemeanor,Intimidation of witnesses or victims,State Bail Bond,Varies by Classification,25000
+18 Pa.C.S. § 5104,Misdemeanor,Resisting arrest or other law enforcement,Personal Recognizance,Up to 2 Years,10000
+18 Pa.C.S. § 5503,Misdemeanor,Disorderly conduct,Personal Recognizance,Up to 1 Year,5000
+18 Pa.C.S. § 5505,Infraction,Public drunkenness and similar misconduct,Personal Recognizance,Varies by Classification,0
+18 Pa.C.S. § 6105,Felony/Misdemeanor,"Persons not to possess, use, manufacture, control, sell or transfer firearms",State Bail Bond,Varies by Classification,25000
+18 Pa.C.S. § 6106,Felony/Misdemeanor,Firearms not to be carried without a license,State Bail Bond,Varies by Classification,25000
+18 Pa.C.S. § 6110.2,Felony,Possession of firearm with altered manufacturer's number,State Bail Bond,Up to 10 Years,250000
+18 Pa.C.S. § 2507,Felony,Criminal homicide of law enforcement officer,State Bail Bond,Varies by Classification,250000
+18 Pa.C.S. § 2702.1,Felony,Assault of law enforcement officer,State Bail Bond,Up to 40 Years,100000
+18 Pa.C.S. § 2703,Felony,Assault by prisoner,State Bail Bond,Varies by Classification,100000
+18 Pa.C.S. § 2704,Misdemeanor,Assault by life prisoner,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 2712,Misdemeanor,Assault on sports official,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 3126,Felony/Misdemeanor,Indecent assault,State Bail Bond,Varies by Classification,25000
+18 Pa.C.S. § 5549,Felony,"Assault with a biological agent on animal, fowl or honey bees",State Bail Bond,Varies by Classification,100000
+18 Pa.C.S. § 2709.1,Felony/Misdemeanor,Stalking,State Bail Bond,Varies by Classification,25000
+18 Pa.C.S. § 2703.1,Felony,Aggravated harassment by prisoner,State Bail Bond,Varies by Classification,250000
+18 Pa.C.S. § 3122.1,Felony,Statutory sexual assault,State Bail Bond,Up to 40 Years,500000
+18 Pa.C.S. § 3124.1,Felony,Sexual assault,State Bail Bond,Varies by Classification,500000
+18 Pa.C.S. § 3124.2,Felony,Institutional sexual assault,State Bail Bond,Varies by Classification,500000
+18 Pa.C.S. § 3124.3,Felony,"Sexual assault by sports official, volunteer or employee of nonprofit association",State Bail Bond,Varies by Classification,500000
+18 Pa.C.S. § 3027,Felony/Misdemeanor,Promoting prostitution,State Bail Bond,Varies by Classification,250000
+18 Pa.C.S. § 5902,Felony/Misdemeanor,Prostitution and related offenses,State Bail Bond,Varies by Classification,250000
+18 Pa.C.S. § 3702,Felony,Robbery of motor vehicle,State Bail Bond,Varies by Classification,100000
+18 Pa.C.S. § 3903,Felony/Misdemeanor,Grading of theft offenses,State Bail Bond,Varies by Classification,25000
+18 Pa.C.S. § 3922,Misdemeanor,Theft by deception,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 3923,Misdemeanor,Theft by extortion,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 3924,Misdemeanor,"Theft of property lost, mislaid, or delivered by mistake",Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 3926,Misdemeanor,Theft of services,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 3929,Felony/Misdemeanor,Retail theft,State Bail Bond,Varies by Classification,25000
+18 Pa.C.S. § 3929.1,Felony/Misdemeanor,Library theft,State Bail Bond,Varies by Classification,25000
+18 Pa.C.S. § 3929.2,Misdemeanor,Unlawful possession of retail or library theft instruments,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 3930,Felony,Theft of trade secrets,State Bail Bond,Varies by Classification,100000
+18 Pa.C.S. § 3931,Misdemeanor,Theft of unpublished dramas and musical compositions,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 3932,Misdemeanor,Theft of leased property,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 3935.1,Felony/Misdemeanor,Theft of secondary metal,State Bail Bond,Varies by Classification,25000
+18 Pa.C.S. § 3936,Felony/Misdemeanor,Theft of mail,State Bail Bond,Varies by Classification,25000
+18 Pa.C.S. § 7613,Felony,Computer theft,State Bail Bond,Varies by Classification,100000
+18 Pa.C.S. § 3504,Misdemeanor,"Railroad protection, railroad vandalism and interference with transportation facilities",Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 6110.1,Felony,Possession of firearm by minor,State Bail Bond,Varies by Classification,100000
+18 Pa.C.S. § 908,Misdemeanor,Prohibited offensive weapons,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 6106.1,Misdemeanor,Carrying loaded weapons other than firearms,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 5106,Infraction,Failure to report injuries by firearm or criminal act,Personal Recognizance,Varies by Classification,0
+18 Pa.C.S. § 6103,Misdemeanor,Crimes committed with firearms,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 6105.1,Misdemeanor,Restoration of firearm rights for offenses under prior laws of this Commonwealth,Personal Recognizance,Up to 2 Years,5000
+18 Pa.C.S. § 6105.2,Misdemeanor,Relinquishment of firearms and firearm licenses by convicted persons,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 6111,Felony/Misdemeanor,Sale or transfer of firearms,State Bail Bond,Varies by Classification,25000
+18 Pa.C.S. § 3016,Infraction,Obstruction of justice,Personal Recognizance,Varies by Classification,0
+18 Pa.C.S. § 5122,Misdemeanor,Weapons or implements for escape,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 4902,Felony,Perjury,State Bail Bond,Varies by Classification,100000
+18 Pa.C.S. § 4906.1,Misdemeanor,False reports of child abuse,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 4108,Misdemeanor,Commercial bribery and breach of duty to act disinterestedly,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 4701,Felony,Bribery in official and political matters,State Bail Bond,Varies by Classification,100000
+18 Pa.C.S. § 5501,Felony,Riot,State Bail Bond,Varies by Classification,100000
+18 Pa.C.S. § 5506,Misdemeanor,Loitering and prowling at night time,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 5510,Misdemeanor,Abuse of corpse,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 2102,Misdemeanor,Desecration of flag,Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 5509,Misdemeanor,"Desecration, theft or sale of venerated objects",Personal Recognizance,Varies by Classification,5000
+18 Pa.C.S. § 5513,Misdemeanor,"Gambling devices, gambling, etc",Personal Recognizance,Varies by Classification,5000
+75 Pa.C.S. § 3735,Felony,Homicide by vehicle while driving under influence,State Bail Bond,Varies by Classification,100000
+75 Pa.C.S. § 3735.1,Felony,Aggravated assault by vehicle while driving under the influence,State Bail Bond,Varies by Classification,250000
+75 Pa.C.S. § 3736,Misdemeanor,Reckless driving,Personal Recognizance,Varies by Classification,5000
+75 Pa.C.S. § 3714,Infraction,Careless driving,Personal Recognizance,Varies by Classification,0
+75 Pa.C.S. § 3733,Felony/Misdemeanor,Fleeing or attempting to elude police officer,State Bail Bond,Varies by Classification,25000
+75 Pa.C.S. § 1543,Misdemeanor,Driving while operating privilege is suspended or revoked,Personal Recognizance,Varies by Classification,5000
+75 Pa.C.S. § 1543.1,Infraction,Driving while operating privilege is suspended for certain other offenses,Personal Recognizance,Varies by Classification,0
+75 Pa.C.S. § 3367,Felony,Racing on highways and trafficways,State Bail Bond,Up to 6 Months,100000
+75 Pa.C.S. § 3345.1,Misdemeanor,Automated enforcement of failure to stop for school bus with flashing red lights,Personal Recognizance,Varies by Classification,5000

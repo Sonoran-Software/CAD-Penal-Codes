@@ -1,46 +1,101 @@
 code,type,title,bondType,jailTime,bondAmount
-G.S. 14-17,Felony,First Degree Murder,No Bail,Life Without Parole,0
-G.S. 14-18,Felony,Second Degree Murder,No Bail,Up to Life,0
-G.S. 14-27.21,Felony,First Degree Forcible Rape,Cash Bail,Up to 40 Years,500000
-G.S. 14-27.22,Felony,Second Degree Forcible Rape,Cash Bail,Up to 25 Years,400000
-G.S. 14-27.26,Felony,First Degree Sexual Offense,Cash Bail,Up to 40 Years,500000
-G.S. 14-27.27,Felony,Second Degree Sexual Offense,Cash Bail,Up to 25 Years,400000
-G.S. 14-39,Felony,Kidnapping First Degree,Cash Bail,Up to 30 Years,300000
-G.S. 14-39,Felony,Kidnapping Second Degree,Cash Bail,Up to 20 Years,200000
-G.S. 14-32,Felony,Assault with Deadly Weapon with Intent to Kill Inflicting Serious Injury,Cash Bail,Up to 20 Years,200000
-G.S. 14-33,Misdemeanor,Simple Assault,Recognizance,Up to 1 Year,5000
-G.S. 14-34.1,Felony,Discharging Firearm into Occupied Property,Cash Bail,Up to 10 Years,100000
-G.S. 14-51,Felony,First Degree Burglary,Cash Bail,Up to 30 Years,300000
-G.S. 14-54,Felony,Breaking or Entering Buildings,Cash Bail,Up to 10 Years,100000
-G.S. 14-56,Felony,Breaking or Entering Motor Vehicles,Cash Bail,Up to 5 Years,50000
-G.S. 14-58,Felony,Arson First Degree,Cash Bail,Up to 30 Years,300000
-G.S. 14-59,Felony,Arson Second Degree,Cash Bail,Up to 25 Years,250000
-G.S. 14-62,Felony,Burning Personal Property,Cash Bail,Up to 10 Years,100000
-G.S. 14-71,Felony,Receiving Stolen Goods,Cash Bail,Up to 5 Years,50000
-G.S. 14-72,Felony,"Larceny of Property Over $1,000",Cash Bail,Up to 10 Years,100000
-G.S. 14-72,Misdemeanor,"Larceny of Property $1,000 or Less",Recognizance,Up to 1 Year,5000
-G.S. 14-100,Felony,Obtaining Property by False Pretenses,Cash Bail,Up to 10 Years,100000
-G.S. 14-118,Felony,Embezzlement,Cash Bail,Up to 10 Years,100000
-G.S. 14-190.16,Felony,First Degree Sexual Exploitation of a Minor,Cash Bail,Up to 20 Years,200000
-G.S. 14-190.17,Felony,Second Degree Sexual Exploitation of a Minor,Cash Bail,Up to 15 Years,150000
-G.S. 14-190.18,Felony,Third Degree Sexual Exploitation of a Minor,Cash Bail,Up to 10 Years,100000
-G.S. 14-196,Misdemeanor,Harassing Phone Calls,Recognizance,Up to 1 Year,5000
-G.S. 14-223,Misdemeanor,Resisting Public Officer,Recognizance,Up to 1 Year,5000
-G.S. 14-225,Misdemeanor,False Report to Law Enforcement,Recognizance,Up to 1 Year,5000
-G.S. 14-269,Felony,Carrying Concealed Weapon Without Permit,Cash Bail,Up to 5 Years,50000
-G.S. 14-269.2,Felony,Weapons on Campus or Educational Property,Cash Bail,Up to 7 Years,70000
-G.S. 14-277.1,Misdemeanor,Communicating Threats,Recognizance,Up to 1 Year,5000
-G.S. 14-288.4,Misdemeanor,Disorderly Conduct,Recognizance,Up to 1 Year,5000
-G.S. 14-288.6,Felony,Inciting to Riot,Cash Bail,Up to 10 Years,100000
-G.S. 14-318.2,Misdemeanor,Child Abuse,Recognizance,Up to 1 Year,5000
-G.S. 14-318.4,Felony,Child Abuse Inflicting Serious Injury,Cash Bail,Up to 10 Years,100000
-G.S. 14-360,Misdemeanor,Cruelty to Animals,Recognizance,Up to 1 Year,5000
-G.S. 14-401.11,Felony,Poisoning Food or Drink,Cash Bail,Up to 20 Years,200000
-G.S. 14-401.14,Felony,Willfully Burning Cross on Property of Another,Cash Bail,Up to 5 Years,50000
-G.S. 14-401.20,Felony,Identity Theft,Cash Bail,Up to 5 Years,50000
-G.S. 14-415.21,Felony,Carrying Concealed Handgun Without Permit,Cash Bail,Up to 5 Years,50000
-G.S. 14-415.26,Felony,Carrying Concealed Handgun While Consuming Alcohol,Cash Bail,Up to 5 Years,50000
-G.S. 14-415.27,Felony,Carrying Concealed Handgun in Prohibited Areas,Cash Bail,Up to 5 Years,50000
-G.S. 20-138.1,Misdemeanor,"Driving While Impaired (First Offense)",Recognizance,Up to 1 Year,5000
-G.S. 20-138.5,Felony,"Driving While Impaired (Habitual)",Cash Bail,Up to 5 Years,50000
-G.S. 20-141.4,Felony,Felony Death by Vehicle,Cash Bail,Up to 10 Years,100000
+G.S. § 14-17,Felony,Murder in the first and second degree defined,State Bail Bond,Life Without Parole,0
+G.S. § 14-27.21,Felony,First-degree forcible rape,State Bail Bond,Up to 40 Years,500000
+G.S. § 14-27.22,Felony,Second-degree forcible rape,State Bail Bond,Up to 25 Years,400000
+G.S. § 14-27.26,Felony,First-degree forcible sexual offense,State Bail Bond,Up to 40 Years,500000
+G.S. § 14-27.27,Felony,Second-degree forcible sexual offense,State Bail Bond,Up to 25 Years,400000
+G.S. § 14-39,Felony,Kidnapping,State Bail Bond,Up to 30 Years,300000
+G.S. § 14-32,Misdemeanor,Felonious assault with deadly weapon with intent to kill or inflicting serious injury,Personal Recognizance,Varies by Classification,5000
+G.S. § 14-33,Misdemeanor,"Misdemeanor assaults, batteries, and affrays, simple and aggravated",Personal Recognizance,Up to 1 Year,5000
+G.S. § 14-34.1,Felony,Discharging certain barreled weapons or a firearm into occupied property,State Bail Bond,Up to 10 Years,100000
+G.S. § 14-51,Felony,First and second degree burglary,State Bail Bond,Up to 30 Years,300000
+G.S. § 14-54,Felony/Misdemeanor,Breaking or entering buildings generally,State Bail Bond,Varies by Classification,25000
+G.S. § 14-56,Felony,"Breaking or entering into or breaking out of railroad cars, motor vehicles, trailers, aircraft, boats, or other watercraft",State Bail Bond,Up to 5 Years,50000
+G.S. § 14-58,Felony,Punishment for arson,State Bail Bond,Up to 30 Years,300000
+G.S. § 14-62,Misdemeanor,Burning of certain buildings,Personal Recognizance,Varies by Classification,5000
+G.S. § 14-71,Felony,Receiving stolen goods,State Bail Bond,Up to 5 Years,50000
+G.S. § 14-72,Felony/Misdemeanor,Larceny of property,State Bail Bond,Varies by Classification,25000
+G.S. § 14-100,Felony,Obtaining property by false pretenses,State Bail Bond,Up to 10 Years,100000
+G.S. § 14-190.16,Felony,First degree sexual exploitation of a minor,State Bail Bond,Up to 20 Years,200000
+G.S. § 14-190.17,Felony,Second degree sexual exploitation of a minor,State Bail Bond,Up to 15 Years,150000
+G.S. § 14-196,Misdemeanor,"Using profane, indecent or threatening language to any person over telephone",Personal Recognizance,Up to 1 Year,5000
+G.S. § 14-223,Felony/Misdemeanor,Resisting officers,State Bail Bond,Varies by Classification,25000
+G.S. § 14-225,Felony/Misdemeanor,False reports to law enforcement agencies or officers,State Bail Bond,Varies by Classification,25000
+G.S. § 14-269,Felony/Misdemeanor,Carrying concealed weapons,State Bail Bond,Varies by Classification,25000
+G.S. § 14-269.2,Felony/Misdemeanor,Weapons on campus or other educational property,State Bail Bond,Varies by Classification,25000
+G.S. § 14-277.1,Misdemeanor,Communicating threats,Personal Recognizance,Up to 1 Year,5000
+G.S. § 14-288.4,Felony/Misdemeanor,Disorderly conduct,State Bail Bond,Varies by Classification,25000
+G.S. § 14-318.2,Misdemeanor,Child abuse a misdemeanor,Personal Recognizance,Up to 1 Year,5000
+G.S. § 14-318.4,Felony,Child abuse a felony,State Bail Bond,Up to 10 Years,100000
+G.S. § 14-360,Felony/Misdemeanor,Cruelty to animals,State Bail Bond,Varies by Classification,25000
+G.S. § 14-401.11,Felony,Distribution of certain food or beverage prohibited,State Bail Bond,Up to 20 Years,200000
+G.S. § 20-138.1,Misdemeanor,Impaired driving,Personal Recognizance,Up to 1 Year,5000
+G.S. § 20-138.5,Misdemeanor,Habitual impaired driving,Personal Recognizance,Varies by Classification,5000
+G.S. § 20-141.4,Felony/Misdemeanor,Felony and misdemeanor death by vehicle,State Bail Bond,Varies by Classification,25000
+G.S. § 14-23.2,Felony,Murder of an unborn child,State Bail Bond,Varies by Classification,500000
+G.S. § 14-23.3,Felony,Voluntary manslaughter of an unborn child,State Bail Bond,Varies by Classification,250000
+G.S. § 14-23.4,Felony,Involuntary manslaughter of an unborn child,State Bail Bond,Varies by Classification,250000
+G.S. § 14-34.2,Felony,"Assault with a firearm or other deadly weapon upon governmental officers or employees, company police officers, or campus police officers",State Bail Bond,Varies by Classification,250000
+G.S. § 14-32.5,Misdemeanor,Misdemeanor crime of domestic violence,Personal Recognizance,Varies by Classification,5000
+G.S. § 14-32.6,Felony,Habitual domestic violence,State Bail Bond,Varies by Classification,100000
+G.S. § 14-16.6,Felony,"Assault on executive, legislative, court, or local elected officers",State Bail Bond,Varies by Classification,100000
+G.S. § 14-163.1,Felony/Misdemeanor,"Assaulting a law enforcement agency animal, an assistance animal, or a search and rescue animal",State Bail Bond,Varies by Classification,25000
+G.S. § 14-23.5,Felony,Assault inflicting serious bodily injury on an unborn child,State Bail Bond,Varies by Classification,100000
+G.S. § 14-288.9,Felony,Assault upon emergency personnel,State Bail Bond,Varies by Classification,100000
+G.S. § 14-32.1,Felony/Misdemeanor,Assaults on individuals with a disability,State Bail Bond,Varies by Classification,25000
+G.S. § 14-32.4,Felony,Assault inflicting serious bodily injury,State Bail Bond,Varies by Classification,100000
+G.S. § 14-33.2,Felony,Habitual misdemeanor assault,State Bail Bond,Varies by Classification,100000
+G.S. § 14-34,Misdemeanor,Assaulting by pointing gun,Personal Recognizance,Varies by Classification,5000
+G.S. § 14-34.5,Felony,"Assault with a firearm on a law enforcement, probation, or parole officer, or on a member of the North Carolina National Guard, or on a person employed at a State or local detention facility",State Bail Bond,Varies by Classification,100000
+G.S. § 14-34.6,Felony,"Assault or affray on a firefighter, an emergency medical technician, medical responder, and medical practice and hospital personnel",State Bail Bond,Varies by Classification,100000
+G.S. § 14-34.7,Felony,"Certain assaults on a law enforcement, probation, or parole officer, or on a member of the North Carolina National Guard, or on a person employed at a State or local detention facility",State Bail Bond,Varies by Classification,100000
+G.S. § 14-86.7,Misdemeanor,Damage to property during organized retail theft,Personal Recognizance,Varies by Classification,5000
+G.S. § 14-23.6,Misdemeanor,Battery on an unborn child,Personal Recognizance,Varies by Classification,5000
+G.S. § 14-27.33,Misdemeanor,Sexual battery,Personal Recognizance,Varies by Classification,5000
+G.S. § 14-27.23,Felony,Statutory rape of a child by an adult,State Bail Bond,Varies by Classification,500000
+G.S. § 14-27.24,Felony,First-degree statutory rape,State Bail Bond,Varies by Classification,500000
+G.S. § 14-27.25,Felony,Statutory rape of person who is 15 years of age or younger,State Bail Bond,Varies by Classification,500000
+G.S. § 14-190.9,Felony/Misdemeanor,Indecent exposure,State Bail Bond,Varies by Classification,250000
+G.S. § 14-204,Misdemeanor,Prostitution,Personal Recognizance,Varies by Classification,5000
+G.S. § 14-205.1,Felony,Solicitation of prostitution,State Bail Bond,Varies by Classification,250000
+G.S. § 14-205.3,Felony,Promoting prostitution,State Bail Bond,Varies by Classification,250000
+G.S. § 14-87,Felony,Robbery with firearms or other dangerous weapons,State Bail Bond,Varies by Classification,100000
+G.S. § 14-88,Felony,Train robbery,State Bail Bond,Varies by Classification,100000
+G.S. § 14-7.26,Felony,Habitual breaking and entering status offender,State Bail Bond,Varies by Classification,100000
+G.S. § 14-113.20,Felony,Identity theft,State Bail Bond,Varies by Classification,100000
+G.S. § 14-113.9,Infraction,Financial transaction card theft,Personal Recognizance,Varies by Classification,0
+G.S. § 14-118.5,Misdemeanor,Theft of cable television service,Personal Recognizance,Varies by Classification,5000
+G.S. § 14-86.6,Felony,Organized retail theft,State Bail Bond,Varies by Classification,100000
+G.S. § 14-135,Felony,Larceny of timber,State Bail Bond,Varies by Classification,100000
+G.S. § 14-70,Felony,Distinctions between grand and petit larceny abolished,State Bail Bond,Varies by Classification,100000
+G.S. § 14-72.11,Felony,Larceny from a merchant,State Bail Bond,Varies by Classification,100000
+G.S. § 14-72.12,Felony/Misdemeanor,Larceny of gift cards,State Bail Bond,Varies by Classification,25000
+G.S. § 14-72.5,Misdemeanor,Larceny of motor fuel,Personal Recognizance,Varies by Classification,5000
+G.S. § 14-72.8,Felony,Felony larceny of motor vehicle parts,State Bail Bond,Varies by Classification,100000
+G.S. § 14-72.9,Felony,Larceny of law enforcement equipment,State Bail Bond,Varies by Classification,100000
+G.S. § 14-74,Felony,Larceny by servants and other employees,State Bail Bond,Varies by Classification,100000
+G.S. § 14-75,Felony,Larceny of chose in action,State Bail Bond,Varies by Classification,100000
+G.S. § 14-77,Misdemeanor,"Larceny, concealment or destruction of wills",Personal Recognizance,Varies by Classification,5000
+G.S. § 14-78,Felony,"(Effective until December 1, 2026) Larceny of ungathered crops",State Bail Bond,Varies by Classification,100000
+G.S. § 14-79.1,Felony,Larceny of pine needles or pine straw,State Bail Bond,Varies by Classification,100000
+G.S. § 14-81,Felony,"Larceny of horses, mules, swine, cattle, or dogs",State Bail Bond,Varies by Classification,100000
+G.S. § 14-83.1,Misdemeanor,Fixtures subject to larceny,Personal Recognizance,Varies by Classification,5000
+G.S. § 14-18.4,Felony,Death by distribution of certain controlled substances,State Bail Bond,Varies by Classification,250000
+G.S. § 14-258.1,Felony/Misdemeanor,"Furnishing poison, controlled substances, deadly weapons, cartridges, ammunition or alcoholic beverages to inmates of charitable, mental or penal institutions or local confinement facilities",State Bail Bond,Varies by Classification,250000
+G.S. § 14-318.7,Felony,Exposing a child to a controlled substance,State Bail Bond,Varies by Classification,100000
+G.S. § 90-113.22,Misdemeanor,Possession of drug paraphernalia,Personal Recognizance,Varies by Classification,5000
+G.S. § 90-113.22A,Misdemeanor,Possession of marijuana drug paraphernalia,Personal Recognizance,Varies by Classification,5000
+G.S. § 90-113.23,Felony/Misdemeanor,Manufacture or delivery of drug paraphernalia,State Bail Bond,Varies by Classification,25000
+G.S. § 90-113.24,Misdemeanor,Advertisement of drug paraphernalia,Personal Recognizance,Varies by Classification,5000
+G.S. § 14-269.8,Felony,Purchase or possession of firearms by person subject to domestic violence order prohibited,State Bail Bond,Varies by Classification,100000
+G.S. § 14-415.1,Felony,"Possession of firearms, etc., by felon prohibited",State Bail Bond,Varies by Classification,100000
+G.S. § 14-415.3,Felony,Possession of a firearm or weapon of mass destruction by persons acquitted of certain crimes by reason of insanity or persons determined to be incapable to proceed prohibited,State Bail Bond,Varies by Classification,100000
+G.S. § 14-288.21,Felony,"Unlawful manufacture, assembly, possession, storage, transportation, sale, purchase, delivery, or acquisition of a nuclear, biological, or chemical weapon of mass destruction",State Bail Bond,Varies by Classification,100000
+G.S. § 14-288.22,Felony,"Unlawful use of a nuclear, biological, or chemical weapon of mass destruction",State Bail Bond,Varies by Classification,100000
+G.S. § 14-269.3,Misdemeanor,Carrying weapons into assemblies and establishments where alcoholic beverages are sold and consumed,Personal Recognizance,Varies by Classification,5000
+G.S. § 14-315.1,Misdemeanor,Storage of firearms to protect minors,Personal Recognizance,Varies by Classification,5000
+G.S. § 14-315.2,Misdemeanor,Warning upon sale or transfer of firearm to protect minor,Personal Recognizance,Varies by Classification,5000
+G.S. § 14-316,Misdemeanor,Permitting young children to use dangerous firearms,Personal Recognizance,Varies by Classification,5000
+G.S. § 14-277.5,Felony,Making a false report concerning mass violence on educational property,State Bail Bond,Varies by Classification,100000
+G.S. § 14-69.1,Felony,Making a false report concerning destructive device,State Bail Bond,Varies by Classification,100000
+G.S. § 14-226,Felony,Intimidating or interfering with witnesses,State Bail Bond,Varies by Classification,100000

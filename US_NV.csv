@@ -1,49 +1,97 @@
 code,type,title,bondType,jailTime,bondAmount
-NRS 200.010,Felony,Murder,Federal Bail Bond,25-Life,1000000
-NRS 200.030,Felony,First Degree Murder,Federal Bail Bond,Life without Parole,2000000
-NRS 200.040,Felony,Second Degree Murder,Federal Bail Bond,25-Life,1000000
-NRS 200.050,Felony,Voluntary Manslaughter,Federal Bail Bond,1-10 Years,500000
-NRS 200.070,Felony,Involuntary Manslaughter,Federal Bail Bond,1-4 Years,250000
-NRS 200.080,Felony,Kidnapping,Federal Bail Bond,5-Life,1000000
-NRS 200.310,Felony,First Degree Kidnapping,Federal Bail Bond,15-Life,1500000
-NRS 200.330,Felony,Second Degree Kidnapping,Federal Bail Bond,2-15 Years,750000
-NRS 200.366,Felony,Sexual Assault,Federal Bail Bond,10-Life,1000000
-NRS 200.380,Felony,Robbery,Federal Bail Bond,2-15 Years,500000
-NRS 200.400,Felony,Battery with Intent to Kill,Federal Bail Bond,2-20 Years,750000
-NRS 200.481,Felony,Battery with Substantial Bodily Harm,Federal Bail Bond,1-15 Years,500000
-NRS 200.508,Felony,Child Abuse,Federal Bail Bond,2-Life,1000000
-NRS 200.5099,Felony,Abuse of Older or Vulnerable Person,Federal Bail Bond,2-20 Years,750000
-NRS 202.257,Felony,Possession of Firearm Under Influence,Federal Bail Bond,1-6 Years,250000
-NRS 202.260,Felony,Discharging Firearm at Structure or Vehicle,Federal Bail Bond,1-10 Years,500000
-NRS 202.275,Felony,Possession of Short-Barreled Rifle or Shotgun,Federal Bail Bond,1-6 Years,250000
-NRS 202.290,Felony,Aiming Firearm at Human Being,Federal Bail Bond,1-6 Years,250000
-NRS 202.300,Felony,Use of Firearm by Child Under 18,Federal Bail Bond,1-6 Years,250000
-NRS 205.060,Felony,Burglary,Federal Bail Bond,1-10 Years,500000
-NRS 205.067,Felony,Home Invasion,Federal Bail Bond,1-10 Years,500000
-NRS 205.075,Felony,Possession of Burglary Tools,Federal Bail Bond,1-5 Years,250000
-NRS 205.220,Felony,Grand Larceny,Federal Bail Bond,1-10 Years,500000
-NRS 205.228,Felony,Theft of Motor Vehicle,Federal Bail Bond,1-10 Years,500000
-NRS 205.270,Felony,Embezzlement,Federal Bail Bond,1-10 Years,500000
-NRS 205.273,Felony,Possession of Stolen Property,Federal Bail Bond,1-10 Years,500000
-NRS 205.300,Felony,Extortion,Federal Bail Bond,1-10 Years,500000
-NRS 205.380,Felony,Obtaining Money Under False Pretenses,Federal Bail Bond,1-10 Years,500000
-NRS 205.445,Felony,Defrauding an Innkeeper,Federal Bail Bond,1-4 Years,250000
-NRS 205.460,Felony,Unlawful Use of Credit Card,Federal Bail Bond,1-4 Years,250000
-NRS 205.465,Felony,Identity Theft,Federal Bail Bond,1-20 Years,750000
-NRS 205.473,Felony,Computer Crime,Federal Bail Bond,1-10 Years,500000
-NRS 205.760,Felony,Possession of Document or Personal Identifying Information to Establish False Status or Identity,Federal Bail Bond,1-20 Years,750000
-NRS 207.010,Felony,Habitual Criminal,Federal Bail Bond,5-Life,1000000
-NRS 207.012,Felony,Habitual Felon,Federal Bail Bond,5-Life,1000000
-NRS 207.014,Felony,Habitually Fraudulent Felon,Federal Bail Bond,5-Life,1000000
-NRS 453.336,Felony,Possession of Controlled Substance,Federal Bail Bond,1-4 Years,250000
-NRS 453.337,Felony,Possession of Controlled Substance with Intent to Sell,Federal Bail Bond,1-6 Years,500000
-NRS 453.338,Felony,Trafficking in Controlled Substances,Federal Bail Bond,1-20 Years,750000
-NRS 453.401,Felony,Unlawful Distribution of Controlled Substance,Federal Bail Bond,1-15 Years,500000
-NRS 453.411,Felony,Unlawful Possession of Drug Paraphernalia,Federal Bail Bond,1-4 Years,250000
-NRS 484C.110,Misdemeanor,Driving Under the Influence (DUI),State Bail Bond,2 Days - 6 Months,10000
-NRS 484C.430,Felony,Third DUI Offense,Federal Bail Bond,1-6 Years,500000
-NRS 484E.010,Misdemeanor,Hit and Run - Property Damage,State Bail Bond,30 Days - 6 Months,10000
-NRS 484E.020,Felony,Hit and Run - Injury or Death,Federal Bail Bond,2-20 Years,750000
-NRS 487.040,Felony,Possession of Stolen Vehicle,Federal Bail Bond,1-10 Years,500000
-NRS 487.100,Felony,Altering or Removing VIN,Federal Bail Bond,1-6 Years,250000
-NRS 616D.200,Felony,Workers' Compensation Fraud,Federal Bail Bond,1-4 Years,250000
+Nev. Rev. Stat. § 200.010,Infraction,“Murder” defined,Personal Recognizance,Varies by Classification,0
+Nev. Rev. Stat. § 200.030,Felony,Degrees of murder,State Bail Bond,Life without Parole,2000000
+Nev. Rev. Stat. § 200.050,Felony,“Voluntary manslaughter” defined,State Bail Bond,1-10 Years,500000
+Nev. Rev. Stat. § 200.070,Felony,“Involuntary manslaughter” defined,State Bail Bond,1-4 Years,250000
+Nev. Rev. Stat. § 200.330,Felony,Kidnapping in second degree: Penalties,State Bail Bond,2-15 Years,750000
+Nev. Rev. Stat. § 200.366,Felony,Sexual assault: Definition,State Bail Bond,10-Life,1000000
+Nev. Rev. Stat. § 202.257,Misdemeanor,"Possession of firearm when under influence of alcohol, controlled substance or other intoxicating substance",Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 202.290,Misdemeanor,Aiming firearm at human being,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 202.300,Felony/Misdemeanor,Use or possession of firearm by child under age of 18 years,State Bail Bond,Up to 6 Years,25000
+Nev. Rev. Stat. § 171.060,Felony,"Burglary, robbery, larceny or embezzlement: Venue when property is taken in one county and brought into another",State Bail Bond,1-10 Years,500000
+Nev. Rev. Stat. § 205.075,Felony,Burglary with explosives,State Bail Bond,1-5 Years,250000
+Nev. Rev. Stat. § 205.220,Misdemeanor,Grand larceny: Definition,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 205.228,Felony,Grand larceny of motor vehicle,State Bail Bond,1-10 Years,500000
+Nev. Rev. Stat. § 205.445,Felony,"Defrauding proprietor of hotel, inn, restaurant, motel or similar establishment",State Bail Bond,1-4 Years,250000
+Nev. Rev. Stat. § 207.014,Felony,Habitually fraudulent felons: Definition,State Bail Bond,5-Life,1000000
+Nev. Rev. Stat. § 636.338,Misdemeanor,Review and investigation of complaint relating to prescriptions for certain controlled substances,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 453.411,Misdemeanor,Unlawful use of controlled substance,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 206.010,Misdemeanor,Destruction or damage of property by unlawful assembly,Personal Recognizance,30 Days - 6 Months,10000
+Nev. Rev. Stat. § 200.040,Felony,“Manslaughter” defined,State Bail Bond,Varies by Classification,250000
+Nev. Rev. Stat. § 200.080,Felony,Punishment for voluntary manslaughter,State Bail Bond,Up to 10 Years,250000
+Nev. Rev. Stat. § 200.090,Felony,Punishment for involuntary manslaughter,State Bail Bond,Varies by Classification,250000
+Nev. Rev. Stat. § 200.120,Felony,“Justifiable homicide” defined,State Bail Bond,Varies by Classification,250000
+Nev. Rev. Stat. § 200.160,Felony,Additional cases of justifiable homicide,State Bail Bond,Varies by Classification,250000
+Nev. Rev. Stat. § 200.485,Felony/Misdemeanor,Battery which constitutes domestic violence: Penalties,State Bail Bond,Up to 6 Months,25000
+Nev. Rev. Stat. § 200.490,Misdemeanor,Provoking assault: Penalty,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 200.320,Felony,Kidnapping in first degree: Penalties,State Bail Bond,Varies by Classification,500000
+Nev. Rev. Stat. § 200.575,Felony/Misdemeanor,Stalking: Definitions,State Bail Bond,Up to 5 Years,25000
+Nev. Rev. Stat. § 200.571,Misdemeanor,Harassment: Definition,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 201.353,Misdemeanor,Unlawful for prostitute to engage in prostitution or solicitation for prostitution except in licensed house of prostitution: Penalty,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 201.354,Felony/Misdemeanor,Unlawful for customer to engage in prostitution or solicitation for prostitution except in licensed house of prostitution: Criminal penalties,State Bail Bond,Up to 6 Years,250000
+Nev. Rev. Stat. § 201.360,Felony,Placing person in house of prostitution,State Bail Bond,Varies by Classification,250000
+Nev. Rev. Stat. § 201.390,Misdemeanor,Property on principal business streets not to be rented for purposes of prostitution,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 201.395,Misdemeanor,Advancing prostitution: Definition,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 201.430,Infraction,Unlawful advertising of prostitution,Personal Recognizance,Up to 6 Months,0
+Nev. Rev. Stat. § 201.440,Infraction,Unlawful to permit illegal advertising of houses of prostitution,Personal Recognizance,Up to 6 Months,0
+Nev. Rev. Stat. § 207.203,Misdemeanor,Unlawful trespass upon licensed gaming establishment by person previously convicted of certain offenses relating to prostitution or solicitation for prostitution,Personal Recognizance,Up to 6 Months,5000
+Nev. Rev. Stat. § 205.270,Felony,Penalty for taking property from person of another under circumstances not amounting to robbery,State Bail Bond,Varies by Classification,100000
+Nev. Rev. Stat. § 205.060,Felony,"Residential burglary, burglary of a business, burglary of a motor vehicle and burglary of a structure: Definitions",State Bail Bond,Up to 10 Years,100000
+Nev. Rev. Stat. § 205.222,Felony,Grand larceny: Penalties,State Bail Bond,Up to 10 Years,100000
+Nev. Rev. Stat. § 205.226,Felony,Grand larceny of firearm,State Bail Bond,Up to 10 Years,100000
+Nev. Rev. Stat. § 205.08345,Felony,Organized retail theft,State Bail Bond,Varies by Classification,100000
+Nev. Rev. Stat. § 205.267,Felony/Misdemeanor,Penalty for theft of scrap metal or utility property,State Bail Bond,Up to 10 Years,25000
+Nev. Rev. Stat. § 205.970,Felony,"Unlawful possession, manufacture, sale or distribution of theft detection shielding device or theft detection device deactivator",State Bail Bond,Varies by Classification,100000
+Nev. Rev. Stat. § 205.975,Felony,Mail theft,State Bail Bond,Varies by Classification,100000
+Nev. Rev. Stat. § 205.240,Misdemeanor,Petit larceny,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 205.312,Felony,Inference of embezzlement for willful or intentional failure to return leased or rented vehicle to owner,State Bail Bond,Varies by Classification,100000
+Nev. Rev. Stat. § 206.140,Misdemeanor,Nuisance in building,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 207.200,Misdemeanor,Unlawful trespass upon land,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 207.204,Felony,Jumping or removal from fixed structure by parachute or other airborne means or assisting another person in doing so deemed to be trespass,State Bail Bond,Varies by Classification,100000
+Nev. Rev. Stat. § 205.090,Felony,"Forgery of conveyances, negotiable instruments, stock certificates, wills and other instruments",State Bail Bond,Varies by Classification,100000
+Nev. Rev. Stat. § 205.095,Misdemeanor,Other acts constituting forgery,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 205.110,Misdemeanor,Uttering forged instruments: Forgery,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 205.120,Felony,False certificate to certain instruments punishable as forgery,State Bail Bond,Varies by Classification,100000
+Nev. Rev. Stat. § 205.175,Felony/Misdemeanor,Counterfeiting seals,State Bail Bond,Varies by Classification,25000
+Nev. Rev. Stat. § 205.46513,Felony,Establishing or possessing financial forgery laboratory unlawful,State Bail Bond,Up to 20 Years,100000
+Nev. Rev. Stat. § 205.740,Felony,Forgery of credit card or debit card,State Bail Bond,Varies by Classification,100000
+Nev. Rev. Stat. § 205.965,Felony,"Unlawful possession, making, altering, forgery or counterfeiting of sales receipt or inventory pricing label",State Bail Bond,Varies by Classification,100000
+Nev. Rev. Stat. § 453.3385,Misdemeanor,"Trafficking in controlled substances: Flunitrazepam, gamma-hydroxybutyrate and schedule I or II substances, except marijuana",Personal Recognizance,Up to 20 Years,5000
+Nev. Rev. Stat. § 453.3387,Felony,Trafficking in controlled substances: Fentanyl,State Bail Bond,Up to 10 Years,100000
+Nev. Rev. Stat. § 453.331,Felony,"Unlawful acts relating to distribution of certain controlled substances by registrants, use of unauthorized registration number and possession of signed blank prescription forms",State Bail Bond,Varies by Classification,100000
+Nev. Rev. Stat. § 453.322,Felony,"Offer, attempt or commission of unauthorized act relating to manufacture or compounding of certain controlled substances unlawful",State Bail Bond,Up to 15 Years,100000
+Nev. Rev. Stat. § 200.408,Felony,Administration of controlled substance to aid commission of crime of violence: Penalty,State Bail Bond,Up to 20 Years,100000
+Nev. Rev. Stat. § 453.316,Felony,"Unlawful to open or maintain place for unlawful sale, gift or use of controlled substance",State Bail Bond,Up to 6 Years,100000
+Nev. Rev. Stat. § 453.326,Felony,"Unlawful acts relating to recordkeeping, inspections and knowingly keeping or maintaining place where controlled substances are unlawfully used, kept or sold",State Bail Bond,Varies by Classification,100000
+Nev. Rev. Stat. § 453.332,Felony/Misdemeanor,Unlawful acts relating to imitation controlled substances,State Bail Bond,Varies by Classification,25000
+Nev. Rev. Stat. § 453.3325,Felony,Unlawful to allow child to be present during commission of certain violations which involve controlled substances other than marijuana,State Bail Bond,Up to 20 Years,100000
+Nev. Rev. Stat. § 453.333,Felony,Penalties for making available controlled substance which causes death,State Bail Bond,Varies by Classification,100000
+Nev. Rev. Stat. § 202.274,Felony,"Unlawful import, sale, manufacture, transfer, receipt or possession of certain semiautomatic firearms, devices or parts that modify semiautomatic firearms: Penalties",State Bail Bond,Varies by Classification,100000
+Nev. Rev. Stat. § 202.277,Felony,"Changing, altering, removing or obliterating serial number of firearm prohibited",State Bail Bond,Varies by Classification,100000
+Nev. Rev. Stat. § 202.360,Felony,Ownership or possession of firearm by certain persons prohibited,State Bail Bond,Up to 6 Years,100000
+Nev. Rev. Stat. § 202.320,Misdemeanor,Drawing deadly weapon in threatening manner,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 202.280,Misdemeanor,Discharging firearm in or upon public streets or in places of public resort,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 202.285,Felony/Misdemeanor,"Discharging firearm at or into structure, vehicle, aircraft or watercraft",State Bail Bond,Up to 10 Years,25000
+Nev. Rev. Stat. § 202.287,Felony/Misdemeanor,Discharging firearm within or from structure or vehicle,State Bail Bond,Up to 10 Years,25000
+Nev. Rev. Stat. § 197.130,Misdemeanor,False report by public officer,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 207.280,Misdemeanor,False reporting of crimes unlawful,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 199.240,Felony,Bribing or intimidating witness to influence testimony,State Bail Bond,Varies by Classification,100000
+Nev. Rev. Stat. § 199.335,Felony/Misdemeanor,Failure to appear after admission to bail or release without bail,State Bail Bond,Varies by Classification,25000
+Nev. Rev. Stat. § 199.145,Felony,Statement made in declaration under penalty of perjury,State Bail Bond,Varies by Classification,100000
+Nev. Rev. Stat. § 199.150,Misdemeanor,Attempt to suborn perjury,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 199.160,Felony,Procuring execution of innocent person by perjury or subornation of perjury,State Bail Bond,Varies by Classification,100000
+Nev. Rev. Stat. § 200.980,Felony,Conveying false information relating to assisted reproduction,State Bail Bond,Varies by Classification,100000
+Nev. Rev. Stat. § 202.448,Felony,"Making threats or conveying false information concerning acts of terrorism, weapons of mass destruction, lethal agents or toxins prohibited",State Bail Bond,Up to 20 Years,100000
+Nev. Rev. Stat. § 197.120,Misdemeanor,False impersonation of public officer,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 199.430,Misdemeanor,Impersonation of officer,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 207.345,Felony/Misdemeanor,Impersonation of officer or employee of utility,State Bail Bond,Varies by Classification,25000
+Nev. Rev. Stat. § 203.010,Misdemeanor,Breach of peace,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 203.030,Misdemeanor,Provoking commission of breach of peace,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 203.040,Misdemeanor,Publishing matter inciting breach of peace or other crime,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 203.070,Misdemeanor,Rout and riot,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 202.030,Misdemeanor,Minor loitering in place where alcoholic beverages sold,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 207.270,Misdemeanor,Loitering about school or public place where children congregate,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 207.167,Misdemeanor,Interference with emergency transmission on Citizens' Radio Service unlawful,Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 484B.653,Felony/Misdemeanor,"Reckless driving, organization of unauthorized speed contests and driving in or facilitating unauthorized trick driving displays prohibited",State Bail Bond,Up to 6 Months,25000
+Nev. Rev. Stat. § 483.560,Misdemeanor,"Driving while license cancelled, revoked or suspended",Personal Recognizance,Varies by Classification,5000
+Nev. Rev. Stat. § 484B.580,Misdemeanor,Failure to stop at roadblock,Personal Recognizance,Up to 6 Years,5000

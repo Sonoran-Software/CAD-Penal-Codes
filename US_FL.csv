@@ -1,50 +1,101 @@
 code,type,title,bondType,jailTime,bondAmount
-(FL)782.04,Felony,First Degree Murder,No Bond,Life,0
-(FL)782.07,Felony,Manslaughter,Cash Bond,Up to 15 Years,100000
-(FL)784.021,Felony,Aggravated Assault,Surety Bond,Up to 5 Years,25000
-(FL)784.045,Felony,Aggravated Battery,Cash Bond,Up to 15 Years,50000
-(FL)787.01,Felony,Kidnapping,No Bond,Up to Life,0
-(FL)787.02,Felony,False Imprisonment,Surety Bond,Up to 5 Years,20000
-(FL)794.011,Felony,Sexual Battery,No Bond,Up to Life,0
-(FL)806.01,Felony,Arson,Cash Bond,Up to 30 Years,75000
-(FL)810.02,Felony,Burglary,Surety Bond,Up to 15 Years,30000
-(FL)812.014,Felony,Grand Theft,Surety Bond,Up to 5 Years,10000
-(FL)812.13,Felony,Robbery,Cash Bond,Up to 15 Years,50000
-(FL)812.133,Felony,Carjacking,No Bond,Up to Life,0
-(FL)817.034,Felony,Scheme to Defraud,Surety Bond,Up to 30 Years,50000
-(FL)825.102,Felony,Abuse of Elderly Person or Disabled Adult,Cash Bond,Up to 5 Years,25000
-(FL)827.03,Felony,Child Abuse,Surety Bond,Up to 5 Years,20000
-(FL)831.01,Felony,Forgery,Surety Bond,Up to 5 Years,10000
-(FL)831.02,Felony,Uttering Forged Instruments,Surety Bond,Up to 5 Years,10000
-(FL)837.02,Felony,Perjury in Official Proceedings,Surety Bond,Up to 5 Years,10000
-(FL)843.01,Felony,Resisting Officer with Violence,Surety Bond,Up to 5 Years,15000
-(FL)843.025,Misdemeanor,Depriving Officer of Means of Protection or Communication,Recognizance Bond,Up to 1 Year,5000
-(FL)843.15,Felony,Failure to Appear,Surety Bond,Up to 5 Years,10000
-(FL)847.0135,Felony,Computer Pornography,Cash Bond,Up to 15 Years,50000
-(FL)893.13,Felony,Selling Controlled Substance,Cash Bond,Up to 15 Years,50000
-(FL)893.135,Felony,Trafficking in Controlled Substances,No Bond,Up to Life,0
-(FL)316.193,Felony,DUI Manslaughter,Cash Bond,Up to 15 Years,100000
-(FL)322.34,Felony,Driving While License Suspended (Habitual Offender),Surety Bond,Up to 5 Years,10000
-(FL)322.36,Misdemeanor,Permitting Unauthorized Person to Drive,Recognizance Bond,Up to 60 Days,1000
-(FL)806.13,Misdemeanor,Criminal Mischief (Damage Under $200),Recognizance Bond,Up to 60 Days,500
-(FL)806.13,Misdemeanor,Criminal Mischief (Damage $200-$1000),Recognizance Bond,Up to 1 Year,1000
-(FL)812.014,Misdemeanor,Petit Theft (First Degree),Recognizance Bond,Up to 1 Year,1000
-(FL)812.014,Misdemeanor,Petit Theft (Second Degree),Recognizance Bond,Up to 60 Days,500
-(FL)784.03,Misdemeanor,Battery,Recognizance Bond,Up to 1 Year,1000
-(FL)784.011,Misdemeanor,Assault,Recognizance Bond,Up to 60 Days,500
-(FL)870.01,Misdemeanor,Affrays and Riots,Recognizance Bond,Up to 1 Year,1000
-(FL)856.011,Misdemeanor,Disorderly Intoxication,Recognizance Bond,Up to 60 Days,500
-(FL)856.015,Misdemeanor,Open House Parties,Recognizance Bond,Up to 60 Days,500
-(FL)562.11,Misdemeanor,Possession of Alcohol by Person Under 21,Recognizance Bond,Up to 60 Days,500
-(FL)562.111,Misdemeanor,Possession of Tobacco by Person Under 21,Recognizance Bond,Up to 30 Days,250
-(FL)806.101,Felony,False Alarm of Fire,Surety Bond,Up to 5 Years,10000
-(FL)810.08,Misdemeanor,Trespass in Structure or Conveyance,Recognizance Bond,Up to 1 Year,1000
-(FL)810.09,Misdemeanor,Trespass on Property Other Than Structure or Conveyance,Recognizance Bond,Up to 60 Days,500
-(FL)812.015,Misdemeanor,Retail Theft,Recognizance Bond,Up to 1 Year,1000
-(FL)817.568,Felony,Criminal Use of Personal Identification Information,Cash Bond,Up to 5 Years,25000
-(FL)843.02,Misdemeanor,Resisting Officer Without Violence,Recognizance Bond,Up to 1 Year,1000
-(FL)870.03,Felony,Inciting a Riot,Surety Bond,Up to 5 Years,10000
-(FL)893.147,Misdemeanor,Use or Possession of Drug Paraphernalia,Recognizance Bond,Up to 1 Year,1000
-(FL)918.12,Felony,Tampering with or Fabricating Physical Evidence,Surety Bond,Up to 5 Years,10000
-(FL)944.40,Felony,Escapes,Surety Bond,Up to 15 Years,30000
-(FL)948.06,Felony,Violation of Probation or Community Control,No Bond,Determined by Court,0
+Fla. Stat. § 782.04,Felony,Murder,State Bail Bond,Life,0
+Fla. Stat. § 782.07,Felony,Manslaughter,State Bail Bond,Up to 15 Years,100000
+Fla. Stat. § 784.021,Felony,Aggravated assault,State Bail Bond,Up to 5 Years,25000
+Fla. Stat. § 784.045,Felony,Aggravated battery,State Bail Bond,Up to 15 Years,50000
+Fla. Stat. § 787.01,Felony,Kidnapping,State Bail Bond,Up to Life,0
+Fla. Stat. § 787.02,Felony,False imprisonment,State Bail Bond,Up to 5 Years,20000
+Fla. Stat. § 794.011,Felony,Sexual battery,State Bail Bond,Up to Life,0
+Fla. Stat. § 806.01,Felony,Arson,State Bail Bond,Up to 30 Years,75000
+Fla. Stat. § 810.02,Felony,Burglary,State Bail Bond,Up to 15 Years,30000
+Fla. Stat. § 812.014,Felony/Misdemeanor,Theft,State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 812.13,Felony,Robbery,State Bail Bond,Up to 15 Years,50000
+Fla. Stat. § 831.01,Felony,Forgery,State Bail Bond,Up to 5 Years,10000
+Fla. Stat. § 837.02,Felony,Perjury in official proceedings,State Bail Bond,Up to 5 Years,10000
+Fla. Stat. § 322.34,Felony/Misdemeanor,"Driving while license suspended, revoked, canceled, or disqualified",State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 806.13,Felony/Misdemeanor,Criminal mischief,State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 784.03,Felony/Misdemeanor,Battery,State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 784.011,Misdemeanor,Assault,Personal Recognizance,Up to 60 Days,500
+Fla. Stat. § 870.01,Felony/Misdemeanor,Affrays and riots,State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 810.08,Felony/Misdemeanor,Trespass in structure or conveyance,State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 810.09,Felony/Misdemeanor,Trespass on property other than structure or conveyance,State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 812.015,Felony/Misdemeanor,Retail and farm theft,State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 893.147,Felony/Misdemeanor,"Use, possession, manufacture, delivery, transportation, advertisement, or retail sale of drug paraphernalia, specified machines, and materials",State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 944.40,Felony,Escapes,State Bail Bond,Up to 15 Years,30000
+Fla. Stat. § 782.051,Felony,Attempted felony murder,State Bail Bond,Varies by Classification,500000
+Fla. Stat. § 782.08,Felony,Assisting self-murder,State Bail Bond,Varies by Classification,500000
+Fla. Stat. § 782.081,Felony,Commercial exploitation of self-murder,State Bail Bond,Varies by Classification,500000
+Fla. Stat. § 39.9057,Felony/Misdemeanor,Unlawful disclosure of certified domestic violence center location,State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 39.908,Misdemeanor,Confidentiality of information received by department or domestic violence center,Personal Recognizance,Varies by Classification,5000
+Fla. Stat. § 406.135,Felony,Autopsies,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 741.31,Felony/Misdemeanor,Violation of an injunction for protection against domestic violence,State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 784.041,Felony,Felony battery,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 775.087,Felony,Possession or use of weapon,State Bail Bond,Varies by Classification,250000
+Fla. Stat. § 403.717,Misdemeanor,Waste tire and lead-acid battery requirements,Personal Recognizance,Varies by Classification,5000
+Fla. Stat. § 784.031,Felony,Battery by strangulation,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 784.075,Felony,Battery on detention or commitment facility staff or a juvenile probation officer,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 784.076,Felony,Battery on health services personnel,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 784.078,Felony,"Battery of facility employee by throwing, tossing, or expelling certain fluids or materials",State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 784.085,Felony,"Battery of child by throwing, tossing, projecting, or expelling certain fluids or materials",State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 784.086,Felony,Reproductive battery,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 944.35,Felony/Misdemeanor,Authorized use of force,State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 794.0235,Felony,Administration of medroxyprogesterone acetate (MPA) to persons convicted of sexual battery,State Bail Bond,Varies by Classification,250000
+Fla. Stat. § 921.1425,Infraction,Sentence of death or life imprisonment for capital sexual battery,Personal Recognizance,Varies by Classification,0
+Fla. Stat. § 161.242,Infraction,Harvesting of sea oats and sea grapes prohibited,Personal Recognizance,Varies by Classification,0
+Fla. Stat. § 601.79,Felony,To color grapefruit and tangerines prohibited,State Bail Bond,Varies by Classification,500000
+Fla. Stat. § 796.06,Felony/Misdemeanor,"Renting space to be used for lewdness, assignation, or prostitution",State Bail Bond,Varies by Classification,250000
+Fla. Stat. § 796.07,Felony/Misdemeanor,Prohibiting prostitution and related acts,State Bail Bond,Varies by Classification,250000
+Fla. Stat. § 847.07,Felony,Wholesale promotion of obscene materials,State Bail Bond,Varies by Classification,250000
+Fla. Stat. § 827.071,Felony,Sexual performance by a child,State Bail Bond,Varies by Classification,250000
+Fla. Stat. § 827.072,Felony,Generated child pornography,State Bail Bond,Varies by Classification,250000
+Fla. Stat. § 812.135,Felony,Home-invasion robbery,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 810.06,Felony,Possession of burglary tools,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 810.061,Felony,Impairing or impeding telephone or power to a dwelling,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 843.22,Felony,Traveling across county lines with intent to commit a burglary,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 206.56,Felony/Misdemeanor,Unlawful use of tax collected,State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 379.405,Infraction,Illegal molestation of or theft from freshwater fishing gear,Personal Recognizance,Varies by Classification,0
+Fla. Stat. § 455.2175,Felony,Penalty for theft or reproduction of an examination,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 456.018,Felony,Penalty for theft or reproduction of an examination,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 472.0132,Felony,Penalty for theft or reproduction of an examination,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 509.162,Felony/Misdemeanor,Theft of personal property,State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 513.122,Felony/Misdemeanor,Theft of personal property,State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 581.122,Misdemeanor,Nursery stock,Personal Recognizance,Varies by Classification,5000
+Fla. Stat. § 812.0145,Felony,Theft from persons 65 years of age or older,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 812.0151,Felony,Retail fuel theft,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 812.081,Felony,Theft of or trafficking in trade secrets,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 812.14,Misdemeanor,Trespass and larceny with relation to utility fixtures,Personal Recognizance,Varies by Classification,5000
+Fla. Stat. § 812.145,Felony,Theft of copper or other nonferrous metals,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 817.482,Felony/Misdemeanor,Possessing or transferring device for theft of telecommunications service,State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 817.483,Misdemeanor,"Transmission or publication of information regarding schemes, devices, means, or methods for theft of communication services",Personal Recognizance,Varies by Classification,5000
+Fla. Stat. § 817.60,Infraction,Theft,Personal Recognizance,Varies by Classification,0
+Fla. Stat. § 893.1351,Felony,"Ownership, lease, rental, or possession for trafficking in or manufacturing a controlled substance",State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 893.131,Felony,Distribution of controlled substances resulting in overdose or serious bodily injury,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 831.311,Felony,"Unlawful sale, manufacture, alteration, delivery, uttering, or possession of counterfeit-resistant prescription blanks for controlled substances",State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 316.1932,Misdemeanor,"Tests for alcohol, chemical substances, or controlled substances",Personal Recognizance,Varies by Classification,5000
+Fla. Stat. § 327.352,Misdemeanor,"Tests for alcohol, chemical substances, or controlled substances",Personal Recognizance,Varies by Classification,5000
+Fla. Stat. § 395.1041,Misdemeanor,Access to and ensurance of emergency services,Personal Recognizance,Varies by Classification,5000
+Fla. Stat. § 790.151,Misdemeanor,"Using firearm while under the influence of alcoholic beverages, chemical substances, or controlled substances",Personal Recognizance,Varies by Classification,5000
+Fla. Stat. § 817.563,Felony/Misdemeanor,Controlled substance named or described in s. 893.03,State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 817.564,Felony/Misdemeanor,Imitation controlled substances defined,State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 823.10,Felony,"Place where controlled substances are illegally kept, sold, or used declared a public nuisance",State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 790.22,Felony/Misdemeanor,"Use of BB guns, air or gas-operated guns, or electric weapons or devices by minor under 16",State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 790.23,Felony,Felons and delinquents,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 790.233,Misdemeanor,"Possession of firearm or ammunition prohibited when person is subject to an injunction against committing acts of domestic violence, stalking, or cyberstalking",Personal Recognizance,Varies by Classification,5000
+Fla. Stat. § 790.235,Felony,Possession of firearm or ammunition by violent career criminal unlawful,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 790.054,Felony,Prohibited use of self-defense weapon or device against law enforcement officer,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 790.01,Felony/Misdemeanor,Carrying of concealed weapons or concealed firearms,State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 790.053,Misdemeanor,Open carrying of weapons,Personal Recognizance,Varies by Classification,5000
+Fla. Stat. § 790.0625,Misdemeanor,Appointment of tax collectors to accept applications for a concealed weapon or firearm license,Personal Recognizance,Varies by Classification,5000
+Fla. Stat. § 775.0875,Felony/Misdemeanor,"Unlawful taking, possession, or use of law enforcement officer’s firearm",State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 790.065,Felony,Sale and delivery of firearms,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 11.47,Misdemeanor,Penalties,Personal Recognizance,Varies by Classification,5000
+Fla. Stat. § 790.163,Felony,"False report concerning planting a bomb, an explosive, or a weapon of mass destruction, or concerning the use of firearms in a violent manner",State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 776.051,Misdemeanor,Use or threatened use of force in resisting arrest or making an arrest or in the execution of a legal duty,Personal Recognizance,Varies by Classification,5000
+Fla. Stat. § 918.13,Felony,Tampering with or fabricating physical evidence,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 843.04,Misdemeanor,Refusing to assist prison officers in arresting escaped convicts,Personal Recognizance,Varies by Classification,5000
+Fla. Stat. § 843.09,Felony,Escape through voluntary action of officer,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 843.10,Misdemeanor,Escape by negligence of officer,Personal Recognizance,Varies by Classification,5000
+Fla. Stat. § 843.11,Felony/Misdemeanor,Conveying tools into jail to aid escape,State Bail Bond,Varies by Classification,25000
+Fla. Stat. § 843.12,Felony,Aiding escape,State Bail Bond,Varies by Classification,100000
+Fla. Stat. § 843.13,Misdemeanor,Aiding escape of juvenile inmates of correctional institutions,Personal Recognizance,Varies by Classification,5000
+Fla. Stat. § 916.1081,Felony,Escape from program,State Bail Bond,Varies by Classification,100000

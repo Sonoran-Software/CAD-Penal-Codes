@@ -1,52 +1,97 @@
 code,type,title,bondType,jailTime,bondAmount
-(CO)18-3-102,Felony,Murder in the First Degree,Federal Bail Bond,Life Imprisonment,500000
-(CO)18-3-103,Felony,Murder in the Second Degree,Federal Bail Bond,16-48 Years,400000
-(CO)18-3-104,Felony,Manslaughter,State Bail Bond,2-6 Years,250000
-(CO)18-3-105,Felony,Criminally Negligent Homicide,State Bail Bond,1-3 Years,100000
-(CO)18-3-202,Felony,Assault in the First Degree,State Bail Bond,10-32 Years,200000
-(CO)18-3-203,Felony,Assault in the Second Degree,State Bail Bond,5-16 Years,150000
-(CO)18-3-204,Misdemeanor,Assault in the Third Degree,Personal Recognizance,Up to 18 Months,5000
-(CO)18-3-206,Felony,Menacing (with a deadly weapon),State Bail Bond,1-3 Years,100000
-(CO)18-3-207,Felony,Criminal Extortion,State Bail Bond,2-6 Years,150000
-(CO)18-3-208,Misdemeanor,Reckless Endangerment,Personal Recognizance,Up to 6 Months,2500
-(CO)18-3-301,Felony,First Degree Kidnapping,Federal Bail Bond,16-48 Years,500000
-(CO)18-3-302,Felony,Second Degree Kidnapping,State Bail Bond,4-16 Years,200000
-(CO)18-3-303,Misdemeanor,False Imprisonment,Personal Recognizance,Up to 1 Year,5000
-(CO)18-3-305,Felony,Enticement of a Child,Federal Bail Bond,4-12 Years,250000
-(CO)18-3-402,Felony,Sexual Assault,Federal Bail Bond,4-12 Years,250000
-(CO)18-3-404,Felony,Unlawful Sexual Contact,State Bail Bond,2-6 Years,150000
-(CO)18-3-405,Felony,Sexual Assault on a Child,Federal Bail Bond,4-12 Years,250000
-(CO)18-3-405.3,Felony,Sexual Assault on a Child by One in a Position of Trust,Federal Bail Bond,8-24 Years,300000
-(CO)18-3-405.4,Felony,Internet Sexual Exploitation of a Child,Federal Bail Bond,4-12 Years,250000
-(CO)18-3-602,Felony,Stalking,State Bail Bond,2-8 Years,150000
-(CO)18-4-102,Felony,First Degree Arson,Federal Bail Bond,4-12 Years,250000
-(CO)18-4-103,Felony,Second Degree Arson,State Bail Bond,2-6 Years,150000
-(CO)18-4-202,Felony,First Degree Burglary,State Bail Bond,4-12 Years,200000
-(CO)18-4-203,Felony,Second Degree Burglary,State Bail Bond,2-6 Years,150000
-(CO)18-4-301,Felony,Robbery,State Bail Bond,4-12 Years,200000
-(CO)18-4-302,Felony,Aggravated Robbery,Federal Bail Bond,10-32 Years,300000
-(CO)18-4-401,Felony,"Theft (over $2,000)",State Bail Bond,2-6 Years,150000
-(CO)18-4-409,Felony,Motor Vehicle Theft,State Bail Bond,2-6 Years,150000
-(CO)18-4-501,Misdemeanor,Criminal Mischief (damage under $1,Personal Recognizance,Up to 1 Year,3000
-(CO)18-4-502,Misdemeanor,First Degree Criminal Trespass,Personal Recognizance,Up to 18 Months,5000
-(CO)18-4-503,Misdemeanor,Second Degree Criminal Trespass,Personal Recognizance,Up to 6 Months,2500
-(CO)18-4-504,Misdemeanor,Third Degree Criminal Trespass,Personal Recognizance,Up to 30 Days,1000
-(CO)18-5-102,Felony,Forgery,State Bail Bond,2-6 Years,150000
-(CO)18-5-113,Felony,Criminal Impersonation,State Bail Bond,1-3 Years,100000
-(CO)18-5-205,Felony,Check Fraud,State Bail Bond,1-3 Years,100000
-(CO)18-5-702,Felony,Unauthorized Use of a Financial Transaction Device,State Bail Bond,1-3 Years,100000
-(CO)18-5.5-102,Felony,Computer Crime,State Bail Bond,1-3 Years,100000
-(CO)18-6-301,Felony,Incest,State Bail Bond,4-12 Years,200000
-(CO)18-6-401,Felony,Child Abuse,State Bail Bond,2-6 Years,150000
-(CO)18-6.5-103,Felony,Crimes Against At-Risk Adults and Juveniles,State Bail Bond,4-12 Years,200000
-(CO)18-7-201,Misdemeanor,Prostitution,Personal Recognizance,Up to 6 Months,2500
-(CO)18-7-202,Misdemeanor,Pimping,Personal Recognizance,Up to 1 Year,5000
-(CO)18-7-302,Felony,Indecent Exposure,State Bail Bond,1-3 Years,100000
-(CO)18-8-103,Felony,Resisting Arrest,State Bail Bond,1-3 Years,100000
-(CO)18-8-104,Misdemeanor,Obstructing a Peace Officer,Personal Recognizance,Up to 1 Year,5000
-(CO)18-8-208,Felony,Escape,State Bail Bond,2-6 Years,150000
-(CO)18-8-705,Misdemeanor,Perjury,Personal Recognizance,Up to 1 Year,5000
-(CO)18-9-111,Misdemeanor,Harassment,Personal Recognizance,Up to 6 Months,2500
-(CO)18-9-202,Felony,Cruelty to Animals,State Bail Bond,1-3 Years,100000
-(CO)18-12-102,Felony,Possession of a Dangerous Weapon,State Bail Bond,1-3 Years,100000
-(CO)18-18-403.5,Felony,Unlawful Possession of a Controlled Substance,State Bail Bond,1-3 Years,100000
+C.R.S. § 18-3-103,Felony,Murder in the second degree - definitions,State Bail Bond,16-48 Years,400000
+C.R.S. § 18-3-104,Felony,Manslaughter,State Bail Bond,2-6 Years,250000
+C.R.S. § 18-3-105,Felony,Criminally negligent homicide,State Bail Bond,1-3 Years,100000
+C.R.S. § 18-3-207,Felony,Criminal extortion - aggravated extortion,State Bail Bond,2-6 Years,150000
+C.R.S. § 18-3-208,Misdemeanor,Reckless endangerment,Personal Recognizance,Up to 6 Months,2500
+C.R.S. § 18-3-301,Felony,First degree kidnapping,State Bail Bond,16-48 Years,500000
+C.R.S. § 18-3-302,Felony,Second degree kidnapping,State Bail Bond,4-16 Years,200000
+C.R.S. § 18-3-303,Felony/Misdemeanor,False imprisonment,State Bail Bond,Varies by Classification,25000
+C.R.S. § 18-3-402,Felony,Sexual assault,State Bail Bond,4-12 Years,250000
+C.R.S. § 18-3-405,Felony,Sexual assault on a child,State Bail Bond,4-12 Years,250000
+C.R.S. § 18-3-405.3,Felony,Sexual assault on a child by one in a position of trust,State Bail Bond,8-24 Years,300000
+C.R.S. § 18-3-602,Felony,Stalking - penalty - definitions - Vonnie's law,State Bail Bond,2-8 Years,150000
+C.R.S. § 18-4-102,Felony,First degree arson,State Bail Bond,4-12 Years,250000
+C.R.S. § 18-4-203,Felony/Misdemeanor,Second degree burglary,State Bail Bond,Varies by Classification,25000
+C.R.S. § 18-4-301,Felony,Robbery,State Bail Bond,4-12 Years,200000
+C.R.S. § 18-4-502,Felony/Misdemeanor,First degree criminal trespass,State Bail Bond,Varies by Classification,25000
+C.R.S. § 18-5-102,Felony,Forgery,State Bail Bond,2-6 Years,150000
+C.R.S. § 18-7-201,Misdemeanor,Prostitution prohibited,Personal Recognizance,Up to 6 Months,2500
+C.R.S. § 18-7-302,Felony/Misdemeanor,Indecent exposure - definitions,State Bail Bond,Varies by Classification,250000
+C.R.S. § 18-8-103,Misdemeanor,Resisting arrest,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-3-107,Felony,"First degree murder of a peace officer, firefighter, or emergency medical servic",State Bail Bond,Varies by Classification,500000
+C.R.S. § 18-3-106,Felony,Vehicular homicide,State Bail Bond,Varies by Classification,250000
+C.R.S. § 18-6-801,Felony/Misdemeanor,Domestic violence - sentencing,State Bail Bond,Varies by Classification,25000
+C.R.S. § 18-3-205,Felony,Vehicular assault,State Bail Bond,Varies by Classification,100000
+C.R.S. § 18-3-503,Felony,Human trafficking for involuntary servitude - human trafficking of a minor for i,State Bail Bond,Varies by Classification,500000
+C.R.S. § 18-3-504,Felony,Human trafficking for sexual servitude - human trafficking of a minor for sexual,State Bail Bond,Varies by Classification,500000
+C.R.S. § 18-8-614,Misdemeanor,Willful harassment of juror by employer,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-9-116,Misdemeanor,Throwing missiles at vehicles - harassment of bicyclists,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-6-401.2,Felony/Misdemeanor,Habitual child abusers - indictment or information - verdict of the jury,State Bail Bond,Varies by Classification,25000
+C.R.S. § 18-3-405.5,Felony/Misdemeanor,Sexual assault on a client by a psychotherapist - definitions,State Bail Bond,Varies by Classification,500000
+C.R.S. § 18-7-204,Misdemeanor,Keeping a place of prostitution,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-7-402,Felony,Soliciting for child prostitution,State Bail Bond,Varies by Classification,250000
+C.R.S. § 18-7-404,Felony,Keeping a place of child prostitution,State Bail Bond,Varies by Classification,250000
+C.R.S. § 18-7-405.5,Felony,Inducement of child prostitution,State Bail Bond,Varies by Classification,250000
+C.R.S. § 18-4-204,Misdemeanor,Third degree burglary,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-4-205,Felony/Misdemeanor,Possession of burglary tools,State Bail Bond,Varies by Classification,25000
+C.R.S. § 18-4-407,Misdemeanor,Questioning of person suspected of theft without liability,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-4-408,Misdemeanor,Theft of trade secrets - penalty,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-4-412,Felony/Misdemeanor,Theft of medical records or medical information - penalty - definitions,State Bail Bond,Varies by Classification,25000
+C.R.S. § 18-4-416,Infraction,Theft by resale of a lift ticket or coupon,Personal Recognizance,Varies by Classification,0
+C.R.S. § 18-4-417,Misdemeanor,Unlawful acts - theft detection devices,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-4-701,Misdemeanor,Theft of cable service - definitions,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-5-905,Felony,Possession of identity theft tools,State Bail Bond,Varies by Classification,100000
+C.R.S. § 18-8-407,Felony,Embezzlement of public property,State Bail Bond,Varies by Classification,100000
+C.R.S. § 18-4-104,Felony,Third degree arson,State Bail Bond,Varies by Classification,100000
+C.R.S. § 18-9-110,Misdemeanor,"Public buildings - trespass, interference - penalty",Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-5-104,Misdemeanor,Second degree forgery,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-5-109,Felony,Criminal possession of forgery devices,State Bail Bond,Varies by Classification,100000
+C.R.S. § 18-5-706,Felony,Criminal possession of forgery devices,State Bail Bond,Varies by Classification,100000
+C.R.S. § 18-18-423,Misdemeanor,Counterfeit substances prohibited - penalty,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-20-109,Felony,Use of counterfeit or unapproved chips or tokens or unlawful coins or devices,State Bail Bond,Varies by Classification,100000
+C.R.S. § 18-18-413,Misdemeanor,Authorized possession of controlled substances,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-18-416,Misdemeanor,Controlled substances - inducing consumption by fraudulent means,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-18-422,Infraction,Imitation controlled substances - violations - penalties,Personal Recognizance,Varies by Classification,0
+C.R.S. § 18-5-116,Felony,Controlled substances - inducing consumption by fraudulent means,State Bail Bond,Varies by Classification,100000
+C.R.S. § 18-18-428,Infraction,Possession of drug paraphernalia - penalty - exceptions,Personal Recognizance,Varies by Classification,0
+C.R.S. § 18-18-429,Misdemeanor,"Manufacture, sale, or delivery of drug paraphernalia - penalty",Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-18-430,Misdemeanor,Advertisement of drug paraphernalia - penalty,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-13-122,Infraction,Illegal possession or consumption of ethyl alcohol or marijuana by an underage p,Personal Recognizance,Varies by Classification,0
+C.R.S. § 18-18-406.3,Misdemeanor,Medical use of marijuana by persons diagnosed with debilitating medical conditio,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-18-406.4,Misdemeanor,Unlawful advertising of marijuana - exception,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-12-103,Misdemeanor,Possession of a defaced firearm,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-12-106,Misdemeanor,Prohibited use of weapons - definitions,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-12-105,Misdemeanor,Unlawfully carrying a concealed weapon - unlawful possession of weapons,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-12-104,Misdemeanor,Defacing a firearm,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-12-107.5,Felony,Illegal discharge of a firearm - penalty,State Bail Bond,Varies by Classification,100000
+C.R.S. § 18-12-111,Felony,Unlawful purchase of firearms - report to law enforcement - penalties,State Bail Bond,Varies by Classification,100000
+C.R.S. § 18-12-111.5,Felony/Misdemeanor,"Unlawful conduct involving an unserialized firearm, frame, or receiver - excepti",State Bail Bond,Varies by Classification,25000
+C.R.S. § 18-12-112,Misdemeanor,Private firearms transfers - sale and purchase - background check required - pen,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-12-112.5,Misdemeanor,Firearms transfers by licensed dealers - sale and purchase - background check re,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-12-113,Misdemeanor,Failure to report a lost or stolen firearm - exception,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-8-110,Felony,"False report of explosives, weapons, or harmful substances",State Bail Bond,Varies by Classification,100000
+C.R.S. § 18-8-707,Felony,Tampering with a witness or victim,State Bail Bond,Varies by Classification,100000
+C.R.S. § 18-8-704,Felony,Intimidating a witness or victim,State Bail Bond,Varies by Classification,100000
+C.R.S. § 18-8-705,Felony,Aggravated intimidation of a witness or victim,State Bail Bond,Varies by Classification,250000
+C.R.S. § 18-8-610,Felony/Misdemeanor,Tampering with physical evidence,State Bail Bond,Varies by Classification,25000
+C.R.S. § 18-8-201,Felony/Misdemeanor,Aiding escape,State Bail Bond,Varies by Classification,25000
+C.R.S. § 18-8-201.1,Felony,Aiding escape from an institution for the care and treatment of persons with beh,State Bail Bond,Varies by Classification,100000
+C.R.S. § 18-8-502,Felony,Perjury in the first degree,State Bail Bond,Varies by Classification,100000
+C.R.S. § 18-8-503,Misdemeanor,Perjury in the second degree,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-13-124,Misdemeanor,Dissemination of false information to obtain hospital admittance or care,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-8-112,Felony,Impersonating a peace officer,State Bail Bond,Varies by Classification,100000
+C.R.S. § 18-8-211,Felony,Riots in detention facilities,State Bail Bond,Varies by Classification,100000
+C.R.S. § 18-9-102,Felony/Misdemeanor,Inciting riot,State Bail Bond,Varies by Classification,25000
+C.R.S. § 18-9-103,Felony,Arming rioters,State Bail Bond,Varies by Classification,100000
+C.R.S. § 18-9-104,Felony/Misdemeanor,Engaging in a riot,State Bail Bond,Varies by Classification,25000
+C.R.S. § 18-9-105,Misdemeanor,Disobedience of public safety orders under riot conditions,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-9-112,Misdemeanor,Loitering - definition - legislative declaration,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-13-101,Felony,Abuse of a corpse,State Bail Bond,Varies by Classification,100000
+C.R.S. § 18-9-113,Misdemeanor,Desecration of venerated objects,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 42-4-1401,Misdemeanor,Reckless driving - penalty,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 18-3.5-109,Misdemeanor,Careless driving resulting in unlawful termination of pregnancy - penalty,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 42-4-1402,Misdemeanor,Careless driving - penalty,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 42-4-1413,Misdemeanor,Eluding or attempting to elude a police officer,Personal Recognizance,Varies by Classification,5000
+C.R.S. § 42-4-617,Infraction,Steep downhill grade zones - increase in penalties and surcharges for speeding v,Personal Recognizance,Varies by Classification,0
+C.R.S. § 42-4-618,Infraction,Glenwood Canyon - increase in penalties and surcharges for speeding violations,Personal Recognizance,Varies by Classification,0

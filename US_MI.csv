@@ -1,48 +1,101 @@
 code,type,title,bondType,jailTime,bondAmount
-MCL 750.316,Felony,First Degree Murder,No Bail,Life without Parole,0
-MCL 750.317,Felony,Second Degree Murder,Federal Bail Bond,Life or any term of years,1000000
-MCL 750.321,Felony,Manslaughter,Federal Bail Bond,Up to 15 Years,500000
-MCL 750.328,Felony,Kidnapping,Federal Bail Bond,Up to Life,1000000
-MCL 750.349b,Felony,Unlawful Imprisonment,Federal Bail Bond,Up to 15 Years,500000
-MCL 750.520b,Felony,Criminal Sexual Conduct First Degree,Federal Bail Bond,Up to Life,1000000
-MCL 750.520c,Felony,Criminal Sexual Conduct Second Degree,Federal Bail Bond,Up to 15 Years,500000
-MCL 750.520d,Felony,Criminal Sexual Conduct Third Degree,Federal Bail Bond,Up to 15 Years,500000
-MCL 750.520e,Felony,Criminal Sexual Conduct Fourth Degree,Federal Bail Bond,Up to 2 Years,100000
-MCL 750.81,Misdemeanor,Assault and Battery,Personal Recognizance,Up to 93 Days,2500
-MCL 750.81a,Felony,Aggravated Assault,Federal Bail Bond,Up to 1 Year,5000
-MCL 750.82,Felony,Felonious Assault,Federal Bail Bond,Up to 4 Years,100000
-MCL 750.83,Felony,Assault with Intent to Commit Murder,Federal Bail Bond,Up to Life,1000000
-MCL 750.84,Felony,Assault with Intent to do Great Bodily Harm,Federal Bail Bond,Up to 10 Years,250000
-MCL 750.86,Felony,Assault with Intent to Maim,Federal Bail Bond,Up to 10 Years,250000
-MCL 750.87,Felony,Assault with Intent to Commit Felony,Federal Bail Bond,Up to 10 Years,250000
-MCL 750.110,Felony,Breaking and Entering,Federal Bail Bond,Up to 10 Years,250000
-MCL 750.110a,Felony,Home Invasion First Degree,Federal Bail Bond,Up to 20 Years,500000
-MCL 750.110a(2),Felony,Home Invasion Second Degree,Federal Bail Bond,Up to 15 Years,500000
-MCL 750.110a(3),Felony,Home Invasion Third Degree,Federal Bail Bond,Up to 5 Years,250000
-MCL 750.115,Misdemeanor,Entering without Breaking,Personal Recognizance,Up to 90 Days,2500
-MCL 750.157b,Felony,Conspiracy to Commit Felony,Federal Bail Bond,Same as underlying felony,Varies
-MCL 750.174,Felony,"Embezzlement (Over $1,000)",Federal Bail Bond,Up to 10 Years,250000
-MCL 750.218,Felony,"False Pretenses (Over $1,000)",Federal Bail Bond,Up to 5 Years,250000
-MCL 750.227,Felony,Carrying Concealed Weapon,Federal Bail Bond,Up to 5 Years,250000
-MCL 750.227a,Felony,Unlawful Possession of a Firearm,Federal Bail Bond,Up to 5 Years,250000
-MCL 750.227b,Felony,Possession of a Firearm during Commission of a Felony,Federal Bail Bond,2 Years Consecutive,100000
-MCL 750.232a,Misdemeanor,Improper Transportation of a Firearm,Personal Recognizance,Up to 90 Days,2500
-MCL 750.248,Felony,Forgery,Federal Bail Bond,Up to 14 Years,500000
-MCL 750.249,Felony,Uttering and Publishing,Federal Bail Bond,Up to 14 Years,500000
-MCL 750.250,Felony,Counterfeiting,Federal Bail Bond,Up to 7 Years,250000
-MCL 750.316b,Felony,Human Trafficking,Federal Bail Bond,Up to Life,1000000
-MCL 750.349,Felony,Unlawful Imprisonment,Federal Bail Bond,Up to 15 Years,500000
-MCL 750.356,Felony,"Larceny (Over $1,000)",Federal Bail Bond,Up to 5 Years,250000
-MCL 750.356d,Misdemeanor,"Shoplifting (Under $200)",Personal Recognizance,Up to 93 Days,2500
-MCL 750.360,Felony,Larceny from a Vehicle,Federal Bail Bond,Up to 5 Years,250000
-MCL 750.362,Felony,Larceny by Conversion,Federal Bail Bond,Up to 5 Years,250000
-MCL 750.377a,Felony,"Malicious Destruction of Property (Over $1,000)",Federal Bail Bond,Up to 5 Years,250000
-MCL 750.411h,Felony,Stalking,Federal Bail Bond,Up to 5 Years,250000
-MCL 750.479,Misdemeanor,Resisting and Obstructing a Police Officer,Personal Recognizance,Up to 2 Years,100000
-MCL 750.520g,Felony,Assault with Intent to Commit Criminal Sexual Conduct,Federal Bail Bond,Up to 10 Years,250000
-MCL 750.529,Felony,Armed Robbery,Federal Bail Bond,Up to Life,1000000
-MCL 750.530,Felony,Unarmed Robbery,Federal Bail Bond,Up to 15 Years,500000
-MCL 750.535,Felony,"Receiving and Concealing Stolen Property (Over $1,000)",Federal Bail Bond,Up to 5 Years,250000
-MCL 750.540,Misdemeanor,Malicious Use of Telephones,Personal Recognizance,Up to 6 Months,2500
-MCL 750.540e,Felony,False Report of a Felony,Federal Bail Bond,Up to 4 Years,100000
-MCL 750.81(4),Misdemeanor,Domestic Violence,Personal Recognizance,Up to 93 Days,2500
+Mich. Comp. Laws § 750.316,Infraction,First degree murder,Personal Recognizance,Varies by Classification,0
+Mich. Comp. Laws § 750.317,Felony,Second degree murder,State Bail Bond,Life or any term of years,1000000
+Mich. Comp. Laws § 750.321,Felony,Manslaughter,State Bail Bond,Up to 15 Years,500000
+Mich. Comp. Laws § 750.349b,Felony,Unlawful imprisonment,State Bail Bond,Up to 15 Years,500000
+Mich. Comp. Laws § 750.81,Felony/Misdemeanor,Assault or assault and battery,State Bail Bond,Up to 93 Days,25000
+Mich. Comp. Laws § 750.81a,Felony/Misdemeanor,Assault,State Bail Bond,Up to 1 Year,25000
+Mich. Comp. Laws § 750.82,Felony,Felonious assault,State Bail Bond,Up to 4 Years,100000
+Mich. Comp. Laws § 750.83,Felony,Assault with intent to commit murder,State Bail Bond,Up to Life,1000000
+Mich. Comp. Laws § 750.84,Felony,Assault with intent to do great bodily harm less than murder,State Bail Bond,Up to 10 Years,250000
+Mich. Comp. Laws § 750.86,Felony,Assault with intent to maim,State Bail Bond,Up to 10 Years,250000
+Mich. Comp. Laws § 750.87,Felony,Assault with intent to commit felony not otherwise punished,State Bail Bond,Up to 10 Years,250000
+Mich. Comp. Laws § 750.110,Felony,Breaking and entering,State Bail Bond,Up to 10 Years,250000
+Mich. Comp. Laws § 750.110a,Felony,Home Invasion First Degree,State Bail Bond,Up to 20 Years,500000
+Mich. Comp. Laws § 750.115,Misdemeanor,Breaking and entering or entering without breaking,Personal Recognizance,Up to 90 Days,2500
+Mich. Comp. Laws § 750.157b,Felony/Misdemeanor,Solicitation to commit murder or felony,State Bail Bond,Up to 5 Years,500000
+Mich. Comp. Laws § 750.218,Felony/Misdemeanor,False pretenses with intent to defraud,State Bail Bond,Up to 93 Days,25000
+Mich. Comp. Laws § 750.227,Felony,Concealed weapons,State Bail Bond,Up to 5 Years,250000
+Mich. Comp. Laws § 750.227b,Felony,Carrying or possessing firearm when committing or attempting to commit felony,State Bail Bond,2 Years Consecutive,100000
+Mich. Comp. Laws § 750.249,Felony,Forgery of records and other instruments,State Bail Bond,Up to 14 Years,500000
+Mich. Comp. Laws § 750.356,Felony/Misdemeanor,Larceny,State Bail Bond,Up to 10 Years,25000
+Mich. Comp. Laws § 750.360,Felony,Larceny,State Bail Bond,Up to 5 Years,250000
+Mich. Comp. Laws § 750.362,Misdemeanor,Larceny by conversion,Personal Recognizance,Varies by Classification,5000
+Mich. Comp. Laws § 750.411h,Felony,Stalking,State Bail Bond,Up to 5 Years,250000
+Mich. Comp. Laws § 750.479,Felony,Resisting or obstructing officer in discharge of duty,State Bail Bond,Up to 2 Years,100000
+Mich. Comp. Laws § 750.520g,Felony,Assault with intent to commit criminal sexual conduct,State Bail Bond,Up to 10 Years,250000
+Mich. Comp. Laws § 750.91,Felony,Attempt to murder,State Bail Bond,Varies by Classification,500000
+Mich. Comp. Laws § 287.323,Felony/Misdemeanor,"Owner guilty of involuntary manslaughter, felony, or misdemeanor",State Bail Bond,Up to 4 Years,250000
+Mich. Comp. Laws § 750.329,Felony,Discharging firearm pointed or aimed at another person resulting in death,State Bail Bond,Varies by Classification,250000
+Mich. Comp. Laws § 750.529,Felony,Use or possession of dangerous weapon,State Bail Bond,Varies by Classification,250000
+Mich. Comp. Laws § 400.1511,Misdemeanor,Interagency domestic violence fatality review team,Personal Recognizance,Varies by Classification,5000
+Mich. Comp. Laws § 290.629,Misdemeanor,"Assaulting, inflicting bodily injury upon, hindering, or obstructing certain persons in performance of official duties as misdemeanor",Personal Recognizance,Up to 2 Years,5000
+Mich. Comp. Laws § 290.650,Misdemeanor,"Hindering, obstructing, assaulting, or committing bodily injury upon director or authorized representative as misdemeanor",Personal Recognizance,Up to 2 Years,5000
+Mich. Comp. Laws § 32.1128,Misdemeanor,Assault,Personal Recognizance,Varies by Classification,5000
+Mich. Comp. Laws § 750.81c,Felony/Misdemeanor,Threats or assault against employee of family independence agency,State Bail Bond,Up to 1 Year,25000
+Mich. Comp. Laws § 750.81d,Felony,"Assaulting, battering, resisting, obstructing, opposing person performing duty",State Bail Bond,Up to 2 Years,100000
+Mich. Comp. Laws § 750.81e,Felony/Misdemeanor,Assault or battery of employee or contractor of public utility,State Bail Bond,Up to 1 Year,25000
+Mich. Comp. Laws § 750.88,Felony,Assault with intent to rob and steal,State Bail Bond,Up to 15 Years,250000
+Mich. Comp. Laws § 750.89,Felony,Assault with intent to rob and steal,State Bail Bond,Varies by Classification,250000
+Mich. Comp. Laws § 324.17105b,Misdemeanor,Button cell mercuric oxide battery or mercuric oxide battery,Personal Recognizance,Varies by Classification,5000
+Mich. Comp. Laws § 32.1120,Felony,Sexual assault,State Bail Bond,Varies by Classification,500000
+Mich. Comp. Laws § 333.2685,Felony,"Use of live human embryo, fetus, or neonate for nontherapeutic research",State Bail Bond,Varies by Classification,500000
+Mich. Comp. Laws § 750.335a,Misdemeanor,Indecent exposure,Personal Recognizance,Up to 1 Year,5000
+Mich. Comp. Laws § 750.448,Misdemeanor,"Soliciting, accosting, or inviting to commit prostitution or immoral act",Personal Recognizance,Varies by Classification,5000
+Mich. Comp. Laws § 750.449,Misdemeanor,Admitting to place for purpose of prostitution,Personal Recognizance,Varies by Classification,5000
+Mich. Comp. Laws § 750.449a,Misdemeanor,"Engaging services for purpose of prostitution, lewdness, or assignation",Personal Recognizance,Varies by Classification,5000
+Mich. Comp. Laws § 750.452,Felony,House of ill-fame or for purpose of prostitution or lewdness,State Bail Bond,Up to 5 Years,250000
+Mich. Comp. Laws § 750.454,Misdemeanor,Leasing houses for purposes of prostitution,Personal Recognizance,Up to 6 Months,5000
+Mich. Comp. Laws § 750.456,Felony,Placing spouse in house of prostitution,State Bail Bond,Up to 20 Years,250000
+Mich. Comp. Laws § 750.457,Felony,"Accepting, receiving, levying, or appropriating from earnings of person engaged in prostitution",State Bail Bond,Up to 20 Years,250000
+Mich. Comp. Laws § 32.1122,Felony,Robbery,State Bail Bond,Varies by Classification,100000
+Mich. Comp. Laws § 750.114,Misdemeanor,Breaking and entering,Personal Recognizance,Up to 6 Months,5000
+Mich. Comp. Laws § 750.356b,Felony,"Breaking and entering coin operated telephone, penalty",State Bail Bond,Varies by Classification,100000
+Mich. Comp. Laws § 752.811,Felony,Coin operated devices,State Bail Bond,Up to 3 Years,100000
+Mich. Comp. Laws § 750.360a,Infraction,Electronic or magnetic theft detection,Personal Recognizance,Up to 1 Year,0
+Mich. Comp. Laws § 32.1121,Misdemeanor,Depriving owner of property or money,Personal Recognizance,Varies by Classification,5000
+Mich. Comp. Laws § 66.14,Misdemeanor,Suit against collector,Personal Recognizance,Varies by Classification,5000
+Mich. Comp. Laws § 750.356a,Felony/Misdemeanor,Larceny,State Bail Bond,Up to 5 Years,25000
+Mich. Comp. Laws § 750.357,Felony,Larceny from the person,State Bail Bond,Up to 10 Years,100000
+Mich. Comp. Laws § 750.357a,Felony,Larceny of livestock,State Bail Bond,Varies by Classification,100000
+Mich. Comp. Laws § 750.357b,Felony,Committing larceny by stealing firearm of another person as felony,State Bail Bond,Up to 5 Years,100000
+Mich. Comp. Laws § 750.358,Felony,Larceny at a fire,State Bail Bond,Up to 5 Years,100000
+Mich. Comp. Laws § 750.359,Misdemeanor,Larceny from vacant dwelling,Personal Recognizance,Up to 1 Year,5000
+Mich. Comp. Laws § 750.361,Misdemeanor,Larceny or maliciously removing journal bearings or brasses,Personal Recognizance,1-2 Year,5000
+Mich. Comp. Laws § 750.362a,Felony/Misdemeanor,Larceny,State Bail Bond,Up to 10 Years,25000
+Mich. Comp. Laws § 750.364,Misdemeanor,Larceny from libraries,Personal Recognizance,Varies by Classification,5000
+Mich. Comp. Laws § 750.365,Felony,Larceny from car or persons detained or injured by accident,State Bail Bond,Up to 20 Years,100000
+Mich. Comp. Laws § 750.367a,Misdemeanor,"Larceny of rationed goods, wares and merchandise",Personal Recognizance,Varies by Classification,5000
+Mich. Comp. Laws § 333.7401a,Felony,Delivery of controlled substance,State Bail Bond,Up to 20 Years,100000
+Mich. Comp. Laws § 750.317a,Felony,Delivery of schedule 1 or 2 controlled substance,State Bail Bond,Varies by Classification,100000
+Mich. Comp. Laws § 800.285,Felony,Violation as felony,State Bail Bond,Up to 5 Years,100000
+Mich. Comp. Laws § 333.7401,Felony,"Manufacturing, creating, delivering, or possessing with intent to manufacture, create, or deliver controlled substance, prescription form, or counterfeit prescription form",State Bail Bond,Up to 30 Years,100000
+Mich. Comp. Laws § 333.7401c,Felony,Manufacture of controlled substance,State Bail Bond,Up to 10 Years,100000
+Mich. Comp. Laws § 333.7402,Felony,"Creating, manufacturing, delivering, or possessing with intent to deliver counterfeit substance or controlled substance analogue intended for human consumption",State Bail Bond,Up to 10 Years,100000
+Mich. Comp. Laws § 259.185,Felony/Misdemeanor,Operation of aircraft while under influence of intoxicating liquor or controlled substance,State Bail Bond,Up to 15 Years,25000
+Mich. Comp. Laws § 28.519,Misdemeanor,Implied consent to submit to chemical analysis,Personal Recognizance,Up to 93 Days,5000
+Mich. Comp. Laws § 324.43558,Misdemeanor,Prohibited conduct,Personal Recognizance,Up to 90 Days,5000
+Mich. Comp. Laws § 324.80176,Felony,Operation of or authorizing operation of motorboat while under influence of alcoholic liquor or controlled substance prohibited,State Bail Bond,Up to 15 Years,100000
+Mich. Comp. Laws § 750.224f,Felony,Possession of firearm or distribution of ammunition by person convicted of felony,State Bail Bond,Up to 5 Years,100000
+Mich. Comp. Laws § 750.234d,Misdemeanor,Possession of firearm on certain premises prohibited,Personal Recognizance,Up to 90 Days,5000
+Mich. Comp. Laws § 750.234f,Misdemeanor,Possession of firearm by person less than 18 years of age,Personal Recognizance,Up to 90 Days,5000
+Mich. Comp. Laws § 750.237,Felony/Misdemeanor,Liquor or controlled substance,State Bail Bond,Up to 93 Days,25000
+Mich. Comp. Laws § 801.262,Misdemeanor,Prohibited acts,Personal Recognizance,Varies by Classification,5000
+Mich. Comp. Laws § 28.425o,Felony/Misdemeanor,Premises on which carrying concealed weapon or portable device that uses electro-muscular disruption technology prohibited,State Bail Bond,Up to 4 Years,25000
+Mich. Comp. Laws § 338.1069,Misdemeanor,Uniform and insignia,Personal Recognizance,Up to 93 Days,5000
+Mich. Comp. Laws § 750.226,Felony,Firearm or dangerous or deadly weapon or instrument,State Bail Bond,Up to 5 Years,250000
+Mich. Comp. Laws § 28.429,Felony/Misdemeanor,Firearm,State Bail Bond,Up to 93 Days,25000
+Mich. Comp. Laws § 28.674,Felony,False report,State Bail Bond,Up to 4 Years,100000
+Mich. Comp. Laws § 28.754,Felony/Misdemeanor,False report of abducted or missing child,State Bail Bond,Up to 4 Years,25000
+Mich. Comp. Laws § 330.1723c,Misdemeanor,Violation of MCL 330.1723 or making of false report as misdemeanor,Personal Recognizance,Varies by Classification,5000
+Mich. Comp. Laws § 722.633,Felony/Misdemeanor,Failure to report suspected child abuse or neglect,State Bail Bond,Up to 93 Days,25000
+Mich. Comp. Laws § 750.411a,Felony/Misdemeanor,False report of crime or report of medical or other emergency,State Bail Bond,Up to 93 Days,25000
+Mich. Comp. Laws § 750.543m,Felony,Making terrorist threat or false report of terrorism,State Bail Bond,Up to 20 Years,100000
+Mich. Comp. Laws § 324.40112,Misdemeanor,Obstructing or interfering in lawful taking of animals or fish,Personal Recognizance,Up to 93 Days,5000
+Mich. Comp. Laws § 400.214,Misdemeanor,Aiding child to escape,Personal Recognizance,Varies by Classification,5000
+Mich. Comp. Laws § 552.639,Misdemeanor,Committing payer to county jail or alternative to jail,Personal Recognizance,Up to 1 Year,5000
+Mich. Comp. Laws § 552.646,Misdemeanor,Custodial parent committed to jail or alternative to jail under MCL 552.644(2)(f),Personal Recognizance,Up to 1 Year,5000
+Mich. Comp. Laws § 600.6083,Misdemeanor,Imprisonment,Personal Recognizance,Varies by Classification,5000
+Mich. Comp. Laws § 380.1808,Misdemeanor,Disorderly conduct at meetings,Personal Recognizance,Up to 30 Days,5000
+Mich. Comp. Laws § 750.524,Misdemeanor,Riotous or unlawful assembly,Personal Recognizance,Up to 6 Months,5000
+Mich. Comp. Laws § 752.543,Misdemeanor,Unlawful assembly,Personal Recognizance,Varies by Classification,5000

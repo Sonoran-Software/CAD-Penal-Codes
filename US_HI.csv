@@ -1,49 +1,69 @@
 code,type,title,bondType,jailTime,bondAmount
-(HRS)707-701,Felony,Murder in the First Degree,No Bail,Life Without Parole,0
-(HRS)707-701.5,Felony,Murder in the Second Degree,No Bail,Life,0
-(HRS)707-702,Felony,Manslaughter,Cash Bond,10-20 Years,500000
-(HRS)707-710,Felony,Assault in the First Degree,Cash Bond,5-10 Years,100000
-(HRS)707-711,Felony,Assault in the Second Degree,Cash Bond,3-5 Years,50000
-(HRS)707-720,Felony,Kidnapping,Cash Bond,10-20 Years,200000
-(HRS)707-730,Felony,Sexual Assault in the First Degree,Cash Bond,5-20 Years,150000
-(HRS)707-750,Felony,Promoting Child Abuse in the First Degree,Cash Bond,10-20 Years,200000
-(HRS)707-756,Felony,Extortion in the First Degree,Cash Bond,5-10 Years,100000
-(HRS)707-781,Felony,Labor Trafficking in the First Degree,Cash Bond,10-20 Years,200000
-(HRS)708-810,Felony,Burglary in the First Degree,Cash Bond,5-10 Years,100000
-(HRS)708-811,Felony,Burglary in the Second Degree,Cash Bond,3-5 Years,50000
-(HRS)708-820,Felony,Criminal Property Damage in the First Degree,Cash Bond,5-10 Years,100000
-(HRS)708-830,Felony,Theft in the First Degree,Cash Bond,5-10 Years,100000
-(HRS)708-840,Felony,Robbery in the First Degree,Cash Bond,5-20 Years,150000
-(HRS)708-850,Felony,Forgery in the First Degree,Cash Bond,3-5 Years,50000
-(HRS)708-875,Felony,Arson in the First Degree,Cash Bond,5-10 Years,100000
-(HRS)709-906,Misdemeanor,Abuse of Family or Household Members,Cash Bond,Up to 1 Year,25000
-(HRS)710-1021,Felony,Escape in the First Degree,Cash Bond,5-10 Years,100000
-(HRS)710-1070,Felony,Bribery of a Witness,Cash Bond,5-10 Years,100000
-(HRS)710-1075,Felony,Hindering Prosecution in the First Degree,Cash Bond,3-5 Years,50000
-(HRS)710-1083,Misdemeanor,Obstructing Government Operations,Cash Bond,Up to 1 Year,25000
-(HRS)710-1100,Misdemeanor,Perjury,Cash Bond,Up to 1 Year,25000
-(HRS)711-1101,Misdemeanor,Disorderly Conduct,Cash Bond,Up to 30 Days,10000
-(HRS)711-1105,Misdemeanor,Harassment,Cash Bond,Up to 30 Days,10000
-(HRS)712-1200,Misdemeanor,Prostitution,Cash Bond,Up to 30 Days,10000
-(HRS)712-1241,Felony,Promoting a Dangerous Drug in the First Degree,Cash Bond,10-20 Years,200000
-(HRS)712-1249,Misdemeanor,Promoting a Detrimental Drug in the First Degree,Cash Bond,Up to 1 Year,25000
-(HRS)712-1250.5,Misdemeanor,Commercial Promotion of Marijuana in the Second Degree,Cash Bond,Up to 1 Year,25000
-(HRS)712-1270,Felony,Money Laundering,Cash Bond,5-10 Years,100000
-(HRS)712A-5,Felony,Forfeiture,Cash Bond,Varies,0
-(HRS)713-1300,Felony,Repeal and Recodification Provisions,Cash Bond,Varies,0
-(HRS)134-7,Felony,Ownership or Possession Prohibited,Cash Bond,5-10 Years,100000
-(HRS)134-8,Felony,Place to Keep Loaded Firearms Other Than Pistols and Revolvers,Cash Bond,3-5 Years,50000
-(HRS)134-9,Felony,Carrying or Possessing a Loaded Firearm on a Public Highway,Cash Bond,5-10 Years,100000
-(HRS)134-10,Felony,"Manufacture, Possession, Sale, or Transfer of Prohibited Weapons",Cash Bond,5-10 Years,100000
-(HRS)134-17,Misdemeanor,Failure to Register Firearm,Cash Bond,Up to 1 Year,25000
-(HRS)291E-61,Misdemeanor,Operating a Vehicle Under the Influence of an Intoxicant,Cash Bond,Up to 1 Year,25000
-(HRS)291E-62,Misdemeanor,Operating a Vehicle After License and Privilege Have Been Suspended or Revoked for Operating a Vehicle Under the Influence of an Intoxicant,Cash Bond,Up to 1 Year,25000
-(HRS)291C-12,Misdemeanor,Reckless Driving of Vehicle or Riding of Animals,Cash Bond,Up to 30 Days,10000
-(HRS)291C-13,Misdemeanor,Inattention to Driving,Cash Bond,Up to 30 Days,10000
-(HRS)291C-105,Misdemeanor,Excessive Speeding,Cash Bond,Up to 30 Days,10000
-(HRS)291C-172,Misdemeanor,Obedience to Police Officers,Cash Bond,Up to 30 Days,10000
-(HRS)291C-194,Misdemeanor,Pedestrians' Right-of-Way in Crosswalks,Cash Bond,Up to 30 Days,10000
-(HRS)291D-3,Violation,Traffic Infractions,Cash Bond,Fine Only,500
-(HRS)291E-11,Misdemeanor,"Refusal to Submit to Breath, Blood, or Urine Test",Cash Bond,Up to 30 Days,10000
-(HRS)291E-15,Misdemeanor,Consuming or Possessing Intoxicating Liquor While Operating Motor Vehicle or Moped,Cash Bond,Up to 30 Days,10000
-(HRS)291E-61.5,Felony,Habitually Operating a Vehicle Under the Influence of an Intoxicant,Cash Bond,5-10 Years,100000
+Haw. Rev. Stat. § 707-701.5,Felony,Murder in the second degree,State Bail Bond,Life,0
+Haw. Rev. Stat. § 707-702,Felony,Manslaughter,State Bail Bond,10-20 Years,500000
+Haw. Rev. Stat. § 707-711,Felony,Assault in the second degree,State Bail Bond,3-5 Years,50000
+Haw. Rev. Stat. § 708-811,Felony,Burglary in the second degree,State Bail Bond,3-5 Years,50000
+Haw. Rev. Stat. § 710-1021,Felony,Escape in the second degree,State Bail Bond,5-10 Years,100000
+Haw. Rev. Stat. § 711-1101,Misdemeanor,Disorderly conduct,Personal Recognizance,Up to 30 Days,10000
+Haw. Rev. Stat. § 291C-105,Misdemeanor,Excessive speeding,Personal Recognizance,Up to 30 Days,10000
+Haw. Rev. Stat. § 707-702.5,Felony,Negligent homicide in the first degree,State Bail Bond,Varies by Classification,250000
+Haw. Rev. Stat. § 707-703,Felony,Negligent homicide in the second degree,State Bail Bond,Varies by Classification,250000
+Haw. Rev. Stat. § 707-704,Misdemeanor,Negligent homicide in the third degree,Personal Recognizance,Varies by Classification,5000
+Haw. Rev. Stat. § 707-712.5,Felony,Assault against a law enforcement officer in the first degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 707-712.7,Felony,Assault against an emergency worker,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 707-721,Felony,Unlawful imprisonment in the first degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 711-1106.4,Felony,Aggravated harassment by stalking,State Bail Bond,Varies by Classification,250000
+Haw. Rev. Stat. § 707-715,Misdemeanor,"Terroristic threatening, defined",Personal Recognizance,Varies by Classification,5000
+Haw. Rev. Stat. § 707-716,Felony,Terroristic threatening in the first degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 707-751,Felony,Promoting child abuse in the second degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 707-752,Felony,Promoting child abuse in the third degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 707-731,Felony,Sexual assault in the second degree,State Bail Bond,Varies by Classification,500000
+Haw. Rev. Stat. § 707-732,Felony,Sexual assault in the third degree,State Bail Bond,Varies by Classification,500000
+Haw. Rev. Stat. § 707-733.6,Felony,Continuous sexual assault of a minor under the age of fourteen years,State Bail Bond,Varies by Classification,500000
+Haw. Rev. Stat. § 712-1203,Felony,Promoting prostitution,State Bail Bond,Varies by Classification,250000
+Haw. Rev. Stat. § 712-1206,Misdemeanor,Loitering for the purpose of engaging in or advancing prostitution,Personal Recognizance,Varies by Classification,5000
+Haw. Rev. Stat. § 712-1207,Misdemeanor,Street prostitution and commercial sexual exploitation,Personal Recognizance,Up to 6 Months,5000
+Haw. Rev. Stat. § 712-1208,Felony,Promoting travel for prostitution,State Bail Bond,Varies by Classification,250000
+Haw. Rev. Stat. § 712-1200.5,Felony/Misdemeanor,Commercial sexual exploitation,State Bail Bond,Varies by Classification,250000
+Haw. Rev. Stat. § 712-1209.1,Felony,Commercial sexual exploitation of a minor,State Bail Bond,Varies by Classification,250000
+Haw. Rev. Stat. § 712-1209.5,Felony,Habitual commercial sexual exploitation,State Bail Bond,Varies by Classification,250000
+Haw. Rev. Stat. § 708-841,Felony,Robbery in the second degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 708-817,Felony,Burglary of a dwelling during an emergency period,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 708-818,Felony,Burglary of a building during an emergency period,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 708-8102,Felony,"Theft, forgery, etc",State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 708-830.5,Felony,Theft in the first degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 708-831,Felony,Theft in the second degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 708-835.5,Felony,Theft of livestock,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 708-835.7,Felony,Theft of copper,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 708-835.9,Felony,Theft of urn,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 708-839.5,Felony/Misdemeanor,Theft of utility services,State Bail Bond,Varies by Classification,25000
+Haw. Rev. Stat. § 708-839.6,Felony,Identity theft in the first degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 708-839.7,Felony,Identity theft in the second degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 708-839.8,Felony,Identity theft in the third degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 706-606.2,Felony,Special sentencing considerations for arson,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 708-8252,Felony,Arson in the second degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 708-8253,Felony,Arson in the third degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 708-851,Felony,Forgery in the first degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 708-852,Felony,Forgery in the second degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 708-854,Felony,Criminal possession of a forgery device,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 708-875,Felony,Trademark counterfeiting,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 708-8103,Felony,Credit card fraud by a provider of goods or services,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 329-46,Misdemeanor,Prohibited acts related to visits to more than one practitioner to obtain controlled substance prescriptions,Personal Recognizance,Varies by Classification,5000
+Haw. Rev. Stat. § 712-1249.6,Felony,"Promoting a controlled substance in, on, or near schools, school vehicles, public parks, or public housing projects or complexes",State Bail Bond,2-10 Years,100000
+Haw. Rev. Stat. § 712-1249.7,Felony,Promoting a controlled substance through a minor,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 329-43.5,Felony,Prohibited acts related to drug paraphernalia,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 712-1249.4,Felony,Commercial promotion of marijuana in the first degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 712-1249.5,Felony,Commercial promotion of marijuana in the second degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 329D-17,Felony,Prohibition of distribution of medical cannabis and medical cannabis products to minors,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 329D-19,Felony,Criminal offense,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 707-768,Felony,"Firearms, explosives, and dangerous weapons",State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 710-1071,Felony,Intimidating a witness,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 710-1024,Felony,Bail jumping in the first degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 710-1025,Felony/Misdemeanor,Bail jumping in the second degree,State Bail Bond,Varies by Classification,25000
+Haw. Rev. Stat. § 710-1016.6,Felony,Impersonating a law enforcement officer in the first degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 710-1073,Misdemeanor,Bribery of or by a juror,Personal Recognizance,Varies by Classification,5000
+Haw. Rev. Stat. § 711-1103,Felony,Riot,State Bail Bond,Up to 2 Years,100000
+Haw. Rev. Stat. § 712-1221,Felony,Promoting gambling in the first degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 712-1222,Felony,Promoting gambling in the second degree,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 712-1222.5,Felony,Promoting gambling aboard ships,State Bail Bond,Varies by Classification,100000
+Haw. Rev. Stat. § 291-11.6,Infraction,"Mandatory use of seat belts, when, penalty",Personal Recognizance,Varies by Classification,0

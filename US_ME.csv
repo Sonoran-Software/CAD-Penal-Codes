@@ -1,47 +1,82 @@
 code,type,title,bondType,jailTime,bondAmount
-17-A M.R.S. §201,Felony,Murder,No Bail,25 Years to Life,0
-17-A M.R.S. §202,Felony,Felony Murder,Federal Bail Bond,Up to 30 Years,1000000
-17-A M.R.S. §203,Felony,Manslaughter,Federal Bail Bond,Up to 30 Years,750000
-17-A M.R.S. §204,Felony,Aiding or Soliciting Suicide,Federal Bail Bond,Up to 10 Years,500000
-17-A M.R.S. §207,Misdemeanor,Assault,Personal Recognizance,Up to 1 Year,5000
-17-A M.R.S. §207-A,Misdemeanor,Domestic Violence Assault,Personal Recognizance,Up to 1 Year,5000
-17-A M.R.S. §208,Felony,Aggravated Assault,Federal Bail Bond,Up to 10 Years,500000
-17-A M.R.S. §208-B,Felony,Elevated Aggravated Assault,Federal Bail Bond,Up to 30 Years,1000000
-17-A M.R.S. §209,Misdemeanor,Criminal Threatening,Personal Recognizance,Up to 1 Year,5000
-17-A M.R.S. §209-A,Misdemeanor,Domestic Violence Criminal Threatening,Personal Recognizance,Up to 1 Year,5000
-17-A M.R.S. §210,Felony,Terrorizing,Federal Bail Bond,Up to 5 Years,250000
-17-A M.R.S. §210-A,Felony,Stalking,Federal Bail Bond,Up to 5 Years,250000
-17-A M.R.S. §210-B,Misdemeanor,Domestic Violence Terrorizing,Personal Recognizance,Up to 1 Year,5000
-17-A M.R.S. §211,Misdemeanor,Reckless Conduct,Personal Recognizance,Up to 1 Year,5000
-17-A M.R.S. §211-A,Misdemeanor,Domestic Violence Reckless Conduct,Personal Recognizance,Up to 1 Year,5000
-17-A M.R.S. §213,Felony,Aggravated Reckless Conduct,Federal Bail Bond,Up to 5 Years,250000
-17-A M.R.S. §253,Felony,Gross Sexual Assault,Federal Bail Bond,Up to 30 Years,1000000
-17-A M.R.S. §254,Felony,Sexual Abuse of Minors,Federal Bail Bond,Up to 5 Years,250000
-17-A M.R.S. §260,Misdemeanor,Unlawful Sexual Touching,Personal Recognizance,Up to 1 Year,5000
-17-A M.R.S. §301,Felony,Kidnapping,Federal Bail Bond,Up to 30 Years,1000000
-17-A M.R.S. §302,Felony,Criminal Restraint,Federal Bail Bond,Up to 5 Years,250000
-17-A M.R.S. §303,Felony,Criminal Forced Labor,Federal Bail Bond,Up to 10 Years,500000
-17-A M.R.S. §351,Misdemeanor,"Theft by Unauthorized Taking or Transfer (Under $1,000)",Personal Recognizance,Up to 1 Year,5000
-17-A M.R.S. §353,Felony,"Theft by Deception (Over $1,000)",Federal Bail Bond,Up to 10 Years,500000
-17-A M.R.S. §355,Felony,Theft of Services,Federal Bail Bond,Up to 5 Years,250000
-17-A M.R.S. §357,Felony,Theft by Extortion,Federal Bail Bond,Up to 10 Years,500000
-17-A M.R.S. §401,Felony,Burglary,Federal Bail Bond,Up to 10 Years,500000
-17-A M.R.S. §402,Misdemeanor,Criminal Trespass,Personal Recognizance,Up to 1 Year,5000
-17-A M.R.S. §405,Felony,Possession or Transfer of Burglar's Tools,Federal Bail Bond,Up to 5 Years,250000
-17-A M.R.S. §431,Felony,Unauthorized Computer Access,Federal Bail Bond,Up to 5 Years,250000
-17-A M.R.S. §451,Felony,Perjury,Federal Bail Bond,Up to 5 Years,250000
-17-A M.R.S. §452,Felony,False Swearing,Federal Bail Bond,Up to 5 Years,250000
-17-A M.R.S. §453,Felony,Unsworn Falsification,Federal Bail Bond,Up to 5 Years,250000
-17-A M.R.S. §501,Misdemeanor,Disorderly Conduct,Personal Recognizance,Up to 1 Year,5000
-17-A M.R.S. §503,Misdemeanor,Obstructing Public Ways,Personal Recognizance,Up to 1 Year,5000
-17-A M.R.S. §505,Misdemeanor,False Public Alarm or Report,Personal Recognizance,Up to 1 Year,5000
-17-A M.R.S. §506,Misdemeanor,Harassment,Personal Recognizance,Up to 1 Year,5000
-17-A M.R.S. §551,Felony,Endangering Welfare of a Child,Federal Bail Bond,Up to 5 Years,250000
-17-A M.R.S. §556,Felony,Incest,Federal Bail Bond,Up to 5 Years,250000
-17-A M.R.S. §601,Felony,Bribery in Official and Political Matters,Federal Bail Bond,Up to 5 Years,250000
-17-A M.R.S. §602,Felony,Improper Influence,Federal Bail Bond,Up to 5 Years,250000
-17-A M.R.S. §603,Felony,Official Oppression,Federal Bail Bond,Up to 5 Years,250000
-17-A M.R.S. §651,Felony,Robbery,Federal Bail Bond,Up to 30 Years,1000000
-17-A M.R.S. §701,Felony,Forgery,Federal Bail Bond,Up to 10 Years,500000
-17-A M.R.S. §752-F,Felony,Assault on an Officer,Federal Bail Bond,Up to 5 Years,250000
-17-A M.R.S. §805,Felony,Aggravated Criminal Mischief,Federal Bail Bond,Up to 5 Years,250000
+17-A M.R.S. § 201,Felony,17-A §201. Murder,State Bail Bond,25 Years to Life,0
+17-A M.R.S. § 202,Felony,17-A §202. Felony murder,State Bail Bond,Up to 30 Years,1000000
+17-A M.R.S. § 203,Infraction,17-A §203. Manslaughter,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 756,Infraction,17-A §756. Aiding escape,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 207,Infraction,17-A §207. Assault,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 207-A,Infraction,17-A §207-A. Domestic violence assault,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 208,Infraction,17-A §208. Aggravated assault,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 208-B,Misdemeanor,17-A §208-B. Elevated aggravated assault,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 209,Misdemeanor,17-A §209. Criminal threatening,Personal Recognizance,Up to 1 Year,5000
+17-A M.R.S. § 209-A,Infraction,17-A §209-A. Domestic violence criminal threatening,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 210-B,Infraction,17-A §210-B. Domestic violence terrorizing,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 210-A,Infraction,17-A §210-A. Stalking,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 211-A,Infraction,17-A §211-A. Domestic violence reckless conduct,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 253,Infraction,17-A §253. Gross sexual assault,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 254,Infraction,17-A §254. Sexual abuse of minors,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 954,Infraction,17-A §954. Unlawful gambling,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 301,Felony,17-A §301. Kidnapping,State Bail Bond,Up to 30 Years,1000000
+17-A M.R.S. § 402,Infraction,17-A §402. Criminal trespass,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 353,Infraction,17-A §353. Theft by unauthorized taking or transfer,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 354,Infraction,17-A §354. Theft by deception,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 357,Infraction,17-A §357. Theft of services,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 355,Infraction,17-A §355. Theft by extortion,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 401,Infraction,17-A §401. Burglary,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 907,Infraction,17-A §907. Possession or transfer of theft devices,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 451,Misdemeanor,17-A §451. Perjury,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 501-A,Misdemeanor,17-A §501-A. Disorderly conduct,Personal Recognizance,Up to 1 Year,5000
+17-A M.R.S. § 506-A,Infraction,17-A §506-A. Harassment,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 259-B,Infraction,17-A §259-B. Solicitation of child for commercial sexual exploitation,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 602,Infraction,17-A §602. Bribery in official and political matters,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 651,Infraction,17-A §651. Robbery,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 703,Infraction,17-A §703. Forgery,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 752-A,Misdemeanor,17-A §752-A. Assault on an officer,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 805,Misdemeanor,17-A §805. Aggravated criminal mischief,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 152-A,Felony,17-A §152-A. Aggravated attempted murder,State Bail Bond,Varies by Classification,500000
+17-A M.R.S. § 208-C,Misdemeanor,17-A §208-C. Elevated aggravated assault on pregnant person,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 208-D,Infraction,17-A §208-D. Domestic violence aggravated assault,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 208-E,Infraction,17-A §208-E. Domestic violence elevated aggravated assault,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 208-F,Infraction,17-A §208-F. Domestic violence elevated aggravated assault on pregnant person,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 210-C,Infraction,17-A §210-C. Domestic violence stalking,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 208-A,Misdemeanor,17-A §208-A. Assault while hunting,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 752-C,Misdemeanor,17-A §752-C. Assault on an emergency medical services person,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 752-E,Misdemeanor,17-A §752-E. Assault on a firefighter,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 752-F,Misdemeanor,17-A §752-F. Assault in an emergency room,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 253-A,Infraction,17-A §253-A. Special sentencing provisions for gross sexual assault,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 760,Felony,17-A §760. Failure to report sexual assault of person in custody,State Bail Bond,Varies by Classification,500000
+17-A M.R.S. § 853-B,Infraction,17-A §853-B. Engaging person for prostitution,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 855,Infraction,17-A §855. Commercial sexual exploitation of minor or person with mental disability,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 405,Infraction,17-A §405. Burglary of motor vehicle,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 356-A,Infraction,"17-A §356-A. Theft of lost, mislaid or mistakenly delivered property",Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 363,Infraction,17-A §363. Organized retail theft,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 359,Infraction,17-A §359. Receiving stolen property,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 802,Felony,17-A §802. Arson,State Bail Bond,Varies by Classification,100000
+17-A M.R.S. § 806,Misdemeanor,17-A §806. Criminal mischief,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 402-A,Misdemeanor,17-A §402-A. Aggravated criminal trespass,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 404,Misdemeanor,17-A §404. Trespass by motor vehicle,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 702,Misdemeanor,17-A §702. Aggravated forgery,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 704,Misdemeanor,17-A §704. Possession of forgery devices,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 1104,Misdemeanor,17-A §1104. Trafficking in or furnishing counterfeit drugs,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 1105-B,Misdemeanor,17-A §1105-B. Aggravated trafficking or furnishing of counterfeit drugs,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 1111-A,Infraction,17-A §1111-A. Use of drug paraphernalia,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 1105-D,Infraction,17-A §1105-D. Aggravated cultivating of marijuana,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 1117,Infraction,17-A §1117. Cultivating marijuana,Personal Recognizance,Varies by Classification,0
+28-B M.R.S. § 1501,Infraction,28-B §1501. Personal adult use of cannabis and cannabis products,Personal Recognizance,Varies by Classification,0
+28-B M.R.S. § 1503,Misdemeanor,28-B §1503. Home extraction of cannabis concentrate by use of inherently hazardous substance prohibited,Personal Recognizance,Varies by Classification,5000
+28-B M.R.S. § 402,Misdemeanor,28-B §402. Local authorization of cannabis establishments within municipalities,Personal Recognizance,Varies by Classification,5000
+28-B M.R.S. § 403,Misdemeanor,"28-B §403. Local authorization of cannabis establishments within towns, plantations and townships in the unorganized and deorganized areas",Personal Recognizance,Varies by Classification,5000
+28-B M.R.S. § 508,Misdemeanor,28-B §508. Use of cannabis and cannabis products within licensed premises,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 1057,Infraction,17-A §1057. Possession of firearms in an establishment licensed for on-premises consumption of liquor,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 1058,Misdemeanor,17-A §1058. Unauthorized possession of firearm in courthouse,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 1059,Misdemeanor,17-A §1059. Unauthorized possession of a firearm in a correctional facility or jail,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 554-A,Infraction,17-A §554-A. Unlawful transfer of a firearm other than a handgun to a minor,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 1001,Infraction,17-A §1001. Criminal use of explosives,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 454,Infraction,"17-A §454. Tampering with a witness, informant, juror or victim",Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 755,Infraction,17-A §755. Escape,Personal Recognizance,Varies by Classification,0
+17-A M.R.S. § 904,Misdemeanor,17-A §904. Private bribery,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 504,Misdemeanor,17-A §504. Unlawful assembly,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 503,Misdemeanor,17-A §503. Riot,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 508,Misdemeanor,17-A §508. Abuse of corpse,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 507,Misdemeanor,17-A §507. Desecration and defacement,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 953,Misdemeanor,17-A §953. Aggravated unlawful gambling,Personal Recognizance,Varies by Classification,5000
+17-A M.R.S. § 956,Misdemeanor,17-A §956. Possession of gambling devices,Personal Recognizance,Varies by Classification,5000

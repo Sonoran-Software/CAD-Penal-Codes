@@ -1,47 +1,93 @@
 code,type,title,bondType,jailTime,bondAmount
-OK Stat § 21-701.7,Felony,Murder in the First Degree,Federal Bail Bond,Life without Parole,2000000
-OK Stat § 21-701.8,Felony,Murder in the Second Degree,Federal Bail Bond,10-45 Years,1000000
-OK Stat § 21-711,Felony,Manslaughter in the First Degree,Federal Bail Bond,4-15 Years,500000
-OK Stat § 21-716,Felony,Manslaughter in the Second Degree,Federal Bail Bond,2-4 Years,250000
-OK Stat § 21-641,Felony,Assault and Battery with a Dangerous Weapon,Federal Bail Bond,0-10 Years,500000
-OK Stat § 21-645,Felony,Assault with Intent to Commit a Felony,Federal Bail Bond,0-5 Years,250000
-OK Stat § 21-1114,Felony,Rape in the First Degree,Federal Bail Bond,5-Life,1000000
-OK Stat § 21-1111,Felony,Rape in the Second Degree,Federal Bail Bond,1-15 Years,500000
-OK Stat § 21-741,Felony,Robbery in the First Degree,Federal Bail Bond,10-Life,1000000
-OK Stat § 21-1421,Felony,Burglary in the First Degree,Federal Bail Bond,7-20 Years,750000
-OK Stat § 21-1431,Felony,Burglary in the Second Degree,Federal Bail Bond,2-7 Years,500000
-OK Stat § 21-1704,Felony,Grand Larceny,Federal Bail Bond,0-5 Years,250000
-OK Stat § 21-1705,Misdemeanor,Petit Larceny,State Bail Bond,0-6 Months,5000
-OK Stat § 21-1541.1,Felony,Obtaining Property by False Pretenses,Federal Bail Bond,0-10 Years,500000
-OK Stat § 21-1451,Felony,Embezzlement,Federal Bail Bond,0-8 Years,400000
-OK Stat § 21-1761,Felony,Receiving Stolen Property,Federal Bail Bond,0-5 Years,250000
-OK Stat § 21-1438,Felony,Possession of Burglary Tools,Federal Bail Bond,0-2 Years,100000
-OK Stat § 21-1283,Felony,Possession of Firearm After Felony Conviction,Federal Bail Bond,1-10 Years,500000
-OK Stat § 21-1272,Misdemeanor,Carrying a Weapon Unlawfully,State Bail Bond,0-30 Days,1000
-OK Stat § 21-1289.11,Felony,Use of Firearm While Committing a Felony,Federal Bail Bond,2-10 Years,500000
-OK Stat § 21-843.5,Felony,Child Abuse,Federal Bail Bond,0-25 Years,1000000
-OK Stat § 21-843.5,Felony,Child Neglect,Federal Bail Bond,0-25 Years,1000000
-OK Stat § 21-644,Felony,Domestic Abuse,Federal Bail Bond,0-4 Years,200000
-OK Stat § 21-1171,Felony,Stalking,Federal Bail Bond,0-3 Years,150000
-OK Stat § 21-1029,Misdemeanor,Prostitution,State Bail Bond,0-1 Year,5000
-OK Stat § 21-1031,Felony,Pandering,Federal Bail Bond,0-5 Years,250000
-OK Stat § 21-1040.8,Felony,Distribution of Obscene Material,Federal Bail Bond,0-10 Years,500000
-OK Stat § 21-1081,Felony,Indecent Exposure,Federal Bail Bond,0-10 Years,500000
-OK Stat § 21-1123,Felony,Lewd Acts with a Minor,Federal Bail Bond,0-20 Years,1000000
-OK Stat § 21-701.12,Felony,Aggravated Murder,Federal Bail Bond,Death Penalty,0
-OK Stat § 21-801,Felony,Arson in the First Degree,Federal Bail Bond,7-35 Years,750000
-OK Stat § 21-1767.1,Felony,Unauthorized Use of a Vehicle,Federal Bail Bond,0-2 Years,100000
-OK Stat § 21-1835,Felony,Extortion,Federal Bail Bond,0-5 Years,250000
-OK Stat § 21-1481,Felony,Forgery in the First Degree,Federal Bail Bond,0-7 Years,350000
-OK Stat § 21-1482,Felony,Forgery in the Second Degree,Federal Bail Bond,0-5 Years,250000
-OK Stat § 21-1993,Misdemeanor,Tampering with Security Equipment,State Bail Bond,0-1 Year,5000
-OK Stat § 21-540,Felony,Obstruction of Justice,Federal Bail Bond,0-5 Years,250000
-OK Stat § 21-540A,Felony,Resisting Arrest with Violence,Federal Bail Bond,0-2 Years,100000
-OK Stat § 21-540B,Misdemeanor,Resisting Arrest without Violence,State Bail Bond,0-1 Year,5000
-OK Stat § 21-540C,Felony,Escape from Custody,Federal Bail Bond,0-7 Years,350000
-OK Stat § 21-540D,Felony,Aiding Escape,Federal Bail Bond,0-5 Years,250000
-OK Stat § 21-540E,Felony,Harboring a Fugitive,Federal Bail Bond,0-5 Years,250000
-OK Stat § 21-540F,Felony,Perjury,Federal Bail Bond,0-5 Years,250000
-OK Stat § 21-540G,Felony,Bribery,Federal Bail Bond,0-10 Years,500000
-OK Stat § 21-540H,Felony,Corruption,Federal Bail Bond,0-10 Years,500000
-OK Stat § 21-540I,Felony,Conspiracy,Federal Bail Bond,0-10 Years,500000
+"Okla. Stat. tit. 21, § 21-701.7",Felony,Murder in the first degree,State Bail Bond,Life without Parole,2000000
+"Okla. Stat. tit. 21, § 21-701.8",Felony,Murder in the second degree,State Bail Bond,10-45 Years,1000000
+"Okla. Stat. tit. 21, § 21-711",Felony,Manslaughter in the first degree defined,State Bail Bond,4-15 Years,500000
+"Okla. Stat. tit. 21, § 21-716",Felony,Manslaughter in the second degree,State Bail Bond,2-4 Years,250000
+"Okla. Stat. tit. 21, § 21-645",Felony,"Assault, battery, or assault and battery with dangerous",State Bail Bond,0-5 Years,250000
+"Okla. Stat. tit. 21, § 21-1114",Felony,Rape or rape by instrumentation in first degree – Rape in,State Bail Bond,5-Life,1000000
+"Okla. Stat. tit. 21, § 21-1431",Felony,Burglary in first degree,State Bail Bond,2-7 Years,500000
+"Okla. Stat. tit. 21, § 21-1029",Misdemeanor,"Engaging in prostitution, etc. - Soliciting or procuring - Residing or being in place for",Personal Recognizance,0-1 Year,5000
+"Okla. Stat. tit. 21, § 21-1767.1",Felony,"Use or threat to use explosive, incendiary device, or",State Bail Bond,0-2 Years,100000
+"Okla. Stat. tit. 21, § 21-701.16",Felony,Solicitation for murder in the first degree,State Bail Bond,Varies by Classification,500000
+"Okla. Stat. tit. 21, § 21-701.9",Felony,Punishment for murder,State Bail Bond,Varies by Classification,500000
+"Okla. Stat. tit. 21, § 21-715",Felony,Manslaughter in the first degree a felony,State Bail Bond,Varies by Classification,250000
+"Okla. Stat. tit. 21, § 21-722",Felony,Manslaughter in the second degree a felony - Penalty,State Bail Bond,Varies by Classification,250000
+"Okla. Stat. tit. 21, § 21-647",Felony,Punishment for aggravated assault and battery,State Bail Bond,Varies by Classification,250000
+"Okla. Stat. tit. 21, § 21-650.5",Felony,Aggravated assault and battery or assault with firearm,State Bail Bond,Varies by Classification,250000
+"Okla. Stat. tit. 21, § 21-1268.5",Felony/Misdemeanor,Biochemical assault - Penalties,State Bail Bond,Varies by Classification,25000
+"Okla. Stat. tit. 21, § 21-644v1",Felony,Assault - Assault and battery - Domestic abuse,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-644v2",Felony,Assault - Assault and battery - Domestic abuse,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-644v3",Felony,Assault – Assault and battery – Domestic Abuse,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-644v4",Felony,Assault – Assault and battery – Domestic Abuse,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-649",Felony,"Assault, battery or assault and battery upon police",State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-650.1",Misdemeanor,"Athletic contests - Assault and battery upon referee,",Personal Recognizance,Varies by Classification,5000
+"Okla. Stat. tit. 21, § 21-650.4",Felony,Assault and battery upon emergency medical care,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-650.6",Felony/Misdemeanor,"Assault and battery — County and court officers,",State Bail Bond,Varies by Classification,25000
+"Okla. Stat. tit. 21, § 21-650.7",Felony/Misdemeanor,"Assault, battery, or assault and battery upon school",State Bail Bond,Varies by Classification,25000
+"Okla. Stat. tit. 21, § 21-653",Felony,Punishment for other assaults with intent to kill,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-681",Felony,Assaults with intent to commit felony,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-650.11",Felony,Medical battery – Penalties - Definition,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-741",Felony,Kidnapping defined,State Bail Bond,Varies by Classification,500000
+"Okla. Stat. tit. 21, § 21-745",Felony,Kidnapping for purpose of extortion - Assisting in,State Bail Bond,Varies by Classification,500000
+"Okla. Stat. tit. 21, § 21-1115v2",Felony,Punishment for rape in first degree,State Bail Bond,Varies by Classification,500000
+"Okla. Stat. tit. 21, § 21-1116",Felony,Rape in second degree a felony,State Bail Bond,Varies by Classification,500000
+"Okla. Stat. tit. 21, § 21-1021.2v1",Infraction,Minors—Sexual abuse materials,Personal Recognizance,Varies by Classification,0
+"Okla. Stat. tit. 21, § 21-1040.12av1",Misdemeanor,Aggravated possession of child sexual abuse,Personal Recognizance,Varies by Classification,5000
+"Okla. Stat. tit. 21, § 21-1040.12av2",Misdemeanor,Aggravated possession of child sexual abuse,Personal Recognizance,Varies by Classification,5000
+"Okla. Stat. tit. 21, § 21-1040.12av3",Felony,Aggravated possession of child sexual abuse,State Bail Bond,Varies by Classification,250000
+"Okla. Stat. tit. 21, § 21-843.3",Felony,"Abuse, sexual abuse, exploitation, or neglect of",State Bail Bond,Varies by Classification,250000
+"Okla. Stat. tit. 21, § 21-843.5v1",Felony,Child abuse - Child neglect - Child sexual abuse,State Bail Bond,Varies by Classification,250000
+"Okla. Stat. tit. 21, § 21-843.5v3",Felony,Child abuse - Child neglect - Child sexual abuse,State Bail Bond,Varies by Classification,250000
+"Okla. Stat. tit. 21, § 21-1021",Felony,Indecent exposure - Indecent exhibitions - Obscene,State Bail Bond,Varies by Classification,250000
+"Okla. Stat. tit. 21, § 21-797",Felony,Degrees of robbery,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-798",Felony,Robbery in the first degree a felony,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-799",Felony,Robbery in the second degree a felony,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-800",Felony,Robbery by two or more persons a felony,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-801",Felony,Robbery or attempted robbery with dangerous weapon or,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-1435",Felony,Burglary in second and third degree - Acts constituting,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-1705v2",Felony,Grand larceny a felony,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-1707",Felony,Grand larceny in house or vessel a felony,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-1708",Felony,Grand larceny in night time from person a felony,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-1533.1",Felony,Identity theft - Penalties - Civil action,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-1739",Misdemeanor,Library theft,Personal Recognizance,Varies by Classification,5000
+"Okla. Stat. tit. 21, § 21-1702",Felony/Misdemeanor,Larceny of lost property,State Bail Bond,Varies by Classification,25000
+"Okla. Stat. tit. 21, § 21-1719",Felony,Larceny of domestic fowls - Receiving stolen fowls,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-1719.1",Felony/Misdemeanor,Larceny of certain fish and game,State Bail Bond,Varies by Classification,25000
+"Okla. Stat. tit. 21, § 21-1723",Felony,Larceny from the house,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-1724",Misdemeanor,Larceny from the house a felony,Personal Recognizance,Varies by Classification,5000
+"Okla. Stat. tit. 21, § 21-1731v1",Felony/Misdemeanor,Larceny of merchandise from retailer or wholesaler,State Bail Bond,Varies by Classification,25000
+"Okla. Stat. tit. 21, § 21-1731v2",Felony/Misdemeanor,Larceny of merchandise from retailer or wholesaler,State Bail Bond,Varies by Classification,25000
+"Okla. Stat. tit. 21, § 21-1713v2",Felony/Misdemeanor,Receiving stolen property - Presumption,State Bail Bond,Varies by Classification,25000
+"Okla. Stat. tit. 21, § 21-1451v1",Felony/Misdemeanor,Embezzlement defined - Penalties,State Bail Bond,Varies by Classification,25000
+"Okla. Stat. tit. 21, § 21-1451v2",Felony,Embezzlement defined - Penalties,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 63, § 63-2-104.1",Infraction,Oklahoma State Bureau of Narcotics and Dangerous Drugs,Personal Recognizance,Varies by Classification,0
+"Okla. Stat. tit. 63, § 63-2-701",Felony/Misdemeanor,Oklahoma State Bureau of Narcotics and Dangerous Drugs,State Bail Bond,Varies by Classification,25000
+"Okla. Stat. tit. 21, § 21-1273",Infraction,Allowing minors to possess firearms,Personal Recognizance,Varies by Classification,0
+"Okla. Stat. tit. 21, § 21-1287",Felony,Use of firearm while committing a felony,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-1289.16v2",Felony,Felony pointing firearms,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-1289.7a",Infraction,Transporting or storing firearms or ammunition,Personal Recognizance,Varies by Classification,0
+"Okla. Stat. tit. 21, § 21-1364",Misdemeanor,Discharging firearm,Personal Recognizance,Varies by Classification,5000
+"Okla. Stat. tit. 21, § 21-1368",Felony,Possession of explosives by convicted felons - Penalty,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-1441",Felony,Burglary with explosives,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-589",Felony/Misdemeanor,False reporting of crime - False reporting of missing,State Bail Bond,Varies by Classification,25000
+"Okla. Stat. tit. 21, § 21-540",Misdemeanor,Obstructing officer,Personal Recognizance,Varies by Classification,5000
+"Okla. Stat. tit. 21, § 21-434",Felony,Attempt to escape from penitentiary,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-436",Felony,Attempt to escape from other prison than penitentiary,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-437",Felony,Assisting prisoner to escape,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-438",Felony,Carrying into prison things to aid escape,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-439",Misdemeanor,Concealing escaped prisoner,Personal Recognizance,Varies by Classification,5000
+"Okla. Stat. tit. 21, § 21-441",Misdemeanor,Assisting escape from officer,Personal Recognizance,Varies by Classification,5000
+"Okla. Stat. tit. 21, § 21-443",Felony,Escape from city or county jail or custody of Department,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-444",Felony/Misdemeanor,Escape or attempt to escape from arrest or detention –,State Bail Bond,Varies by Classification,25000
+"Okla. Stat. tit. 21, § 21-532",Felony,Permitting escapes,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-567B",Misdemeanor,Failure to appear for jury service - Sanctions,Personal Recognizance,Varies by Classification,5000
+"Okla. Stat. tit. 21, § 21-1315",Misdemeanor,Punishment for rout or unlawful assembly,Personal Recognizance,Varies by Classification,5000
+"Okla. Stat. tit. 21, § 21-1312",Felony/Misdemeanor,Punishment for riot,State Bail Bond,Varies by Classification,25000
+"Okla. Stat. tit. 21, § 21-650.3",Misdemeanor,"Delaying, obstructing or interfering with emergency",Personal Recognizance,Varies by Classification,5000
+"Okla. Stat. tit. 21, § 21-1161.1",Felony,Desecration of a human corpse - Penalty - Prosecution,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-941",Felony,"Opening, conducting or carrying on gambling game - Dealing",State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-948",Felony,Officers - Illegal gambling - Collusion - Penalties,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-957",Misdemeanor,Leasing for gambling purposes,Personal Recognizance,Varies by Classification,5000
+"Okla. Stat. tit. 21, § 21-982",Felony,Commercial gambling,State Bail Bond,Varies by Classification,100000
+"Okla. Stat. tit. 21, § 21-540Av1",Felony/Misdemeanor,Eluding peace officer,State Bail Bond,Varies by Classification,25000
+"Okla. Stat. tit. 21, § 21-540Av2",Felony/Misdemeanor,Eluding peace officer,State Bail Bond,Varies by Classification,25000

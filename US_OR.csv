@@ -1,50 +1,101 @@
 code,type,title,bondType,jailTime,bondAmount
-ORS 163.115,Felony,Murder in the Second Degree,No Bail,Life with possibility of parole after 25 years,0
-ORS 163.118,Felony,Manslaughter in the First Degree,Cash Bail,Up to 20 Years,500000
-ORS 163.125,Felony,Manslaughter in the Second Degree,Cash Bail,Up to 10 Years,250000
-ORS 163.145,Felony,Criminally Negligent Homicide,Cash Bail,Up to 5 Years,100000
-ORS 163.175,Felony,Assault in the Second Degree,Cash or Surety,Up to 10 Years,150000
-ORS 163.185,Felony,Assault in the First Degree,Cash or Surety,Up to 20 Years,250000
-ORS 163.190,Misdemeanor,Menacing,Recognizance,Up to 1 Year,10000
-ORS 163.225,Felony,Kidnapping in the Second Degree,Cash Bail,Up to 10 Years,200000
-ORS 163.235,Felony,Kidnapping in the First Degree,Cash Bail,Up to 20 Years,400000
-ORS 163.275,Felony,Coercion,Cash Bail,Up to 5 Years,75000
-ORS 163.355,Felony,Rape in the Third Degree,Cash Bail,Up to 5 Years,100000
-ORS 163.365,Felony,Rape in the Second Degree,Cash Bail,Up to 10 Years,200000
-ORS 163.375,Felony,Rape in the First Degree,Cash Bail,Up to 20 Years,400000
-ORS 163.385,Felony,Sodomy in the Third Degree,Cash Bail,Up to 5 Years,100000
-ORS 163.395,Felony,Sodomy in the Second Degree,Cash Bail,Up to 10 Years,200000
-ORS 163.405,Felony,Sodomy in the First Degree,Cash Bail,Up to 20 Years,400000
-ORS 163.415,Felony,Sexual Abuse in the Third Degree,Recognizance,Up to 1 Year,10000
-ORS 163.425,Felony,Sexual Abuse in the Second Degree,Cash Bail,Up to 5 Years,75000
-ORS 163.427,Felony,Sexual Abuse in the First Degree,Cash Bail,Up to 10 Years,150000
-ORS 163.432,Felony,Online Sexual Corruption of a Child in the Second Degree,Cash Bail,Up to 5 Years,100000
-ORS 163.433,Felony,Online Sexual Corruption of a Child in the First Degree,Cash Bail,Up to 10 Years,200000
-ORS 163.445,Misdemeanor,Public Indecency,Recognizance,Up to 1 Year,5000
-ORS 163.465,Misdemeanor,Public Indecency,Recognizance,Up to 1 Year,5000
-ORS 163.467,Felony,Private Indecency,Cash Bail,Up to 5 Years,75000
-ORS 163.525,Felony,Incest,Cash Bail,Up to 5 Years,100000
-ORS 163.535,Misdemeanor,Abandonment of a Child,Recognizance,Up to 1 Year,10000
-ORS 163.545,Misdemeanor,Child Neglect in the Second Degree,Recognizance,Up to 1 Year,10000
-ORS 163.547,Felony,Child Neglect in the First Degree,Cash Bail,Up to 5 Years,75000
-ORS 163.575,Misdemeanor,Endangering the Welfare of a Minor,Recognizance,Up to 1 Year,10000
-ORS 163.670,Felony,Using Child in Display of Sexually Explicit Conduct,Cash Bail,Up to 10 Years,200000
-ORS 163.684,Felony,Encouraging Child Sexual Abuse in the First Degree,Cash Bail,Up to 10 Years,200000
-ORS 163.686,Felony,Encouraging Child Sexual Abuse in the Second Degree,Cash Bail,Up to 5 Years,100000
-ORS 163.688,Felony,Possession of Materials Depicting Sexually Explicit Conduct of a Child in the First Degree,Cash Bail,Up to 5 Years,100000
-ORS 163.689,Felony,Possession of Materials Depicting Sexually Explicit Conduct of a Child in the Second Degree,Cash Bail,Up to 5 Years,100000
-ORS 163.700,Misdemeanor,Invasion of Personal Privacy,Recognizance,Up to 1 Year,10000
-ORS 163.732,Misdemeanor,Stalking,Recognizance,Up to 1 Year,10000
-ORS 163.750,Felony,Violation of a Court's Stalking Protective Order,Cash Bail,Up to 5 Years,75000
-ORS 164.015,Felony,Theft in the First Degree,Cash Bail,Up to 5 Years,100000
-ORS 164.045,Misdemeanor,Theft in the Second Degree,Recognizance,Up to 1 Year,10000
-ORS 164.055,Misdemeanor,Theft in the Third Degree,Recognizance,Up to 1 Year,5000
-ORS 164.057,Felony,Aggravated Theft in the First Degree,Cash Bail,Up to 10 Years,200000
-ORS 164.075,Felony,Extortion,Cash Bail,Up to 5 Years,100000
-ORS 164.125,Felony,Theft of Services,Cash Bail,Up to 5 Years,100000
-ORS 164.135,Felony,Unauthorized Use of a Vehicle,Cash Bail,Up to 5 Years,100000
-ORS 164.140,Misdemeanor,Criminal Possession of Rented or Leased Personal Property,Recognizance,Up to 1 Year,10000
-ORS 164.215,Felony,Burglary in the Second Degree,Cash Bail,Up to 5 Years,100000
-ORS 164.225,Felony,Burglary in the First Degree,Cash Bail,Up to 10 Years,200000
-ORS 164.235,Felony,Possession of Burglary Tools,Cash Bail,Up to 5 Years,75000
-ORS 164.255,Felony,Criminal Trespass in the First Degree,Cash Bail,Up to 5 Years,75000
+ORS § 163.115,Infraction,Murder in the second degree,Personal Recognizance,Varies by Classification,0
+ORS § 163.118,Felony,Manslaughter in the first degree,State Bail Bond,Up to 20 Years,500000
+ORS § 163.125,Felony,Manslaughter in the second degree,State Bail Bond,Up to 10 Years,250000
+ORS § 163.145,Felony,Criminally negligent homicide,State Bail Bond,Up to 5 Years,100000
+ORS § 163.175,Felony,Assault in the second degree,State Bail Bond,Up to 10 Years,150000
+ORS § 163.185,Felony,Assault in the first degree,State Bail Bond,Up to 20 Years,250000
+ORS § 163.225,Felony,Kidnapping in the second degree,State Bail Bond,Up to 10 Years,200000
+ORS § 163.235,Felony,Kidnapping in the first degree,State Bail Bond,Up to 20 Years,400000
+ORS § 163.355,Felony,Rape in the third degree,State Bail Bond,Up to 5 Years,100000
+ORS § 163.365,Felony,Rape in the second degree,State Bail Bond,Up to 10 Years,200000
+ORS § 163.375,Felony,Rape in the first degree,State Bail Bond,Up to 20 Years,400000
+ORS § 164.395,Felony,Robbery in the third degree,State Bail Bond,Up to 10 Years,200000
+ORS § 164.405,Felony,Robbery in the second degree,State Bail Bond,Up to 20 Years,400000
+ORS § 163.415,Misdemeanor,Sexual abuse in the third degree,Personal Recognizance,Varies by Classification,5000
+ORS § 163.425,Felony,Sexual abuse in the second degree,State Bail Bond,Up to 5 Years,75000
+ORS § 163.427,Felony,Sexual abuse in the first degree,State Bail Bond,Up to 10 Years,150000
+ORS § 163.465,Felony/Misdemeanor,Public indecency,State Bail Bond,Varies by Classification,250000
+ORS § 163.684,Felony,Encouraging child sexual abuse in the first degree,State Bail Bond,Up to 10 Years,200000
+ORS § 163.686,Felony,Encouraging child sexual abuse in the second degree,State Bail Bond,Up to 5 Years,100000
+ORS § 163.732,Felony/Misdemeanor,Stalking,State Bail Bond,Varies by Classification,25000
+ORS § 163.750,Felony/Misdemeanor,Violating a court’s stalking protective order,State Bail Bond,Varies by Classification,25000
+ORS § 164.015,Misdemeanor,“Theft” described,Personal Recognizance,Varies by Classification,5000
+ORS § 164.045,Misdemeanor,Theft in the second degree,Personal Recognizance,Up to 1 Year,10000
+ORS § 164.055,Felony,Theft in the first degree,State Bail Bond,Varies by Classification,100000
+ORS § 164.057,Felony,Aggravated theft in the first degree,State Bail Bond,Up to 10 Years,200000
+ORS § 164.075,Felony,Extortion,State Bail Bond,Up to 5 Years,100000
+ORS § 164.125,Felony/Misdemeanor,Theft of services,State Bail Bond,Varies by Classification,25000
+ORS § 164.215,Felony,Burglary in the second degree,State Bail Bond,Up to 5 Years,100000
+ORS § 164.225,Felony,Burglary in the first degree,State Bail Bond,Up to 10 Years,200000
+ORS § 164.235,Misdemeanor,Possession of a burglary tool or theft device,Personal Recognizance,Varies by Classification,5000
+ORS § 164.255,Misdemeanor,Criminal trespass in the first degree,Personal Recognizance,Varies by Classification,5000
+ORS § 163.150,Infraction,Sentencing for aggravated murder,Personal Recognizance,Varies by Classification,0
+ORS § 163.149,Felony,Aggravated vehicular homicide,State Bail Bond,Varies by Classification,250000
+ORS § 163.160,Felony/Misdemeanor,Assault in the fourth degree,State Bail Bond,Varies by Classification,25000
+ORS § 163.165,Felony,Assault in the third degree,State Bail Bond,Varies by Classification,100000
+ORS § 163.208,Felony,Assaulting a public safety officer,State Bail Bond,Varies by Classification,100000
+ORS § 167.339,Felony,Assaulting a law enforcement animal,State Bail Bond,Varies by Classification,100000
+ORS § 166.065,Misdemeanor,Harassment,Personal Recognizance,Varies by Classification,5000
+ORS § 166.070,Felony,Aggravated harassment,State Bail Bond,Varies by Classification,250000
+ORS § 166.090,Misdemeanor,Telephonic harassment,Personal Recognizance,Varies by Classification,5000
+ORS § 167.333,Felony,Sexual assault of an animal,State Bail Bond,Varies by Classification,500000
+ORS § 167.341,Misdemeanor,Encouraging sexual assault of an animal,Personal Recognizance,Varies by Classification,5000
+ORS § 163.429,Felony,Sexual abuse by fraudulent representation,State Bail Bond,Varies by Classification,250000
+ORS § 164.415,Felony,Robbery in the first degree,State Bail Bond,Varies by Classification,100000
+ORS § 164.043,Misdemeanor,Theft in the third degree,Personal Recognizance,Varies by Classification,5000
+ORS § 164.098,Felony,Organized retail theft,State Bail Bond,Varies by Classification,100000
+ORS § 164.162,Felony,Mail theft or receipt of stolen mail,State Bail Bond,Varies by Classification,100000
+ORS § 165.800,Felony,Identity theft,State Bail Bond,Varies by Classification,100000
+ORS § 165.803,Felony,Aggravated identity theft,State Bail Bond,Varies by Classification,250000
+ORS § 164.315,Felony,Arson in the second degree,State Bail Bond,Varies by Classification,100000
+ORS § 164.325,Felony,Arson in the first degree,State Bail Bond,Varies by Classification,100000
+ORS § 164.345,Misdemeanor,Criminal mischief in the third degree,Personal Recognizance,Varies by Classification,5000
+ORS § 164.354,Misdemeanor,Criminal mischief in the second degree,Personal Recognizance,Varies by Classification,5000
+ORS § 164.365,Felony,Criminal mischief in the first degree,State Bail Bond,Varies by Classification,100000
+ORS § 164.245,Misdemeanor,Criminal trespass in the second degree,Personal Recognizance,Varies by Classification,5000
+ORS § 164.278,Misdemeanor,Criminal trespass at a sports event,Personal Recognizance,Varies by Classification,5000
+ORS § 475.904,Felony,"Unlawful manufacture or delivery of controlled substance within 1,000 feet of school",State Bail Bond,Varies by Classification,100000
+ORS § 475.912,Misdemeanor,Unlawful delivery of imitation controlled substance,Personal Recognizance,Varies by Classification,5000
+ORS § 475.962,Felony,"Distribution of equipment, solvent, reagent or precursor substance with intent to facilitate manufacture of controlled substance",State Bail Bond,Varies by Classification,100000
+ORS § 164.338,Felony,Arson incident to the manufacture of a controlled substance in the second degree,State Bail Bond,Varies by Classification,100000
+ORS § 164.342,Felony,Arson incident to the manufacture of a controlled substance in the first degree,State Bail Bond,Varies by Classification,100000
+ORS § 475.967,Felony,Possession of precursor substance with intent to manufacture controlled substance,State Bail Bond,Varies by Classification,100000
+ORS § 167.222,Misdemeanor,Frequenting a place where controlled substances are used,Personal Recognizance,Varies by Classification,5000
+ORS § 167.262,Felony/Misdemeanor,Use of minor in controlled substance or marijuana item offense,State Bail Bond,Varies by Classification,25000
+ORS § 475.908,Felony,Causing another person to ingest a controlled substance,State Bail Bond,Varies by Classification,100000
+ORS § 475.910,Felony/Misdemeanor,Application of controlled substance to the body of another person,State Bail Bond,Varies by Classification,25000
+ORS § 166.250,Misdemeanor,Unlawful possession of firearms,Personal Recognizance,Varies by Classification,5000
+ORS § 166.272,Felony,"Unlawful possession of machine guns, certain short-barreled firearms and firearms silencers",State Bail Bond,Varies by Classification,100000
+ORS § 164.265,Misdemeanor,Criminal trespass while in possession of a firearm,Personal Recognizance,Varies by Classification,5000
+ORS § 166.255,Misdemeanor,Possession of firearm or ammunition by certain persons prohibited,Personal Recognizance,Varies by Classification,5000
+ORS § 166.266,Felony/Misdemeanor,"Sale, transfer or possession of firearm without serial number",State Bail Bond,Varies by Classification,25000
+ORS § 166.370,Felony/Misdemeanor,Possession of firearm or dangerous weapon in public building or court facility,State Bail Bond,Varies by Classification,25000
+ORS § 166.220,Felony,Unlawful use of weapon,State Bail Bond,Varies by Classification,100000
+ORS § 166.240,Misdemeanor,Carrying of concealed weapons,Personal Recognizance,Varies by Classification,5000
+ORS § 166.265,Felony/Misdemeanor,"Manufacture, importation, sale or transfer of undetectable firearm",State Bail Bond,Varies by Classification,25000
+ORS § 166.300,Misdemeanor,Killing or injuring another with firearm as cause for loss of right to bear arms,Personal Recognizance,Varies by Classification,5000
+ORS § 162.375,Misdemeanor,Initiating a false report,Personal Recognizance,Varies by Classification,5000
+ORS § 161.260,Misdemeanor,Use of physical force in resisting arrest prohibited,Personal Recognizance,Varies by Classification,5000
+ORS § 162.315,Misdemeanor,Resisting arrest,Personal Recognizance,Varies by Classification,5000
+ORS § 162.285,Felony,Tampering with a witness,State Bail Bond,Varies by Classification,100000
+ORS § 162.295,Misdemeanor,Tampering with physical evidence,Personal Recognizance,Varies by Classification,5000
+ORS § 162.145,Misdemeanor,Escape in the third degree,Personal Recognizance,Varies by Classification,5000
+ORS § 162.155,Felony,Escape in the second degree,State Bail Bond,Varies by Classification,100000
+ORS § 162.165,Felony,Escape in the first degree,State Bail Bond,Varies by Classification,100000
+ORS § 162.195,Misdemeanor,Failure to appear in the second degree,Personal Recognizance,Varies by Classification,5000
+ORS § 162.205,Felony,Failure to appear in the first degree,State Bail Bond,Varies by Classification,100000
+ORS § 162.065,Felony,Perjury,State Bail Bond,Varies by Classification,100000
+ORS § 162.385,Misdemeanor,Giving false information to a peace officer in connection with a citation or warrant,Personal Recognizance,Varies by Classification,5000
+ORS § 166.023,Felony/Misdemeanor,Disorderly conduct in the first degree,State Bail Bond,Varies by Classification,25000
+ORS § 166.025,Misdemeanor,Disorderly conduct in the second degree,Personal Recognizance,Varies by Classification,5000
+ORS § 166.015,Felony,Riot,State Bail Bond,Varies by Classification,100000
+ORS § 162.257,Misdemeanor,Interfering with a firefighter or emergency medical services provider,Personal Recognizance,Varies by Classification,5000
+ORS § 166.085,Felony,Abuse of corpse in the second degree,State Bail Bond,Varies by Classification,100000
+ORS § 166.087,Felony,Abuse of corpse in the first degree,State Bail Bond,Varies by Classification,100000
+ORS § 167.109,Felony,Internet gambling,State Bail Bond,Varies by Classification,100000
+ORS § 167.122,Misdemeanor,Unlawful gambling in the second degree,Personal Recognizance,Varies by Classification,5000
+ORS § 813.010,Felony/Misdemeanor,Driving under the influence of intoxicants,State Bail Bond,Varies by Classification,25000
+ORS § 811.140,Misdemeanor,Reckless driving,Personal Recognizance,Varies by Classification,5000
+ORS § 811.540,Felony/Misdemeanor,Fleeing or attempting to elude police officer,State Bail Bond,Varies by Classification,25000
+ORS § 163.196,Felony,Aggravated driving while suspended or revoked,State Bail Bond,Varies by Classification,250000
