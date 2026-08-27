@@ -1,0 +1,82 @@
+code,type,title,bondType,jailTime,bondAmount
+Crimes Act 1961 s. 87,Imprisonable,Riot,Court Determined,Up to 2 Years,0
+Crimes Act 1961 s. 90,Imprisonable,Riotous Damage,Court Determined,Up to 7 Years,0
+Crimes Act 1961 s. 98A,Imprisonable,Participation in an Organised Criminal Group,Court Determined,Up to 10 Years,0
+Crimes Act 1961 s. 104,Imprisonable,Corruption and Bribery of a Law Enforcement Officer,Court Determined,Up to 7 Years,0
+Crimes Act 1961 s. 109,Imprisonable,Perjury,Court Determined,Up to 7 Years,0
+Crimes Act 1961 s. 113,Imprisonable,Fabricating Evidence,Court Determined,Up to 7 Years,0
+Crimes Act 1961 s. 116,Imprisonable,Conspiring to Defeat Justice,Court Determined,Up to 7 Years,0
+Crimes Act 1961 s. 120,Imprisonable,Escape from Lawful Custody,Court Determined,Up to 5 Years,0
+Crimes Act 1961 s. 128B,Imprisonable,Sexual Violation,Court Determined,Up to 20 Years,0
+Crimes Act 1961 s. 129,Imprisonable,Attempted Sexual Violation or Assault with Intent,Court Determined,Up to 10 Years,0
+Crimes Act 1961 s. 132,Imprisonable,Sexual Conduct with a Child Under 12,Court Determined,Up to 14 Years,0
+Crimes Act 1961 s. 134,Imprisonable,Sexual Conduct with a Young Person Under 16,Court Determined,Up to 10 Years,0
+Crimes Act 1961 ss. 167-172,Imprisonable,Murder,Court Determined,Life,0
+"Crimes Act 1961 ss. 171, 177",Imprisonable,Manslaughter,Court Determined,Up to Life,0
+Crimes Act 1961 s. 173,Imprisonable,Attempt to Murder,Court Determined,Up to 14 Years,0
+Crimes Act 1961 s. 188,Imprisonable,Wounding with Intent,Court Determined,Up to 14 Years,0
+Crimes Act 1961 s. 189,Imprisonable,Injuring with Intent,Court Determined,Up to 10 Years,0
+Crimes Act 1961 s. 189A,Imprisonable,Strangulation or Suffocation,Court Determined,Up to 7 Years,0
+Crimes Act 1961 s. 191,Imprisonable,Aggravated Wounding or Injury,Court Determined,Up to 14 Years,0
+Crimes Act 1961 s. 192,Imprisonable,Aggravated Assault,Court Determined,Up to 3 Years,0
+Crimes Act 1961 s. 193,Imprisonable,Assault with Intent to Injure,Court Determined,Up to 3 Years,0
+Crimes Act 1961 s. 194,Imprisonable,Assault on a Child or by a Male on a Female,Court Determined,Up to 2 Years,0
+Crimes Act 1961 s. 194A,Imprisonable,Assault on a Person in a Family Relationship,Court Determined,Up to 2 Years,0
+Crimes Act 1961 s. 196,Imprisonable,Common Assault,Court Determined,Up to 1 Year,0
+Crimes Act 1961 s. 198,Imprisonable,Discharging a Firearm or Doing a Dangerous Act with Intent,Court Determined,Up to 14 Years,0
+Crimes Act 1961 s. 198A,Imprisonable,Using a Firearm Against a Law Enforcement Officer,Court Determined,Up to 14 Years,0
+Crimes Act 1961 s. 198B,Imprisonable,Commission of a Crime with a Firearm,Court Determined,Up to 10 Years,0
+Crimes Act 1961 s. 202A,Imprisonable,Possession of Offensive Weapons or Disabling Substances,Court Determined,Up to 3 Years,0
+Crimes Act 1961 s. 202C,Imprisonable,Assault with a Weapon,Court Determined,Up to 5 Years,0
+Crimes Act 1961 s. 209,Imprisonable,Kidnapping,Court Determined,Up to 14 Years,0
+Crimes Act 1961 s. 219,Imprisonable,Theft or Stealing,Court Determined,Varies by Circumstances,0
+Crimes Act 1961 s. 226,Imprisonable,Conversion of a Vehicle or Other Conveyance,Court Determined,Up to 7 Years,0
+Crimes Act 1961 s. 231,Imprisonable,Burglary,Court Determined,Up to 10 Years,0
+Crimes Act 1961 s. 232,Imprisonable,Aggravated Burglary,Court Determined,Up to 14 Years,0
+Crimes Act 1961 s. 233,Imprisonable,Being Disguised or Possessing an Instrument for Burglary,Court Determined,Up to 3 Years,0
+Crimes Act 1961 s. 234,Imprisonable,Robbery,Court Determined,Up to 10 Years,0
+Crimes Act 1961 s. 235,Imprisonable,Aggravated Robbery,Court Determined,Up to 14 Years,0
+Crimes Act 1961 s. 237,Imprisonable,Blackmail,Court Determined,Up to 14 Years,0
+Crimes Act 1961 s. 240,Imprisonable,Obtaining by Deception or Causing Loss by Deception,Court Determined,Varies by Circumstances,0
+Crimes Act 1961 s. 243,Imprisonable,Money Laundering,Court Determined,Varies by Circumstances,0
+Crimes Act 1961 s. 246,Imprisonable,Receiving Stolen Property,Court Determined,Varies by Circumstances,0
+Crimes Act 1961 s. 249,Imprisonable,Accessing a Computer System for a Dishonest Purpose,Court Determined,Up to 7 Years,0
+Crimes Act 1961 s. 250,Imprisonable,Damaging or Interfering with a Computer System,Court Determined,Up to 10 Years,0
+Crimes Act 1961 s. 252,Imprisonable,Accessing a Computer System Without Authorisation,Court Determined,Up to 2 Years,0
+Crimes Act 1961 s. 256,Imprisonable,Forgery,Court Determined,Up to 10 Years,0
+Crimes Act 1961 s. 267,Imprisonable,Arson,Court Determined,Up to 14 Years,0
+Crimes Act 1961 s. 269,Imprisonable,Intentional Damage,Court Determined,Up to 10 Years,0
+Crimes Act 1961 s. 306,Imprisonable,Threatening to Kill or Cause Grievous Bodily Harm,Court Determined,Up to 7 Years,0
+Crimes Act 1961 s. 307,Imprisonable,Threatening to Destroy Property,Court Determined,Up to 7 Years,0
+Summary Offences Act 1981 s. 3,Imprisonable,Disorderly Behaviour,Court Determined,Up to 3 Months,0
+Summary Offences Act 1981 s. 4,Non-imprisonable,Offensive Behaviour or Language,Court Determined,Fine Only,0
+Summary Offences Act 1981 s. 5A,Imprisonable,Disorderly Assembly,Court Determined,Up to 3 Months,0
+Summary Offences Act 1981 s. 7,Non-imprisonable,Fighting in a Public Place,Court Determined,Fine Only,0
+Summary Offences Act 1981 s. 9,Imprisonable,Common Assault,Court Determined,Up to 6 Months,0
+Summary Offences Act 1981 s. 10,Imprisonable,"Assault on Police, Prison, or Traffic Officer",Court Determined,Up to 6 Months,0
+Summary Offences Act 1981 s. 11,Imprisonable,Wilful Damage,Court Determined,Up to 3 Months,0
+Summary Offences Act 1981 s. 13A,Imprisonable,Possession of a Knife in a Public Place,Court Determined,Up to 3 Months,0
+Summary Offences Act 1981 s. 14,Imprisonable,Possession of Burglary Tools,Court Determined,Up to 3 Months,0
+Summary Offences Act 1981 s. 21,Imprisonable,Intimidation,Court Determined,Up to 3 Months,0
+Summary Offences Act 1981 s. 23,Imprisonable,"Resisting Police, Prison, or Traffic Officer",Court Determined,Up to 3 Months,0
+Summary Offences Act 1981 s. 24,Imprisonable,False Allegation or Report to Police,Court Determined,Up to 3 Months,0
+Summary Offences Act 1981 s. 27,Non-imprisonable,Indecent Exposure,Court Determined,Fine Only,0
+Summary Offences Act 1981 s. 28,Imprisonable,Preparing to Commit an Offence in a Public Place,Court Determined,Up to 3 Months,0
+Summary Offences Act 1981 s. 29,Imprisonable,Being on Property Without Reasonable Excuse,Court Determined,Up to 3 Months,0
+Land Transport Act 1998 s. 35,Imprisonable,Reckless or Dangerous Driving,Court Determined,Varies by Circumstances,0
+Land Transport Act 1998 s. 36,Imprisonable,Reckless or Dangerous Driving Causing Injury,Court Determined,Varies by Circumstances,0
+Land Transport Act 1998 s. 38,Imprisonable,Careless Driving Causing Injury or Death,Court Determined,Up to 3 Months,0
+Land Transport Act 1998 s. 56,Imprisonable,Driving with Excess Breath or Blood Alcohol,Court Determined,Varies by Circumstances,0
+Land Transport Act 1998 s. 57A,Imprisonable,Driving While Impaired and with Qualifying Drug in Blood,Court Determined,Varies by Circumstances,0
+Land Transport Act 1998 s. 58,Imprisonable,Driving Under the Influence of Alcohol or Drugs,Court Determined,Varies by Circumstances,0
+Land Transport Act 1998 s. 60,Imprisonable,Failing or Refusing a Blood Specimen or Compulsory Impairment Test,Court Determined,Varies by Circumstances,0
+Land Transport Act 1998 s. 47,Imprisonable,Failing to Comply with Duties After an Accident,Court Determined,Varies by Circumstances,0
+Land Transport Act 1998 s. 32,Imprisonable,Driving While Disqualified or Licence Suspended,Court Determined,Varies by Circumstances,0
+Misuse of Drugs Act 1975 s. 6,Imprisonable,Dealing with Controlled Drugs,Court Determined,Up to Life,0
+Misuse of Drugs Act 1975 s. 7,Imprisonable,Possession or Use of a Controlled Drug,Court Determined,Varies by Circumstances,0
+Misuse of Drugs Act 1975 s. 9,Imprisonable,Cultivation of Prohibited Plants,Court Determined,Varies by Circumstances,0
+Misuse of Drugs Act 1975 s. 12,Imprisonable,Use of Premises or Vehicle for Drug Offence,Court Determined,Varies by Circumstances,0
+Arms Act 1983 s. 45,Imprisonable,Carrying or Possessing Arms Without Lawful Purpose,Court Determined,Up to 4 Years,0
+Arms Act 1983 s. 50A,Imprisonable,Unlawful Possession of a Prohibited Firearm,Court Determined,Up to 5 Years,0
+Arms Act 1983 s. 51,Imprisonable,Unlawful Carriage or Possession of Arms in a Public Place,Court Determined,Varies by Circumstances,0
+Arms Act 1983 s. 53,Imprisonable,Use or Attempted Use of a Firearm to Resist Arrest,Court Determined,Up to 10 Years,0

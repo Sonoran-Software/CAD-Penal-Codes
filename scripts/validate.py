@@ -12,8 +12,22 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_HEADER = ["code", "type", "title", "bondType", "jailTime", "bondAmount"]
 STATE_FILE = re.compile(r"US_[A-Z]{2}\.csv")
-ALLOWED_TYPES = {"Felony", "Misdemeanor", "Infraction", "Violation", "Felony/Misdemeanor"}
-ALLOWED_BOND_TYPES = {"State Bail Bond", "Personal Recognizance"}
+INTERNATIONAL_FILES = {"AU_NSW.csv", "CA.csv", "GB_EAW.csv", "NZ.csv"}
+ALLOWED_TYPES = {
+    "Either-way",
+    "Felony",
+    "Felony/Misdemeanor",
+    "Hybrid",
+    "Imprisonable",
+    "Indictable",
+    "Indictable-only",
+    "Infraction",
+    "Misdemeanor",
+    "Non-imprisonable",
+    "Summary",
+    "Violation",
+}
+ALLOWED_BOND_TYPES = {"Court Determined", "State Bail Bond", "Personal Recognizance"}
 MIN_ROWS = 35
 MAX_ROWS = 200
 
@@ -85,10 +99,16 @@ def validate_file(path: Path) -> list[str]:
 
 
 def main() -> int:
-    files = sorted(path for path in ROOT.glob("US_*.csv") if STATE_FILE.fullmatch(path.name))
+    state_files = sorted(path for path in ROOT.glob("US_*.csv") if STATE_FILE.fullmatch(path.name))
+    expected_international_files = sorted(ROOT / filename for filename in INTERNATIONAL_FILES)
+    international_files = [path for path in expected_international_files if path.is_file()]
+    files = state_files + international_files
     errors: list[str] = []
-    if len(files) != 50:
-        errors.append(f"repository: found {len(files)} state CSVs; expected 50")
+    if len(state_files) != 50:
+        errors.append(f"repository: found {len(state_files)} state CSVs; expected 50")
+    for path in expected_international_files:
+        if not path.is_file():
+            errors.append(f"repository: missing international CSV {path.name}")
 
     total_rows = 0
     for path in files:
@@ -103,7 +123,7 @@ def main() -> int:
             print(f"- {error}", file=sys.stderr)
         return 1
 
-    print(f"Validated {len(files)} state CSVs and {total_rows} penal-code rows.")
+    print(f"Validated {len(files)} jurisdiction CSVs and {total_rows} penal-code rows.")
     return 0
 
 

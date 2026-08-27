@@ -1,0 +1,71 @@
+code,type,title,bondType,jailTime,bondAmount
+Crimes Act 1900 s. 18,Indictable,Murder,Court Determined,Up to Life,0
+Crimes Act 1900 s. 24,Indictable,Manslaughter,Court Determined,Up to 25 Years,0
+Crimes Act 1900 s. 27,Indictable,Acts Done to a Person with Intent to Murder,Court Determined,Up to 25 Years,0
+Crimes Act 1900 s. 29,Indictable,Attempt to Murder by Other Means,Court Determined,Up to 25 Years,0
+Crimes Act 1900 s. 30,Indictable,Threatening to Murder,Court Determined,Up to 10 Years,0
+Crimes Act 1900 s. 33,Indictable,Wounding or Causing Grievous Bodily Harm with Intent,Court Determined,Up to 25 Years,0
+Crimes Act 1900 s. 33A,Indictable,Discharging a Firearm with Intent,Court Determined,Up to 25 Years,0
+Crimes Act 1900 s. 35,Indictable,Reckless Grievous Bodily Harm or Wounding,Court Determined,Varies by Circumstances,0
+Crimes Act 1900 s. 37,Indictable,"Choking, Suffocation, or Strangulation",Court Determined,Varies by Circumstances,0
+Crimes Act 1900 s. 38,Indictable,Using an Intoxicating Substance to Commit an Indictable Offence,Court Determined,Varies by Circumstances,0
+Crimes Act 1900 s. 59,Indictable,Assault Occasioning Actual Bodily Harm,Court Determined,Up to 5 Years,0
+Crimes Act 1900 s. 60,Indictable,Assaulting a Police Officer,Court Determined,Varies by Circumstances,0
+Crimes Act 1900 s. 61,Summary,Common Assault,Court Determined,Up to 2 Years,0
+Crimes Act 1900 s. 61I,Indictable,Sexual Assault,Court Determined,Up to 14 Years,0
+Crimes Act 1900 s. 61J,Indictable,Aggravated Sexual Assault,Court Determined,Up to 20 Years,0
+Crimes Act 1900 s. 61JA,Indictable,Aggravated Sexual Assault in Company,Court Determined,Up to Life,0
+Crimes Act 1900 s. 61KC,Indictable,Sexual Touching,Court Determined,Varies by Circumstances,0
+Crimes Act 1900 s. 61KD,Indictable,Aggravated Sexual Touching,Court Determined,Varies by Circumstances,0
+Crimes Act 1900 s. 66C,Indictable,Sexual Intercourse with a Child,Court Determined,Varies by Circumstances,0
+Crimes Act 1900 s. 86,Indictable,Kidnapping,Court Determined,Up to 14 Years,0
+Crimes Act 1900 s. 87,Indictable,Child Abduction,Court Determined,Up to 10 Years,0
+Crimes Act 1900 s. 93C,Indictable,Participating in a Criminal Group,Court Determined,Up to 5 Years,0
+Crimes Act 1900 s. 93GA,Indictable,Firing a Firearm at a Dwelling or Building,Court Determined,Up to 16 Years,0
+Crimes Act 1900 s. 93T,Indictable,Possessing Identity Information to Commit an Indictable Offence,Court Determined,Up to 7 Years,0
+Crimes Act 1900 s. 94,Indictable,Robbery or Stealing from the Person,Court Determined,Up to 14 Years,0
+Crimes Act 1900 s. 95,Indictable,Robbery in Circumstances of Aggravation,Court Determined,Up to 20 Years,0
+Crimes Act 1900 s. 96,Indictable,Robbery with Wounding,Court Determined,Up to 25 Years,0
+Crimes Act 1900 s. 97,Indictable,Robbery While Armed or in Company,Court Determined,Up to 25 Years,0
+Crimes Act 1900 s. 109,Indictable,Breaking and Entering and Committing a Serious Indictable Offence,Court Determined,Up to 14 Years,0
+Crimes Act 1900 s. 110,Indictable,Breaking and Entering with Intent to Commit a Serious Indictable Offence,Court Determined,Up to 10 Years,0
+Crimes Act 1900 s. 112,Indictable,Aggravated Breaking and Entering,Court Determined,Up to 20 Years,0
+Crimes Act 1900 s. 113,Indictable,Breaking and Entering While Armed,Court Determined,Up to 14 Years,0
+Crimes Act 1900 s. 114,Indictable,Possessing an Implement with Intent to Break and Enter,Court Determined,Up to 7 Years,0
+Crimes Act 1900 s. 154A,Indictable,Taking a Motor Vehicle or Vessel Without Consent,Court Determined,Up to 5 Years,0
+Crimes Act 1900 s. 192E,Indictable,Fraud,Court Determined,Up to 10 Years,0
+Crimes Act 1900 s. 192G,Indictable,Intending to Defraud by False or Misleading Statement,Court Determined,Up to 5 Years,0
+Crimes Act 1900 s. 192H,Indictable,Intending to Deceive by False or Misleading Information,Court Determined,Up to 5 Years,0
+Crimes Act 1900 s. 193B,Indictable,Money Laundering,Court Determined,Up to 20 Years,0
+Crimes Act 1900 s. 195,Indictable,Destroying or Damaging Property,Court Determined,Varies by Circumstances,0
+Crimes Act 1900 s. 196,Indictable,Destroying or Damaging Property with Intent to Injure a Person,Court Determined,Up to 14 Years,0
+Crimes Act 1900 s. 197,Indictable,Destroying or Damaging Property by Fire or Explosive,Court Determined,Up to 10 Years,0
+Crimes Act 1900 s. 198,Indictable,Destroying or Damaging Property with Intent to Endanger Life,Court Determined,Up to 25 Years,0
+Crimes Act 1900 s. 203,Indictable,Sabotage,Court Determined,Up to 25 Years,0
+Crimes Act 1900 s. 249B,Indictable,Corrupt Commissions or Rewards,Court Determined,Up to 7 Years,0
+Crimes Act 1900 s. 308C,Indictable,Unauthorised Access to Restricted Data,Court Determined,Up to 2 Years,0
+Crimes Act 1900 s. 308D,Indictable,Unauthorised Modification of Data,Court Determined,Up to 10 Years,0
+Crimes Act 1900 s. 308E,Indictable,Unauthorised Impairment of Electronic Communication,Court Determined,Up to 10 Years,0
+Crimes Act 1900 s. 308H,Indictable,Possessing Data with Intent to Commit a Computer Offence,Court Determined,Up to 3 Years,0
+Drug Misuse and Trafficking Act 1985 s. 10,Summary,Possession of a Prohibited Drug,Court Determined,Varies by Circumstances,0
+Drug Misuse and Trafficking Act 1985 s. 11,Summary,Possession of Equipment for Administering a Prohibited Drug,Court Determined,Varies by Circumstances,0
+Drug Misuse and Trafficking Act 1985 s. 12,Summary,Self-Administration of a Prohibited Drug,Court Determined,Varies by Circumstances,0
+Drug Misuse and Trafficking Act 1985 s. 23,Summary,Possession or Use of a Prohibited Plant,Court Determined,Varies by Circumstances,0
+Drug Misuse and Trafficking Act 1985 s. 24,Indictable,Manufacture or Production of a Prohibited Drug,Court Determined,Varies by Circumstances,0
+Drug Misuse and Trafficking Act 1985 s. 25,Indictable,Supply of a Prohibited Drug,Court Determined,Varies by Circumstances,0
+Road Transport Act 2013 s. 53,Summary,Using an Unregistered Registrable Vehicle,Court Determined,Varies by Circumstances,0
+Road Transport Act 2013 s. 110,Summary,Driving with a Prescribed Concentration of Alcohol,Court Determined,Varies by Circumstances,0
+Road Transport Act 2013 s. 111,Summary,Driving with a Prescribed Illicit Drug Present,Court Determined,Varies by Circumstances,0
+Road Transport Act 2013 s. 111A,Summary,Driving with Alcohol and a Prescribed Illicit Drug Present,Court Determined,Varies by Circumstances,0
+Road Transport Act 2013 s. 112,Summary,Driving Under the Influence of Alcohol or Another Drug,Court Determined,Varies by Circumstances,0
+Road Transport Act 2013 s. 117,Summary,"Negligent, Furious, or Reckless Driving",Court Determined,Varies by Circumstances,0
+Firearms Act 1996 s. 7,Indictable,Unauthorised Possession or Use of a Pistol or Prohibited Firearm,Court Determined,Up to 14 Years,0
+Firearms Act 1996 s. 7A,Indictable,Unauthorised Possession or Use of a Firearm,Court Determined,Up to 5 Years,0
+Firearms Act 1996 s. 36,Indictable,Possessing or Using an Unregistered Firearm,Court Determined,Up to 14 Years,0
+Firearms Act 1996 s. 51D,Indictable,Unauthorised Possession of Firearms in Aggravated Circumstances,Court Determined,Up to 20 Years,0
+Firearms Act 1996 s. 60,Summary,Failing to Surrender a Firearm Held Without Authority,Court Determined,Up to 12 Months,0
+Summary Offences Act 1988 s. 4,Summary,Offensive Conduct,Court Determined,Varies by Circumstances,0
+Summary Offences Act 1988 s. 4A,Summary,Offensive Language,Court Determined,Varies by Circumstances,0
+Summary Offences Act 1988 s. 9,Summary,Continuing Intoxicated and Disorderly Behaviour After Move-On Direction,Court Determined,Varies by Circumstances,0
+Summary Offences Act 1988 s. 11B,Summary,Custody of a Knife in a Public Place or School,Court Determined,Varies by Circumstances,0
+Summary Offences Act 1988 s. 11C,Summary,Custody of an Offensive Implement in a Public Place or School,Court Determined,Varies by Circumstances,0

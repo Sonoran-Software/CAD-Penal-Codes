@@ -1,0 +1,84 @@
+code,type,title,bondType,jailTime,bondAmount
+Common law,Indictable-only,Murder,Court Determined,Life,0
+Common law — manslaughter,Indictable-only,Manslaughter,Court Determined,Up to Life,0
+Corporate Manslaughter Act 2007 s. 1,Indictable-only,Corporate Manslaughter,Court Determined,Varies by Circumstances,0
+OAPA 1861 s. 16,Either-way,Threats to Kill,Court Determined,Varies by Circumstances,0
+OAPA 1861 s. 18,Indictable-only,Wounding or Causing Grievous Bodily Harm with Intent,Court Determined,Up to Life,0
+OAPA 1861 s. 20,Either-way,Unlawful Wounding or Inflicting Grievous Bodily Harm,Court Determined,Up to 5 Years,0
+OAPA 1861 s. 23,Indictable-only,Maliciously Administering Poison so as to Endanger Life,Court Determined,Up to 10 Years,0
+OAPA 1861 s. 24,Either-way,Maliciously Administering Poison,Court Determined,Up to 5 Years,0
+OAPA 1861 s. 47,Either-way,Assault Occasioning Actual Bodily Harm,Court Determined,Up to 5 Years,0
+Criminal Justice Act 1988 s. 39,Summary,Common Assault or Battery,Court Determined,Up to 6 Months,0
+Sexual Offences Act 2003 s. 1,Indictable-only,Rape,Court Determined,Up to Life,0
+Sexual Offences Act 2003 s. 2,Indictable-only,Assault by Penetration,Court Determined,Up to Life,0
+Sexual Offences Act 2003 s. 3,Either-way,Sexual Assault,Court Determined,Up to 10 Years,0
+Sexual Offences Act 2003 s. 4,Indictable-only,Causing Sexual Activity Without Consent,Court Determined,Up to Life,0
+Sexual Offences Act 2003 s. 5,Indictable-only,Rape of a Child Under 13,Court Determined,Up to Life,0
+Sexual Offences Act 2003 s. 9,Either-way,Sexual Activity with a Child,Court Determined,Varies by Circumstances,0
+Sexual Offences Act 2003 s. 14,Either-way,Arranging or Facilitating Commission of a Child Sex Offence,Court Determined,Varies by Circumstances,0
+Sexual Offences Act 2003 s. 15,Either-way,Meeting a Child Following Sexual Grooming,Court Determined,Varies by Circumstances,0
+Sexual Offences Act 2003 s. 15A,Either-way,Sexual Communication with a Child,Court Determined,Varies by Circumstances,0
+Theft Act 1968 s. 1,Either-way,Theft,Court Determined,Up to 7 Years,0
+Theft Act 1968 s. 8,Indictable-only,Robbery,Court Determined,Up to Life,0
+Theft Act 1968 s. 9,Either-way,Burglary,Court Determined,Up to 14 Years,0
+Theft Act 1968 s. 10,Indictable-only,Aggravated Burglary,Court Determined,Up to Life,0
+Theft Act 1968 s. 12,Summary,Taking a Conveyance Without Authority,Court Determined,Up to 6 Months,0
+Theft Act 1968 s. 12A,Either-way,Aggravated Vehicle-Taking,Court Determined,Varies by Circumstances,0
+Theft Act 1968 s. 21,Indictable-only,Blackmail,Court Determined,Up to 14 Years,0
+Theft Act 1968 s. 22,Either-way,Handling Stolen Goods,Court Determined,Up to 14 Years,0
+Theft Act 1968 s. 25,Either-way,Going Equipped for Stealing or Burglary,Court Determined,Up to 3 Years,0
+Fraud Act 2006 s. 1,Either-way,Fraud,Court Determined,Up to 10 Years,0
+Fraud Act 2006 s. 2,Either-way,Fraud by False Representation,Court Determined,Up to 10 Years,0
+Fraud Act 2006 s. 3,Either-way,Fraud by Failing to Disclose Information,Court Determined,Up to 10 Years,0
+Fraud Act 2006 s. 4,Either-way,Fraud by Abuse of Position,Court Determined,Up to 10 Years,0
+Fraud Act 2006 s. 6,Either-way,Possession of Articles for Use in Fraud,Court Determined,Up to 5 Years,0
+Fraud Act 2006 s. 7,Either-way,Making or Supplying Articles for Use in Fraud,Court Determined,Up to 10 Years,0
+Fraud Act 2006 s. 11,Either-way,Obtaining Services Dishonestly,Court Determined,Up to 5 Years,0
+Criminal Damage Act 1971 s. 1(1),Either-way,Criminal Damage,Court Determined,Varies by Circumstances,0
+Criminal Damage Act 1971 s. 1(2),Indictable-only,Aggravated Criminal Damage,Court Determined,Up to Life,0
+Criminal Damage Act 1971 s. 2,Either-way,Threats to Destroy or Damage Property,Court Determined,Up to 10 Years,0
+Criminal Damage Act 1971 s. 3,Either-way,Possessing Articles with Intent to Destroy or Damage Property,Court Determined,Up to 10 Years,0
+Public Order Act 1986 s. 1,Indictable-only,Riot,Court Determined,Up to 10 Years,0
+Public Order Act 1986 s. 2,Either-way,Violent Disorder,Court Determined,Up to 5 Years,0
+Public Order Act 1986 s. 3,Either-way,Affray,Court Determined,Up to 3 Years,0
+Public Order Act 1986 s. 4,Either-way,Fear or Provocation of Violence,Court Determined,Varies by Circumstances,0
+Public Order Act 1986 s. 4A,Summary,"Intentional Harassment, Alarm, or Distress",Court Determined,Varies by Circumstances,0
+Public Order Act 1986 s. 5,Summary,"Harassment, Alarm, or Distress",Court Determined,Varies by Circumstances,0
+Misuse of Drugs Act 1971 s. 4,Either-way,Producing or Supplying a Controlled Drug,Court Determined,Up to Life,0
+Misuse of Drugs Act 1971 s. 5,Either-way,Possession of a Controlled Drug,Court Determined,Varies by Circumstances,0
+Misuse of Drugs Act 1971 s. 8,Summary,Permitting Drug Activity on Premises,Court Determined,Varies by Circumstances,0
+Road Traffic Act 1988 s. 1,Either-way,Causing Death by Dangerous Driving,Court Determined,Up to Life,0
+Road Traffic Act 1988 s. 2,Either-way,Dangerous Driving,Court Determined,Up to 2 Years,0
+Road Traffic Act 1988 s. 3,Summary,Careless or Inconsiderate Driving,Court Determined,Varies by Circumstances,0
+Road Traffic Act 1988 s. 4,Summary,Driving or Being in Charge While Unfit Through Drink or Drugs,Court Determined,Varies by Circumstances,0
+Road Traffic Act 1988 s. 5,Summary,Driving or Being in Charge with Alcohol Above the Limit,Court Determined,Varies by Circumstances,0
+Road Traffic Act 1988 s. 6,Summary,Failing to Cooperate with a Preliminary Test,Court Determined,Varies by Circumstances,0
+Road Traffic Act 1988 s. 7,Summary,Failing to Provide a Specimen for Analysis,Court Determined,Varies by Circumstances,0
+Road Traffic Act 1988 s. 103,Summary,Driving While Disqualified,Court Determined,Varies by Circumstances,0
+Road Traffic Act 1988 s. 143,Summary,Using a Motor Vehicle Without Third-Party Insurance,Court Determined,Varies by Circumstances,0
+Road Traffic Act 1988 s. 163,Summary,Failing to Stop for Police,Court Determined,Varies by Circumstances,0
+Road Traffic Act 1988 s. 164,Summary,Failing to Produce a Driving Licence,Court Determined,Varies by Circumstances,0
+Road Traffic Act 1988 s. 170,Summary,Failing to Stop or Report a Road Accident,Court Determined,Varies by Circumstances,0
+Firearms Act 1968 s. 1,Either-way,Possessing a Firearm or Shotgun Without a Certificate,Court Determined,Varies by Circumstances,0
+Firearms Act 1968 s. 5,Indictable-only,Possessing or Acquiring a Prohibited Weapon,Court Determined,Varies by Circumstances,0
+Firearms Act 1968 s. 16,Indictable-only,Possessing a Firearm with Intent to Endanger Life,Court Determined,Up to Life,0
+Firearms Act 1968 s. 16A,Indictable-only,Possessing a Firearm with Intent to Cause Fear of Violence,Court Determined,Up to 10 Years,0
+Firearms Act 1968 s. 17,Indictable-only,Using a Firearm to Resist Arrest,Court Determined,Up to Life,0
+Firearms Act 1968 s. 18,Either-way,Carrying a Firearm with Criminal Intent,Court Determined,Up to Life,0
+Firearms Act 1968 s. 19,Either-way,Possessing a Firearm in a Public Place,Court Determined,Varies by Circumstances,0
+Firearms Act 1968 s. 21,Either-way,Possessing a Firearm While Prohibited,Court Determined,Varies by Circumstances,0
+Assaults on Emergency Workers Act 2018 s. 1,Either-way,Common Assault or Battery of an Emergency Worker,Court Determined,Varies by Circumstances,0
+Police Act 1996 s. 89(2),Summary,Resisting or Wilfully Obstructing a Constable,Court Determined,Varies by Circumstances,0
+Criminal Attempts Act 1981 s. 1,Either-way,Attempting to Commit an Offence,Court Determined,Varies by Circumstances,0
+Bail Act 1976 s. 6,Summary,Failing to Surrender to Bail,Court Determined,Varies by Circumstances,0
+Bribery Act 2010 s. 1,Either-way,Bribing Another Person,Court Determined,Up to 10 Years,0
+Bribery Act 2010 s. 2,Either-way,Being Bribed,Court Determined,Up to 10 Years,0
+Bribery Act 2010 s. 6,Either-way,Bribery of a Foreign Public Official,Court Determined,Up to 10 Years,0
+Modern Slavery Act 2015 s. 1,Indictable-only,"Slavery, Servitude, or Forced Labour",Court Determined,Up to Life,0
+Modern Slavery Act 2015 s. 2,Indictable-only,Human Trafficking,Court Determined,Up to Life,0
+Protection from Harassment Act 1997 s. 2,Summary,Harassment,Court Determined,Varies by Circumstances,0
+Protection from Harassment Act 1997 s. 4,Either-way,Putting People in Fear of Violence,Court Determined,Varies by Circumstances,0
+Protection from Harassment Act 1997 s. 4A,Either-way,Stalking Involving Fear of Violence or Serious Alarm or Distress,Court Determined,Varies by Circumstances,0
+Criminal Justice Act 1988 s. 139,Either-way,Possessing a Bladed or Sharply Pointed Article in Public,Court Determined,Varies by Circumstances,0
+Criminal Justice Act 1988 s. 139A,Either-way,Possessing a Bladed Article or Offensive Weapon on School Premises,Court Determined,Varies by Circumstances,0
+Prevention of Crime Act 1953 s. 1,Either-way,Possessing an Offensive Weapon in Public,Court Determined,Varies by Circumstances,0
